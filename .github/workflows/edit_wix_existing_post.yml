@@ -1,0 +1,49 @@
+name: Approved Wix Existing Post Edit
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Exact one-time approval confirmation
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    if: ${{ inputs.confirm == 'EDIT-APPROVED-BY-GUY-2026-11-29' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run focused safeguards
+        run: python -m unittest tests.test_edit_wix_existing_post
+
+      - name: Apply exact approved edit and verify Wix API plus live page
+        run: >-
+          python scripts/edit_wix_existing_post.py
+          --confirm "${{ inputs.confirm }}"
+          --slug "שימור-פוריות-אלקטיבי-הקפאת-ביציות-דר-גיא-רופא"
+          --public-url "https://www.drguyrofe.com/post/שימור-פוריות-אלקטיבי-הקפאת-ביציות-דר-גיא-רופא"
+          --receipt wix-edit-receipts/approved-link-edit-2026-11-29.json
+        env:
+          WIX_PRIMARY_DRGUYROFE_COM_API: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_SITE_ID }}
+
+      - name: Upload backup and verification receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: wix-existing-post-edit-${{ github.run_id }}
+          path: wix-edit-receipts/
+          retention-days: 90
