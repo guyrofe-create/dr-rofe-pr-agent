@@ -3817,7 +3817,7 @@
       "topic": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
       "normalized_topic": "ציסטה בבלוטת ברתולין תסמינים זיהום אבחון ומתי נדרש בירור נוסף",
       "first_seen_at": "2026-11-29T15:07:48.794236+00:00",
-      "last_seen_at": "2026-11-29T15:07:48.794236+00:00",
+      "last_seen_at": "2026-11-29T18:04:33.329332+00:00",
       "titles": [
         "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא"
       ],
@@ -3837,6 +3837,35 @@
           "source": "autonomous_content",
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-11-29T15:07:48.794236+00:00",
+          "source": "draft",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-11-29T15:09:04Z",
+          "source": "approval_bundle",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+          "approval_id": "apr_d292662471baebb5275b43533b19fc98f4bf956821442a13ad530e747257e1eb"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-11-29T18:04:33.329332+00:00",
+          "source": "campaign",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+          "approval_id": "apr_d292662471baebb5275b43533b19fc98f4bf956821442a13ad530e747257e1eb",
+          "campaign_status": "completed_with_errors",
+          "urls": [
+            "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+            "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppWjJWQ3VNZlQ0Vk9pdEoyS3hmUXlB",
+            "https://www.facebook.com/122217690410942441"
+          ]
         }
       ]
     }

@@ -1,0 +1,115 @@
+{
+  "draft": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+  "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+  "status": "completed_with_errors",
+  "published_at": "2026-11-29T18:04:33.329332+00:00",
+  "destinations": [
+    {
+      "name": "guyrofe.com",
+      "status": "published",
+      "target_id": "canonical_wordpress",
+      "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "detail": "idempotency_key=pub_ec4eb87655185d3d9ab799723fbac2d6ec9861b15e830c973f7747297723bff8"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "verified",
+      "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "detail": "title, canonical, description, entity schema and internal links verified"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/11/guy-rofe-pilot-2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+      "detail": "openai_generated_text_free_visual"
+    },
+    {
+      "name": "drguyrofe.co.il",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "published",
+      "target_id": "facebook_page",
+      "url": "https://www.facebook.com/122217690410942441",
+      "detail": "idempotency_key=pub_96264e37a6676e476d26e04dbaee06dfc52c74f0c83dc51d65ad4e29b6cd53ba"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "failed",
+      "target_id": "linkedin_member",
+      "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://api.linkedin.com/v2/userinfo"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "published",
+      "target_id": "google_business_profile",
+      "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppWjJWQ3VNZlQ0Vk9pdEoyS3hmUXlB",
+      "detail": "idempotency_key=pub_f5567babdf471438352b28cfbe0f693d60b525dc4c8d2b5bf8278353e39c7128"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_d292662471baebb5275b43533b19fc98f4bf956821442a13ad530e747257e1eb",
+  "search_target": {
+    "primary_query": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+    "secondary_queries": [
+      "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף ד״ר גיא רופא",
+      "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "informational_question"
+  },
+  "canonical_url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}
