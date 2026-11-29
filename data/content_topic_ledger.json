@@ -3811,6 +3811,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_3d801e01cacddad7bae0d2cb",
+      "topic": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+      "normalized_topic": "ציסטה בבלוטת ברתולין תסמינים זיהום אבחון ומתי נדרש בירור נוסף",
+      "first_seen_at": "2026-11-29T15:07:48.794236+00:00",
+      "last_seen_at": "2026-11-29T15:07:48.794236+00:00",
+      "titles": [
+        "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "canonical_depth"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-11-29T15:07:48.794236+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-11-29T15:07:48.794236+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md"
+        }
+      ]
     }
   ]
 }

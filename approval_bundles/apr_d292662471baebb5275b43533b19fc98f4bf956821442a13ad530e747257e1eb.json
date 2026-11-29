@@ -1,0 +1,747 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-11-29T15:09:04Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+  "source_draft_sha256": "3433e65fba004b40ba5b10c92deba8208fa8d8281229cb3d532431397ad28d43",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nhs.uk/conditions/bartholins-cyst/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532271/",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+    "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+    "alt_text": "איש צוות רפואי שוטף ידיים לפני טיפול, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "איש צוות רפואי שוטף ידיים לפני טיפול",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+        "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+        "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-square.jpg",
+        "sha256": "77a8f01ad291a6f437c2d06a40e190b1ea9adf445038773b9052689945c71f49",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-portrait.png",
+        "sha256": "f47716dee3beab2724f52d62429a935896642559b6760e3d948242fd80e65d8b",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "guyrofe.com",
+      "payload": {
+        "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+        "cms_title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+        "markdown": "# ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק. ציסטה קטנה שאינה גורמת לתסמינים עשויה שלא לדרוש טיפול, אך כאב משמעותי, חום, אודם, הפרשה או גדילה מהירה עלולים להעיד על זיהום והיווצרות מורסה. גוש חדש באזור זה לאחר גיל 40, או ממצא בעל מאפיינים חריגים, מחייב הערכה רפואית ולעיתים גם דגימת רקמה.\n\nהמידע שלהלן הוא מידע רפואי כללי בלבד. הוא אינו מיועד לאבחון עצמי או להחלפת בדיקה רפואית, ויש להעבירו לביקורת מקצועית לפני פרסום.\n\n## מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?\n\nבלוטות ברתולין הן שתי בלוטות קטנות הממוקמות משני צדי פתח הנרתיק. הן מפרישות נוזל דרך צינוריות קצרות, כחלק מסיכוך אזור הפות. במצב רגיל הבלוטות אינן מורגשות. כאשר פתח הצינורית נחסם, ההפרשה עלולה להצטבר וליצור חלל מלא נוזל — ציסטה.\n\nהציסטה מופיעה בדרך כלל בצד אחד של פתח הנרתיק. גודלה עשוי לנוע מממצא קטן שכמעט אינו מורגש ועד לגוש שמפריע לישיבה, להליכה או לקיום יחסי מין. לפי [המידע הקליני של שירות הבריאות הלאומי הבריטי על ציסטה בבלוטת ברתולין](https://www.nhs.uk/conditions/bartholins-cyst/), ציסטות קטנות עשויות להיות נטולות כאב ולהתגלות במקרה, בעוד שציסטה גדולה יותר יכולה לגרום לאי־נוחות ולנפיחות מקומית.\n\nעצם קיומה של ציסטה אינו אומר בהכרח שקיים זיהום. יש להבחין בין שני מצבים:\n\n- **ציסטה לא מזוהמת:** הצטברות נוזל בעקבות חסימת הצינורית, בדרך כלל ללא חום או כאב עז.\n- **מורסה בבלוטת ברתולין:** חלל המכיל מוגלה בעקבות זיהום, המתבטא לרוב בכאב משמעותי, רגישות ולעיתים תסמינים כלליים.\n\nהגורם המדויק לחסימה אינו תמיד ידוע. דלקת מקומית, גירוי או זיהום עשויים להשתתף בתהליך, אך לא בכל מקרה ניתן לזהות סיבה ברורה. לכן אין להסיק מהופעת הציסטה לבדה על היגיינה, התנהגות מינית או מחלה מסוימת.\n\n## מהם התסמינים, ומה עשוי להעיד על זיהום?\n\nציסטה קטנה ולא מזוהמת יכולה שלא לגרום לתסמינים כלל. כאשר היא גדלה, ניתן לחוש גוש רך או מתוח בצד אחד של פתח הנרתיק. ייתכנו תחושת לחץ, אי־נוחות בזמן פעילות גופנית, כאב בישיבה או רגישות בעת קיום יחסי מין.\n\nכאשר מתפתח זיהום ונוצרת מורסה, התמונה נוטה להיות חריפה יותר. [סקירת NCBI Bookshelf בנושא ציסטה ומורסה בבלוטת ברתולין](https://www.ncbi.nlm.nih.gov/books/NBK532271/) מתארת כאב ניכר, נפיחות, רגישות, אודם ולעיתים הפרשה מוגלתית או חום כתסמינים אפשריים של מורסה. הכאב עשוי להתפתח במהירות ולהקשות על הליכה או ישיבה.\n\nסימנים המעלים חשד לזיהום כוללים:\n\n- כאב מקומי חזק או כאב שמחמיר במהירות;\n- נפיחות חמה, אדומה ורגישה;\n- הפרשה מוגלתית או נוזל בעל ריח חריג;\n- חום, צמרמורת או תחושה כללית רעה;\n- קושי ניכר בהליכה, בישיבה או בתפקוד היומיומי;\n- פתיחה עצמונית של הגוש וניקוז מוגלה.\n\nהמורסה יכולה להיות קשורה למגוון חיידקים. לעיתים מדובר בחיידקים המצויים באופן רגיל באזור העור, הנרתיק או מערכת העיכול, ובחלק מהמקרים עשוי להיות קשר לזיהום המועבר במגע מיני. עם זאת, אין לראות בכל ציסטה או מורסה עדות למחלת מין. ההחלטה אם לבצע בדיקות לזיהומים המועברים במגע מיני מתקבלת לפי תסמינים, ממצאי הבדיקה וגורמי הסיכון האישיים.\n\nחום גבוה, כאב קשה, התפשטות אודם, חולשה משמעותית או הידרדרות מהירה מצדיקים הערכה רפואית דחופה, במיוחד במהלך היריון, במצב של דיכוי חיסוני או בנוכחות מחלות רקע מורכבות.\n\n## כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?\n\nהאבחון נעשה בדרך כלל באמצעות תשאול ובדיקה גינקולוגית. מטרת הבדיקה היא לקבוע את מיקום הגוש, גודלו, מידת הרגישות והאם קיימים סימנים המתאימים לזיהום. ברוב המקרים המראה והמיקום האופייניים מספיקים כדי להגיע לאבחנה ראשונית, ללא צורך בהדמיה.\n\nבמהלך ההערכה עשויים להיבדק:\n\n- משך הזמן שבו הגוש קיים וקצב השינוי בגודלו;\n- נוכחות כאב, חום, הפרשה או דימום;\n- אירועים דומים בעבר וטיפולים קודמים;\n- גיל, היריון, מצב חיסוני ומחלות רקע;\n- מאפייני הגוש — רך או נוקשה, נייד או מקובע, סדיר או בלתי סדיר;\n- סימנים לזיהום מקומי או לזיהום באזורים סמוכים.\n\nכאשר קיימת הפרשה, או כשיש חשד קליני לזיהום מסוים, ניתן לשקול לקיחת דגימה לתרבית או בדיקות לזיהומים המועברים במגע מיני. לפי [הסקירה הקלינית של NCBI על הערכת ציסטה ומורסה בבלוטת ברתולין](https://www.ncbi.nlm.nih.gov/books/NBK532271/), בדיקות מעבדה והדמיה אינן נדרשות באופן שגרתי בכל מקרה, אך ניתן להשתמש בהן בהתאם להקשר הקליני.\n\nחשוב גם לשלול מצבים אחרים העלולים להיראות כגוש באזור הפות, כגון ציסטות עוריות, דלקת בזקיק שיער, ליפומה, בקע או נגע אחר. אבחון עצמי על סמך מישוש בלבד אינו אמין, משום שממצאים שונים עלולים להופיע באזור דומה.\n\nבדיקה רפואית חשובה במיוחד כאשר זו הפעם הראשונה שבה מופיע הגוש, כאשר האבחנה אינה ברורה, כאשר הממצא חוזר לאחר טיפול, או כאשר הוא אינו משתפר בפרק הזמן הצפוי.\n\n## מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?\n\nהטיפול תלוי בגודל הציסטה, בעוצמת התסמינים, בקיום זיהום ובהישנות. ציסטה קטנה שאינה כואבת ואינה מזוהמת עשויה שלא לדרוש התערבות. לעיתים ניתן להסתפק במעקב, בהקפדה על ניקיון עדין ובאמבטיות ישיבה חמימות להקלה על אי־נוחות ולעידוד ניקוז עצמוני.\n\nלפי [הנחיות NHS לטיפול בציסטה בבלוטת ברתולין](https://www.nhs.uk/conditions/bartholins-cyst/), אין לנסות לסחוט, לנקב או לנקז את הציסטה באופן עצמאי, משום שפעולות אלו עלולות לגרום לזיהום או להחמיר זיהום קיים. אם הגוש נפתח מעצמו, מומלץ לשמור על האזור נקי ויבש ולעקוב אחר כאב, חום או החמרה.\n\nכאשר קיימת מורסה כואבת, לעיתים קרובות נדרש ניקוז רפואי. פתיחה וניקוז פשוטים עשויים לספק הקלה, אך עלולים להיות קשורים להישנות אם הפתח נסגר במהירות. משום כך ניתן להשתמש בשיטות המאפשרות המשך ניקוז זמני, ובהן החדרת צנתר קטן. אפשרות נוספת היא מרסופיאליזציה — יצירת פתח ניקוז קבוע יחסית באמצעות תפירת שולי הציסטה לעור.\n\nטיפול אנטיביוטי אינו נדרש בהכרח בכל ציסטה או לאחר כל ניקוז. הוא נשקל כאשר קיימים סימני זיהום מתפשט, דלקת ברקמות הסמוכות, תסמינים מערכתיים, גורמי סיכון רפואיים מסוימים או חשד לזיהום הדורש טיפול ייעודי. [הסקירה המקצועית ב-NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK532271/) מדגישה כי בחירת הטיפול תלויה בתמונה הקלינית, באירועים קודמים ובמידת הסיכון להישנות.\n\nבמקרים חוזרים ניתן לשקול טיפול נרחב יותר. כריתת הבלוטה היא אפשרות הנשמרת בדרך כלל למצבים נבחרים, כגון הישנויות מרובות או חשד לממצא שאינו ציסטה שגרתית. כל פעולה פולשנית כרוכה בשיקולים של כאב, דימום, זיהום וצלקת, ולכן ההחלטה מתקבלת באופן פרטני.\n\n## מתי נדרש בירור נוסף או דגימת רקמה?\n\nרוב הציסטות בבלוטת ברתולין בגיל הפוריות הן שפירות. עם זאת, גיל המטופלת ומאפייני הממצא משפיעים על היקף הבירור. גוש חדש באזור בלוטת ברתולין לאחר גיל 40, ובפרט לאחר גיל המעבר, מצדיק הערכה קפדנית יותר ולעיתים ביופסיה, משום שממאירות באזור זה אמנם נדירה אך עלולה להידמות בתחילה לציסטה.\n\n[הסקירה הקלינית של NCBI בנושא Bartholin Gland Cyst](https://www.ncbi.nlm.nih.gov/books/NBK532271/) מציינת כי יש לשקול ביופסיה כאשר המטופלת מעל גיל 40 או כאשר הממצא נראה לא טיפוסי. אין פירוש הדבר שכל גוש בגיל זה הוא ממאיר; משמעות ההמלצה היא שסף הבירור נמוך יותר כדי שלא להחמיץ אבחנה נדירה אך חשובה.\n\nמאפיינים נוספים שעשויים להצדיק בירור מורחב כוללים:\n\n- גוש נוקשה, בלתי סדיר או מקובע לרקמות;\n- ממצא הגדל בהתמדה או במהירות;\n- דימום ללא הסבר ברור;\n- כיב, שינוי בעור או פצע שאינו מחלים;\n- הישנות באותו מקום לאחר טיפולים;\n- היעדר שיפור או אבחנה שאינה חד־משמעית;\n- בלוטות לימפה מוגדלות במפשעה;\n- תסמינים שאינם מתאימים לציסטה או למורסה טיפוסיות.\n\nבירור נוסף עשוי לכלול ביופסיה, הסרה של חלק מהממצא או כולו, ולעיתים הדמיה לפי שיקול רפואי. סוג הבדיקה נקבע על פי גיל, בדיקה גופנית, משך התסמינים ומידת החשד. כאשר קיים חשד לממצא חריג, אין להסתפק בטיפול חוזר כ“ציסטה” בלי בחינה מחודשת של האבחנה.\n\n## סיכום\n\nציסטה בבלוטת ברתולין נוצרת לרוב מחסימה של צינורית הניקוז ומתבטאת בגוש בצד אחד של פתח הנרתיק. ציסטה קטנה ולא כואבת עשויה להסתפק במעקב, בעוד שכאב חריף, אודם, חום, מוגלה או הפרעה בתפקוד מעלים חשד למורסה ועשויים לחייב ניקוז וטיפול נוסף. אין לנקב או לסחוט את הגוש בבית, בהתאם ל[המלצות NHS להתנהלות עם ציסטה בבלוטת ברתולין](https://www.nhs.uk/conditions/bartholins-cyst/).\n\nבדיקה חשובה כאשר הגוש חדש, כואב, חוזר, אינו משתפר או בעל מאפיינים חריגים. לאחר גיל 40 נהוג לשקול בירור נוסף ולעיתים דגימת רקמה, בהתאם לממצאים. ההבחנה בין ציסטה פשוטה, מורסה וממצא אחר אינה יכולה להתבסס באופן מהימן על תיאור בלבד.\n\n## מקורות\n\n1. NHS. **Bartholin’s cyst**:  \n   https://www.nhs.uk/conditions/bartholins-cyst/\n\n2. National Center for Biotechnology Information, NCBI Bookshelf. **Bartholin Gland Cyst – StatPearls**:  \n   https://www.ncbi.nlm.nih.gov/books/NBK532271/\n\nהטיוטה מבוססת על מקורות רפואיים מוסדיים ונועדה למידע כללי בלבד. כל טענה רפואית והנוסח המלא מחייבים ביקורת של רופא או רופאה מוסמכים לפני פרסום.\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+        "meta_description": "ד״ר גיא רופא: ציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק.",
+        "search_target": {
+          "primary_query": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+          "secondary_queries": [
+            "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף ד״ר גיא רופא",
+            "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "informational_question"
+        },
+        "internal_links": [
+          {
+            "title": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+            "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/"
+          },
+          {
+            "title": "מיומות ברחם: אפשרויות בירור וטיפול באופן כללי",
+            "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-16-topic-03-run-31931866214-attempt-1/"
+          }
+        ],
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+            "host": "guyrofe.com",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/",
+              "anchor": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-16-topic-03-run-31931866214-attempt-1/",
+              "anchor": "מיומות ברחם: אפשרויות בירור וטיפול באופן כללי",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://guyrofe.com/",
+            "observed_position": 1,
+            "observed_query": "Guy Rofe",
+            "observed_at": "2026-11-12T13:00:04.206388"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "GUYROFE_COM",
+        "content_stream": "canonical_depth",
+        "content_fingerprint": "8a5feb64c806fac42243317e95d72a771abf3bbb8f6d668e5989b731a45bf3a2",
+        "slug": "ציסטה-בבלוטת-ברתולין-תסמינים",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+          "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+          "alt_text": "איש צוות רפואי שוטף ידיים לפני טיפול, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "איש צוות רפואי שוטף ידיים לפני טיפול",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+              "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+              "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-square.jpg",
+              "sha256": "77a8f01ad291a6f437c2d06a40e190b1ea9adf445038773b9052689945c71f49",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-portrait.png",
+              "sha256": "f47716dee3beab2724f52d62429a935896642559b6760e3d948242fd80e65d8b",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "payload": {
+        "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+        "text": "ציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק.\n\nציסטה קטנה שאינה גורמת לתסמינים עשויה שלא לדרוש טיפול, אך כאב משמעותי, חום, אודם, הפרשה או גדילה מהירה עלולים להעיד על זיהום והיווצרות מורסה.\n\nמאת ד״ר גיא רופא",
+        "link": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+          "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+          "alt_text": "איש צוות רפואי שוטף ידיים לפני טיפול, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "איש צוות רפואי שוטף ידיים לפני טיפול",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+              "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+              "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-square.jpg",
+              "sha256": "77a8f01ad291a6f437c2d06a40e190b1ea9adf445038773b9052689945c71f49",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-portrait.png",
+              "sha256": "f47716dee3beab2724f52d62429a935896642559b6760e3d948242fd80e65d8b",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "payload": {
+        "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+        "text": "ציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק.\n\n• ציסטה קטנה שאינה גורמת לתסמינים עשויה שלא לדרוש טיפול, אך כאב משמעותי, חום, אודם, הפרשה או גדילה מהירה עלולים להעיד על זיהום והיווצרות מורסה.\n• גוש חדש באזור זה לאחר גיל 40, או ממצא בעל מאפיינים חריגים, מחייב הערכה רפואית ולעיתים גם דגימת רקמה.\n• המידע שלהלן הוא מידע רפואי כללי בלבד.\n\nמאת ד״ר גיא רופא",
+        "link": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+          "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+          "alt_text": "איש צוות רפואי שוטף ידיים לפני טיפול, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "איש צוות רפואי שוטף ידיים לפני טיפול",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+              "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+              "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-square.jpg",
+              "sha256": "77a8f01ad291a6f437c2d06a40e190b1ea9adf445038773b9052689945c71f49",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-portrait.png",
+              "sha256": "f47716dee3beab2724f52d62429a935896642559b6760e3d948242fd80e65d8b",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא.\n\nציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק.\n\nציסטה קטנה שאינה גורמת לתסמינים עשויה שלא לדרוש טיפול, אך כאב משמעותי, חום, אודם, הפרשה או גדילה מהירה עלולים להעיד על זיהום והיווצרות מורסה.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+          "מידע רפואי"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+          "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+          "alt_text": "איש צוות רפואי שוטף ידיים לפני טיפול, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "איש צוות רפואי שוטף ידיים לפני טיפול",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-hero.png",
+              "sha256": "ec18c0b6631ffa577798ad6ba8d0100c24520640fabb63b8dd1ad88c2162e554",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-landscape.png",
+              "sha256": "2292870c22eb2e5173e74cb5ad5db1644ca1a26ee39f8d9a9a40a1449c0482c8",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-square.jpg",
+              "sha256": "77a8f01ad291a6f437c2d06a40e190b1ea9adf445038773b9052689945c71f49",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-29-topic-88-run-46276595824-attempt-1-portrait.png",
+              "sha256": "f47716dee3beab2724f52d62429a935896642559b6760e3d948242fd80e65d8b",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 34,
+      "supported_claim_count": 34,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?",
+          "claim": "כאשר פתח הצינורית נחסם, ההפרשה עלולה להצטבר וליצור חלל מלא נוזל — ציסטה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?",
+          "claim": "גודלה עשוי לנוע מממצא קטן שכמעט אינו מורגש ועד לגוש שמפריע לישיבה, להליכה או לקיום יחסי מין.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?",
+          "claim": "לפי המידע הקליני של שירות הבריאות הלאומי הבריטי על ציסטה בבלוטת ברתולין, ציסטות קטנות עשויות להיות נטולות כאב ולהתגלות במקרה, בעוד שציסטה גדולה יותר יכולה לגרום לאי־נוחות ולנפיחות מקומית.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?",
+          "claim": "הגורם המדויק לחסימה אינו תמיד ידוע.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "מהי ציסטה בבלוטת ברתולין וכיצד היא נוצרת?",
+          "claim": "דלקת מקומית, גירוי או זיהום עשויים להשתתף בתהליך, אך לא בכל מקרה ניתן לזהות סיבה ברורה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים, ומה עשוי להעיד על זיהום?",
+          "claim": "הכאב עשוי להתפתח במהירות ולהקשות על הליכה או ישיבה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים, ומה עשוי להעיד על זיהום?",
+          "claim": "לעיתים מדובר בחיידקים המצויים באופן רגיל באזור העור, הנרתיק או מערכת העיכול, ובחלק מהמקרים עשוי להיות קשר לזיהום המועבר במגע מיני.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים, ומה עשוי להעיד על זיהום?",
+          "claim": "ההחלטה אם לבצע בדיקות לזיהומים המועברים במגע מיני מתקבלת לפי תסמינים, ממצאי הבדיקה וגורמי הסיכון האישיים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "האבחון נעשה בדרך כלל באמצעות תשאול ובדיקה גינקולוגית.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "מטרת הבדיקה היא לקבוע את מיקום הגוש, גודלו, מידת הרגישות והאם קיימים סימנים המתאימים לזיהום.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "במהלך ההערכה עשויים להיבדק:",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "- אירועים דומים בעבר וטיפולים קודמים;",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "חשוב גם לשלול מצבים אחרים העלולים להיראות כגוש באזור הפות, כגון ציסטות עוריות, דלקת בזקיק שיער, ליפומה, בקע או נגע אחר.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "אבחון עצמי על סמך מישוש בלבד אינו אמין, משום שממצאים שונים עלולים להופיע באזור דומה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ציסטה או מורסה בבלוטת ברתולין?",
+          "claim": "בדיקה רפואית חשובה במיוחד כאשר זו הפעם הראשונה שבה מופיע הגוש, כאשר האבחנה אינה ברורה, כאשר הממצא חוזר לאחר טיפול, או כאשר הוא אינו משתפר בפרק הזמן הצפוי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "הטיפול תלוי בגודל הציסטה, בעוצמת התסמינים, בקיום זיהום ובהישנות.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "ציסטה קטנה שאינה כואבת ואינה מזוהמת עשויה שלא לדרוש התערבות.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "לפי הנחיות NHS לטיפול בציסטה בבלוטת ברתולין, אין לנסות לסחוט, לנקב או לנקז את הציסטה באופן עצמאי, משום שפעולות אלו עלולות לגרום לזיהום או להחמיר זיהום קיים.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "אם הגוש נפתח מעצמו, מומלץ לשמור על האזור נקי ויבש ולעקוב אחר כאב, חום או החמרה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "פתיחה וניקוז פשוטים עשויים לספק הקלה, אך עלולים להיות קשורים להישנות אם הפתח נסגר במהירות.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "טיפול אנטיביוטי אינו נדרש בהכרח בכל ציסטה או לאחר כל ניקוז.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "הוא נשקל כאשר קיימים סימני זיהום מתפשט, דלקת ברקמות הסמוכות, תסמינים מערכתיים, גורמי סיכון רפואיים מסוימים או חשד לזיהום הדורש טיפול ייעודי.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "הסקירה המקצועית ב-NCBI Bookshelf מדגישה כי בחירת הטיפול תלויה בתמונה הקלינית, באירועים קודמים ובמידת הסיכון להישנות.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מהן אפשרויות הטיפול, ומה לא מומלץ לעשות בבית?",
+          "claim": "במקרים חוזרים ניתן לשקול טיפול נרחב יותר.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/",
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "עם זאת, גיל המטופלת ומאפייני הממצא משפיעים על היקף הבירור.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "גוש חדש באזור בלוטת ברתולין לאחר גיל 40, ובפרט לאחר גיל המעבר, מצדיק הערכה קפדנית יותר ולעיתים ביופסיה, משום שממאירות באזור זה אמנם נדירה אך עלולה להידמות בתחילה לציסטה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "הסקירה הקלינית של NCBI בנושא Bartholin Gland Cyst מציינת כי יש לשקול ביופסיה כאשר המטופלת מעל גיל 40 או כאשר הממצא נראה לא טיפוסי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "מאפיינים נוספים שעשויים להצדיק בירור מורחב כוללים:",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "- הישנות באותו מקום לאחר טיפולים;",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "בירור נוסף עשוי לכלול ביופסיה, הסרה של חלק מהממצא או כולו, ולעיתים הדמיה לפי שיקול רפואי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "סוג הבדיקה נקבע על פי גיל, בדיקה גופנית, משך התסמינים ומידת החשד.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "מתי נדרש בירור נוסף או דגימת רקמה?",
+          "claim": "כאשר קיים חשד לממצא חריג, אין להסתפק בטיפול חוזר כ“ציסטה” בלי בחינה מחודשת של האבחנה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK532271/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "ציסטה קטנה ולא כואבת עשויה להסתפק במעקב, בעוד שכאב חריף, אודם, חום, מוגלה או הפרעה בתפקוד מעלים חשד למורסה ועשויים לחייב ניקוז וטיפול נוסף.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "בדיקה חשובה כאשר הגוש חדש, כואב, חוזר, אינו משתפר או בעל מאפיינים חריגים.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bartholins-cyst/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/bartholins-cyst/",
+          "host": "nhs.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532271/",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "8a5feb64c806fac42243317e95d72a771abf3bbb8f6d668e5989b731a45bf3a2",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://guyrofe.com/ציסטה-בבלוטת-ברתולין-תסמינים/",
+        "host": "guyrofe.com",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/",
+          "anchor": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-16-topic-03-run-31931866214-attempt-1/",
+          "anchor": "מיומות ברחם: אפשרויות בירור וטיפול באופן כללי",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://guyrofe.com/",
+        "observed_position": 1,
+        "observed_query": "Guy Rofe",
+        "observed_at": "2026-11-12T13:00:04.206388"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_d292662471baebb5275b43533b19fc98f4bf956821442a13ad530e747257e1eb"
+}

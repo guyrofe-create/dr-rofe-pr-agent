@@ -1,6 +1,23 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+      "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
+      "topic": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+      "excerpt": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) ציסטה בבלוטת ברתולין היא בדרך כלל גוש שפיר הנוצר בעקבות חסימה של צינורית ניקוז סמוך לפתח הנרתיק. ציסטה קטנה שאי",
+      "generated_at": "2026-11-29T15:07:48.794236+00:00",
+      "content_stream": "canonical_depth",
+      "destination_site_key": "GUYROFE_COM",
+      "scheduled_channels": [
+        "facebook",
+        "linkedin",
+        "google_business"
+      ],
+      "cadence_week": "week-of-2026-11-29",
+      "cadence_local_date": "2026-11-29",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-11-26-topic-87-run-45858945129-attempt-1.md",
       "title": "מחלת מויאמויה: כיצד היצרות עורקי המוח גורמת לשבץ בצעירים וכיצד מאבחנים אותה | ד״ר גיא רופא",
       "topic": "מחלת מויאמויה: כיצד היצרות עורקי המוח גורמת לשבץ בצעירים וכיצד מאבחנים אותה",
@@ -480,23 +497,6 @@
       "public_execution_allowed": false,
       "source_brief": "opportunity_drafts/health-news-eec5def669b3799c.json",
       "analyzed_news_url": "https://www.ynet.co.il/health/article/bkfi7tjsfx"
-    },
-    {
-      "path": "content_drafts/2026-10-04-topic-07-run-37200043175-attempt-1.md",
-      "title": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה | ד״ר גיא רופא",
-      "topic": "דימום רחמי חריג - סיבות אפשריות ומתי לפנות לבדיקה",
-      "excerpt": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) דימום רחמי חריג הוא דימום השונה מהדפוס הרגיל מבחינת העיתוי, התדירות, משך הדימום או הכמות. ברוב המקרים אין מדובר במצב מסוכן, אך",
-      "generated_at": "2026-10-04T11:50:22.485303+00:00",
-      "content_stream": "canonical_depth",
-      "destination_site_key": "GUYROFE_COM",
-      "scheduled_channels": [
-        "facebook",
-        "linkedin",
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-10-04",
-      "cadence_local_date": "2026-10-04",
-      "public_execution_allowed": false
     }
   ]
 }
