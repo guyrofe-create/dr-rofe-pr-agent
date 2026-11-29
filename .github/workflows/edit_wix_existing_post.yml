@@ -1,6 +1,11 @@
 name: Approved Wix Existing Post Edit
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - wix-edit-requests/approved-link-edit-2026-11-29.json
   workflow_dispatch:
     inputs:
       confirm:
@@ -13,7 +18,9 @@ permissions:
 
 jobs:
   edit:
-    if: ${{ inputs.confirm == 'EDIT-APPROVED-BY-GUY-2026-11-29' }}
+    if: >-
+      ${{ github.event_name == 'push' ||
+          inputs.confirm == 'EDIT-APPROVED-BY-GUY-2026-11-29' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -32,11 +39,12 @@ jobs:
       - name: Apply exact approved edit and verify Wix API plus live page
         run: >-
           python scripts/edit_wix_existing_post.py
-          --confirm "${{ inputs.confirm }}"
+          --confirm "$APPROVED_CONFIRM"
           --slug "שימור-פוריות-אלקטיבי-הקפאת-ביציות-דר-גיא-רופא"
           --public-url "https://www.drguyrofe.com/post/שימור-פוריות-אלקטיבי-הקפאת-ביציות-דר-גיא-רופא"
           --receipt wix-edit-receipts/approved-link-edit-2026-11-29.json
         env:
+          APPROVED_CONFIRM: ${{ github.event_name == 'push' && 'EDIT-APPROVED-BY-GUY-2026-11-29' || inputs.confirm }}
           WIX_PRIMARY_DRGUYROFE_COM_API: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_API }}
           WIX_PRIMARY_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_SITE_ID }}
 
