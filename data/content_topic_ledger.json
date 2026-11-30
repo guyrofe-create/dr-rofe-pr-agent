@@ -3893,7 +3893,7 @@
       "topic": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
       "normalized_topic": "מחלת אדיסון מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
       "first_seen_at": "2026-11-30T18:28:01.847569+00:00",
-      "last_seen_at": "2026-11-30T18:28:01.847569+00:00",
+      "last_seen_at": "2026-11-30T18:31:57Z",
       "titles": [
         "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא"
       ],
@@ -3913,6 +3913,21 @@
           "source": "autonomous_content",
           "stream": "health_news",
           "draft_path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-11-30T18:28:01.847569+00:00",
+          "source": "draft",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-11-30T18:31:57Z",
+          "source": "approval_bundle",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md",
+          "approval_id": "apr_18413bdf8e4156809bebd39f52bfabb4f78c9f9276aabcac5e4b23ff59f04243"
         }
       ]
     }
