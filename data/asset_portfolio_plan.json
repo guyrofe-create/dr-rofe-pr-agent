@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-11-26T14:05:12.271746+00:00",
+  "generated_at": "2026-11-30T15:52:13.458291+00:00",
   "objective": "Maximize accurate first-page and discovery visibility with the existing asset portfolio.",
   "policy": "Effort follows authority, measured visibility, audience fit and control; account count alone is not a success metric.",
   "asset_count": 67,
@@ -14,7 +14,7 @@
   "audit_complete_count": 5,
   "action_required_count": 62,
   "focus_cohort_policy": "Rotate new future publications across up to 12 highest-authority eligible assets; never edit existing content merely to fill inventory.",
-  "focus_cohort_count": 12,
+  "focus_cohort_count": 11,
   "focus_cohort": [
     {
       "platform": "Canonical website",
@@ -63,13 +63,6 @@
       "url": "https://www.slideshare.net/DrGuyRofe",
       "tier": "B",
       "priority": 75,
-      "effort": "selective"
-    },
-    {
-      "platform": "Blogger",
-      "url": "https://guyrofe.blogspot.com/",
-      "tier": "B",
-      "priority": 70,
       "effort": "selective"
     },
     {
@@ -231,8 +224,8 @@
       "effort": "core",
       "reason": "High-authority owned or identity asset; maintain facts, freshness and measurement.",
       "next_action": "audit_facts_then_measure_and_maintain",
-      "reachability": "access_restricted_or_anti_bot",
-      "http_status": 429,
+      "reachability": "http_error",
+      "http_status": 999,
       "final_url": "https://www.linkedin.com/in/guyrofe",
       "content_audit": "manual_required",
       "title": null,
@@ -245,7 +238,7 @@
       "schema_types": [],
       "seo_issues": [],
       "action_checklist": [
-        "manual_browser_audit"
+        "read_only_confirm_public_url_before_future_publication"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
@@ -514,7 +507,7 @@
       "final_url": "https://www.facebook.com/drguyrofe",
       "content_audit": "complete",
       "title": "ד״ר גיא רופא - יוצר תוכן רפואי | Haifa",
-      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 5 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
+      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 4 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
       "canonical": "https://www.facebook.com/drguyrofe",
       "noindex": false,
       "entity_in_title": true,
@@ -833,30 +826,27 @@
       "status": "content_audit_required",
       "controlled": true,
       "automation": "draft_then_approval",
-      "future_publication_eligible": true,
+      "future_publication_eligible": false,
       "existing_content_mutation_allowed": false,
       "page_one": false,
       "effort": "selective",
       "reason": "Use only when the platform can carry unique, audience-native material or a factual profile improvement.",
       "next_action": "one_time_audit_then_use_only_for_unique_fit",
-      "reachability": "reachable",
-      "http_status": 200,
-      "final_url": "https://guyrofe.blogspot.com/",
-      "content_audit": "complete",
-      "title": "Rotem - First Week",
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 429,
+      "final_url": "https://www.google.com/sorry/index?continue=https://guyrofe.blogspot.com/&q=EgSHd29yGPy2ttgGIi195F2IpC_MtLBoPb9osUilnaaIGj6QpUVsjJ4oOV5aPm_fShxYhNtG2f5IR44yAnJSWgFDYOHenszUisH5Xg",
+      "content_audit": "manual_required",
+      "title": null,
       "meta_description": null,
-      "canonical": "http://guyrofe.blogspot.com/",
-      "noindex": false,
-      "entity_in_title": false,
-      "entity_in_page": true,
-      "official_link_present": true,
+      "canonical": null,
+      "noindex": null,
+      "entity_in_title": null,
+      "entity_in_page": null,
+      "official_link_present": null,
       "schema_types": [],
-      "seo_issues": [
-        "missing_meta_description"
-      ],
+      "seo_issues": [],
       "action_checklist": [
-        "record_missing_meta_description_for_future_publication_routing",
-        "require_entity_name_in_new_future_publications",
+        "manual_browser_audit",
         "complete_registered_factual_audit"
       ],
       "audit_complete": false,
@@ -1057,25 +1047,21 @@
       "effort": "resolve_or_hold",
       "reason": "Do not spend editorial effort until the access, product or ownership blocker is resolved.",
       "next_action": "resolve_exact_blocker_before_any_content",
-      "reachability": "reachable",
-      "http_status": 200,
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 429,
       "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fguy_rofe_md%2F&is_from_rle",
-      "content_audit": "complete",
-      "title": "Instagram",
-      "meta_description": "Create an account or log in to Instagram - Share what you're into with the people who get you.",
-      "canonical": "https://www.instagram.com/",
-      "noindex": false,
-      "entity_in_title": false,
-      "entity_in_page": false,
-      "official_link_present": false,
+      "content_audit": "manual_required",
+      "title": null,
+      "meta_description": null,
+      "canonical": null,
+      "noindex": null,
+      "entity_in_title": null,
+      "entity_in_page": null,
+      "official_link_present": null,
       "schema_types": [],
-      "seo_issues": [
-        "missing_entity_name",
-        "h1_count_not_one"
-      ],
+      "seo_issues": [],
       "action_checklist": [
-        "record_missing_entity_name_for_future_publication_routing",
-        "record_h1_count_not_one_for_future_publication_routing"
+        "manual_browser_audit"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
@@ -1828,8 +1814,8 @@
       "effort": "quarantine",
       "reason": "Low-quality mirror/network risk outweighs routine publishing value.",
       "next_action": "no_automation_no_cross_link_network",
-      "reachability": "access_restricted_or_anti_bot",
-      "http_status": 429,
+      "reachability": "not_found",
+      "http_status": 410,
       "final_url": "https://dr-guy-rofe.creator-spring.com/",
       "content_audit": "manual_required",
       "title": null,
@@ -1842,7 +1828,7 @@
       "schema_types": [],
       "seo_issues": [],
       "action_checklist": [
-        "manual_browser_audit"
+        "read_only_confirm_public_url_before_future_publication"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
@@ -2133,21 +2119,29 @@
       "effort": "quarantine",
       "reason": "Low-quality mirror/network risk outweighs routine publishing value.",
       "next_action": "no_automation_no_cross_link_network",
-      "reachability": "access_restricted_or_anti_bot",
-      "http_status": 401,
+      "reachability": "reachable",
+      "http_status": 200,
       "final_url": "https://www.minds.com/drguyrofe",
-      "content_audit": "manual_required",
-      "title": null,
+      "content_audit": "complete",
+      "title": "Minds",
       "meta_description": null,
       "canonical": null,
-      "noindex": null,
-      "entity_in_title": null,
-      "entity_in_page": null,
-      "official_link_present": null,
+      "noindex": false,
+      "entity_in_title": false,
+      "entity_in_page": false,
+      "official_link_present": false,
       "schema_types": [],
-      "seo_issues": [],
+      "seo_issues": [
+        "missing_meta_description",
+        "missing_entity_name",
+        "missing_canonical",
+        "h1_count_not_one"
+      ],
       "action_checklist": [
-        "manual_browser_audit"
+        "record_missing_meta_description_for_future_publication_routing",
+        "record_missing_entity_name_for_future_publication_routing",
+        "record_missing_canonical_for_future_publication_routing",
+        "record_h1_count_not_one_for_future_publication_routing"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
