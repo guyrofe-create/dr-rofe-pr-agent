@@ -1858,6 +1858,17 @@
         "https://www.facebook.com/122217690410942441",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppWjJWQ3VNZlQ0Vk9pdEoyS3hmUXlB"
       ]
+    },
+    "expired:apr_2e966747adddf5ec161f2574b4369207c01610995c977dd20901df9eaacd0d73:2026-08-05T12:45:56Z": {
+      "recorded_at": "2026-11-30T00:03:43.010648+00:00",
+      "approval_id": "apr_2e966747adddf5ec161f2574b4369207c01610995c977dd20901df9eaacd0d73",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-05-topic-90-run-30989560897-attempt-1.md",
+      "published_approval_id": "apr_2e966747adddf5ec161f2574b4369207c01610995c977dd20901df9eaacd0d73",
+      "campaign_result": "content_drafts/campaigns/2026-08-05-topic-90-run-30989560897-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1/"
+      ]
     }
   }
 }
