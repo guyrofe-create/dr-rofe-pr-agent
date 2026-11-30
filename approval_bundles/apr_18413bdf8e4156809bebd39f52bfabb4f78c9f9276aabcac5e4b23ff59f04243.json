@@ -1,0 +1,713 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-11-30T18:31:57Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md",
+  "source_draft_sha256": "68475708ce021b8c4cb821391603dbf05a371aacd69d12a03178ccaa9aabfcc2",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/mesh/D000224",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441994/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nice.org.uk/guidance/NG243",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+    "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+    "alt_text": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן.",
+    "source_type": "wikimedia_commons_licensed_photo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Primary_endocrine_organs-1.png",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Primary_endocrine_organs-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "RWhitwam",
+    "license_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+    "generation_model": "",
+    "generation_prompt": "",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+        "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+        "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-square.jpg",
+        "sha256": "8eb8e4ab4a8489cf913fd7ff9b0da32438ab4e4ba171bf001d14f3bf99dd4fda",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-portrait.png",
+        "sha256": "e0eecb506dbc5804b736af2c567dcc900850c1dc89da594a1dbdfaece4b961a2",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
+        "cms_title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+        "markdown": "# מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\n**התשובה הקצרה:** במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון. המחסור באלדוסטרון גורם לאובדן נתרן ומים ולירידה בנפח הדם, ואילו המחסור בקורטיזול מחליש את יכולת כלי הדם לשמור על לחץ דם תקין. במקביל, הגוף מייצר כמויות גדולות של ACTH בניסיון להפעיל את הבלוטות; תהליך זה מגביר גם את גירוי המלנוציטים ולכן עלול להכהות את העור והריריות. החמרה מהירה הכוללת חולשה קיצונית, הקאות, כאבי בטן, בלבול, התייבשות או לחץ דם נמוך עלולה להעיד על **משבר אדרנלי — מצב חירום מסכן חיים המחייב טיפול מיידי**.\n\nמחלת אדיסון, המכונה גם אי־ספיקה ראשונית של יותרת הכליה, עשויה להתפתח בהדרגה ולהתחפש לעייפות, ירידה בתיאבון או מחלה כללית. הבנת הקשר בין ההורמונים החסרים לבין התסמינים מסייעת לזהות את המחלה לפני שמתרחשת הידרדרות חריפה.\n\n## מהי מחלת אדיסון ומה משתבש בבלוטות יותרת הכליה?\n\nבלוטות יותרת הכליה הן שתי בלוטות קטנות הממוקמות מעל הכליות. קליפת הבלוטה מייצרת כמה הורמונים חיוניים, ובהם קורטיזול ואלדוסטרון. קורטיזול משתתף בוויסות לחץ הדם, חילוף החומרים, רמת הסוכר והתגובה למצבי דחק. אלדוסטרון מסייע לכליות לשמור נתרן ומים ולהפריש אשלגן, ובכך תורם לשמירת נפח הדם ולחץ הדם.\n\nבמחלת אדיסון נגרם נזק לקליפת יותרת הכליה, ולכן הייצור של שני ההורמונים נפגע. במדינות רבות הסיבה השכיחה היא תהליך אוטואימוני, שבו מערכת החיסון תוקפת בטעות את רקמת הבלוטה. סיבות אחרות כוללות זיהומים מסוימים, דימום לתוך הבלוטות, מחלות גנטיות, חדירה של מחלה ממארת ופגיעה בעקבות טיפולים מסוימים. ההגדרה המוסדית של מחלת אדיסון ב־[מאגר MeSH של הספרייה הלאומית לרפואה בארצות הברית](https://www.ncbi.nlm.nih.gov/mesh/D000224) מתארת הרס מתקדם של קליפת יותרת הכליה, המביא לחסר באלדוסטרון ובהידרוקורטיזון.\n\nחשוב להבדיל בין אי־ספיקה ראשונית, שבה הבעיה נמצאת בבלוטות עצמן, לבין אי־ספיקה שניונית או שלישונית, הנובעת מפגיעה בהפרשת ACTH מבלוטת יותרת המוח או מירידה באותות שמקורם בהיפותלמוס. באי־ספיקה שניונית בדרך כלל אין חסר משמעותי באלדוסטרון, ולכן היפרפיגמנטציה ועלייה באשלגן אופייניות יותר למחלת אדיסון הראשונית.\n\n## מדוע לחץ הדם יורד?\n\nירידת לחץ הדם במחלת אדיסון נובעת משילוב של חסר באלדוסטרון וחסר בקורטיזול. בהיעדר כמות מספקת של אלדוסטרון, הכליות אינן שומרות די נתרן. הנתרן מופרש בשתן, מים נגררים בעקבותיו, נפח הנוזלים בכלי הדם יורד ועלולה להתפתח התייבשות. במקביל, הפרשת האשלגן נפגעת ולכן רמתו בדם עשויה לעלות.\n\nהמחסור בנוזלים ובנתרן מסביר מדוע חלק מהאנשים חווים סחרחורת, טשטוש או תחושת עילפון בעת מעבר משכיבה או ישיבה לעמידה. תופעה זו נקראת תת־לחץ דם תנוחתי. לעיתים מתפתח גם חשק חריג למזון מלוח, המשקף את אובדן הנתרן.\n\nגם לקורטיזול תפקיד חשוב. הוא מסייע לשמור על תגובה תקינה של כלי הדם לחומרים המכווצים אותם, ובהם קטכולאמינים. כאשר רמת הקורטיזול נמוכה, כלי הדם מתקשים לשמור על טונוס תקין ולחץ הדם עלול לרדת עוד יותר. לפי [הסקירה הקלינית על מחלת אדיסון ב־NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK441994/), לחץ דם נמוך, ירידה בנתרן, עלייה באשלגן ולעיתים ירידה ברמת הסוכר עשויים להופיע באי־ספיקה ראשונית, ובמצב חריף הם עלולים להתקדם להתייבשות, קריסה ומצב של הלם.\n\nלכן מתן נוזלים בלבד לא תמיד מתקן את המצב במשבר אדרנלי. כל עוד חסר הקורטיזול אינו מטופל, הפגיעה בטונוס כלי הדם ובתגובה ההמודינמית עלולה להימשך.\n\n## מדוע העור והריריות מתכהים?\n\nכאשר בלוטות יותרת הכליה אינן מייצרות די קורטיזול, המוח מזהה את החסר ומנסה לעודד אותן לעבוד. בלוטת יותרת המוח מגבירה לשם כך את הפרשת ההורמון ACTH. אולם במחלת אדיסון הבלוטות הפגועות אינן מסוגלות להגיב באופן מספק, ולכן רמת ACTH נשארת גבוהה.\n\nACTH נוצר מחלבון־מוצא בשם POMC, שממנו נוצרים גם פפטידים בעלי פעילות הדומה להורמון המגרה מלנוציטים. בנוסף, ACTH עצמו מסוגל להפעיל קולטנים הקשורים לייצור מלנין. התוצאה עשויה להיות היפרפיגמנטציה — התכהות הדרגתית של העור ושל ריריות מסוימות.\n\nההתכהות אינה תמיד אחידה. היא עשויה לבלוט בקפלי כפות הידיים, במרפקים, בפרקי האצבעות, בצלקות, באזורים הנתונים ללחץ או לחיכוך, סביב הפטמות, בשפתיים ובחלל הפה. לעיתים היא נראית כשיזוף שאינו מוסבר בחשיפה לשמש. [הסקירה המקצועית של NCBI על מחלת אדיסון](https://www.ncbi.nlm.nih.gov/books/NBK441994/) מציינת כי יש לבדוק גם את החניכיים, רירית הלחיים, גבולות השפתיים, מיטות הציפורניים וקפלי כפות הידיים.\n\nהיעדר התכהות אינו שולל את המחלה. היפרפיגמנטציה עשויה להיות עדינה, לא להופיע בשלבים מוקדמים או להיות קשה יותר לזיהוי בגוני עור מסוימים. מנגד, עור כהה כשלעצמו אינו מעיד על מחלת אדיסון. המשמעות הרפואית נוצרת כאשר שינוי חדש בגוון העור מופיע לצד תסמינים כגון חולשה, ירידה במשקל, לחץ דם נמוך, בחילות או תשוקה למלח.\n\n## אילו סימנים צריכים לעורר חשד למחלת אדיסון?\n\nהמחלה מתפתחת לעיתים לאורך שבועות או חודשים. התסמינים הראשונים אינם ייחודיים ולכן ניתן לייחס אותם בטעות לעומס, לזיהום ממושך, לדיכאון, להפרעת עיכול או לתזונה לא מספקת. תסמינים אפשריים כוללים:\n\n- עייפות מתמשכת וחולשת שרירים;\n- ירידה בתיאבון ובמשקל;\n- בחילות, הקאות, כאבי בטן או שלשול;\n- סחרחורת, בעיקר בעת קימה;\n- לחץ דם נמוך;\n- תשוקה בולטת למזון מלוח;\n- כאבי שרירים או מפרקים;\n- התכהות חדשה של העור או רירית הפה;\n- שינויים במצב הרוח, עצבנות או קושי בריכוז;\n- נטייה לרמת סוכר נמוכה, במיוחד בילדים.\n\nעל פי [הנחיית NICE לזיהוי ולטיפול באי־ספיקה אדרנלית](https://www.nice.org.uk/guidance/ng243/chapter/recommendations), השילוב של תסמינים קליניים עם ממצאים כגון תת־לחץ דם תנוחתי, ירידה בנתרן, עלייה באשלגן או היפוגליקמיה צריך להגביר את החשד לאי־ספיקה אדרנלית. ([nice.org.uk](https://www.nice.org.uk/guidance/ng243/chapter/recommendations))\n\nהבירור עשוי לכלול בדיקת קורטיזול בשעות הבוקר, מדידת ACTH, בדיקות נתרן, אשלגן וגלוקוז ולעיתים מבחן גירוי באמצעות ACTH סינתטי. במחלת אדיסון טיפוסית רמת הקורטיזול נמוכה ורמת ACTH גבוהה. בדיקות נוספות נועדו לברר את הסיבה ולזהות מחלות אוטואימוניות נלוות.\n\nעם זאת, אם קיים חשד למשבר אדרנלי, אין להמתין להשלמת הבירור. אפשר לקחת דגימות דם לפני הטיפול אם הדבר אינו מעכב אותו, אך הצלת החיים קודמת לאישור מעבדתי.\n\n## כיצד מזהים משבר אדרנלי ומה עושים?\n\nמשבר אדרנלי הוא החמרה חריפה שבה לגוף אין די קורטיזול כדי להתמודד עם דרישה פיזיולוגית מוגברת. הוא עלול להתרחש אצל אדם שטרם אובחן, או אצל מי שמטופל אך חווה זיהום, חום, הקאות, שלשולים, פציעה, ניתוח או אירוע דחק גופני אחר. הפסקה פתאומית של טיפול ממושך בסטרואידים עלולה אף היא לגרום לאי־ספיקה אדרנלית חריפה, אף שאין מדובר בהכרח במחלת אדיסון ראשונית.\n\nסימני האזהרה המרכזיים הם החמרה מהירה בחולשה, הקאות חוזרות, כאב בטן עז, סחרחורת קשה, ישנוניות, בלבול, התייבשות, דופק מהיר, לחץ דם נמוך, עילפון או אובדן הכרה. עלולים להופיע גם ירידה ברמת הסוכר, ירידה בנתרן, עלייה באשלגן, פרכוסים והלם. [NICE מגדיר לחץ דם נמוך, קריסה של מחזור הדם, היפונתרמיה, היפוגליקמיה ושינוי במצב ההכרה כסימנים המחייבים לשקול משבר אדרנלי](https://www.nice.org.uk/guidance/ng243/chapter/recommendations). ([nice.org.uk](https://www.nice.org.uk/guidance/ng243/chapter/recommendations))\n\nזהו מצב חירום. כאשר עולה חשד למשבר אדרנלי יש להזעיק מיד שירותי חירום ולהגיע לבית חולים. אצל אדם שאובחן מראש וקיבל ערכת הידרוקורטיזון לשעת חירום, יש לפעול בהתאם לתוכנית החירום ולהדרכה שקיבל — אך ההזרקה אינה מחליפה פינוי לבית חולים.\n\nהטיפול המקובל כולל הידרוקורטיזון בהזרקה ומתן מהיר של תמיסת מלח דרך הווריד, לצד ניטור לחץ הדם, הדופק, האלקטרוליטים והגלוקוז וטיפול בגורם שהוביל למשבר. [הנחיית NICE לניהול משבר אדרנלי במבוגרים](https://www.nice.org.uk/guidance/ng243/chapter/recommendations) מדגישה כי יש לתת הידרוקורטיזון מיד כאשר המשבר נחשד, בלי לעכב את הטיפול לצורך אישור האבחנה. ([nice.org.uk](https://www.nice.org.uk/guidance/ng243/chapter/recommendations))\n\n## טיפול קבוע ומניעת משבר\n\nהטיפול במחלת אדיסון מבוסס על השלמת ההורמונים החסרים. בדרך כלל נדרש גלוקוקורטיקואיד להחלפת הקורטיזול ומינרלוקורטיקואיד להחלפת פעילות האלדוסטרון. המינון מותאם לפי תסמינים, לחץ דם, משקל, רמות אלקטרוליטים ולעיתים פעילות רנין.\n\nבזמן מחלה חריפה או דחק גופני הגוף הבריא מייצר יותר קורטיזול. מאחר שבמחלת אדיסון הבלוטות אינן מסוגלות לבצע התאמה זו, נדרשת תוכנית ברורה להגדלת מינון הגלוקוקורטיקואידים בהתאם להנחיה רפואית. הקאות או שלשולים משמעותיים עלולים למנוע ספיגה של תרופה הנלקחת דרך הפה, ולכן הם מחייבים התייחסות דחופה.\n\n[המלצות NICE למניעת משבר אדרנלי](https://www.nice.org.uk/guidance/ng243/chapter/recommendations) כוללות הדרכה להתאמת המינון בזמן דחק פיזיולוגי, נשיאת זיהוי רפואי מתאים והחזקת ערכת חירום במקרים שבהם היא נדרשת. ([nice.org.uk](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations)) המטרה אינה רק להשלים הורמונים ביום־יום, אלא גם להכין מראש מענה למצבים שבהם הצורך בקורטיזול עולה במהירות.\n\n## סיכום\n\nבמחלת אדיסון הירידה בלחץ הדם נובעת בעיקר מאובדן נתרן ומים עקב חסר באלדוסטרון, לצד פגיעה ביכולת כלי הדם לשמור על טונוס תקין בשל חסר בקורטיזול. התכהות העור נוצרת בעקבות עלייה ב־ACTH ובפעילות המלנוציטית, והיא אופיינית לאי־ספיקה ראשונית אך אינה מופיעה בכל מקרה.\n\nעייפות, ירידה במשקל, סחרחורת בעמידה, תשוקה למלח והיפרפיגמנטציה חדשה הם שילוב המצדיק בירור רפואי. לעומת זאת, הידרדרות מהירה עם הקאות, כאבי בטן, בלבול, התייבשות, עילפון או לחץ דם נמוך עלולה להצביע על משבר אדרנלי. בהתאם ל[הנחיית NICE העדכנית לאי־ספיקה אדרנלית](https://www.nice.org.uk/guidance/NG243), חשד למשבר מחייב טיפול חירום מיידי ואין להמתין לאישור מעבדתי. ([nice.org.uk](https://www.nice.org.uk/guidance/NG243))\n\nהמידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני ואינו מחליף הערכה רפואית. כל טענה רפואית בטיוטה מחייבת בדיקת רופא או רופאה וביקורת אנושית מקצועית לפני פרסום.\n\n## מקורות\n\n1. NICE. [Adrenal insufficiency: identification and management — NG243](https://www.nice.org.uk/guidance/NG243).\n2. NICE. [Adrenal insufficiency: identification and management — Recommendations](https://www.nice.org.uk/guidance/ng243/chapter/recommendations).\n3. National Center for Biotechnology Information. [Addison Disease — StatPearls, NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK441994/).\n4. U.S. National Library of Medicine. [Addison Disease — Medical Subject Headings](https://www.ncbi.nlm.nih.gov/mesh/D000224).\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)\n- [nice.org.uk](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations)",
+        "canonical_url": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+        "meta_description": "ד״ר גיא רופא: במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון.",
+        "search_target": {
+          "primary_query": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+          "secondary_queries": [
+            "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים ד״ר גיא רופא",
+            "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+            "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/"
+          },
+          {
+            "title": "מחלת קסטלמן: מדוע בלוטות הלימפה גדלות וכיצד מבדילים בין מחלה חד־מוקדית לרב־מוקדית",
+            "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%a7%d7%a1%d7%98%d7%9c%d7%9e%d7%9f-%d7%9e%d7%93%d7%95%d7%a2-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%9c%d7%99%d7%9e%d7%a4%d7%94/"
+          }
+        ],
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/",
+              "anchor": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%a7%d7%a1%d7%98%d7%9c%d7%9e%d7%9f-%d7%9e%d7%93%d7%95%d7%a2-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%9c%d7%99%d7%9e%d7%a4%d7%94/",
+              "anchor": "מחלת קסטלמן: מדוע בלוטות הלימפה גדלות וכיצד מבדילים בין מחלה חד־מוקדית לרב־מוקדית",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": 15,
+            "observed_query": "Dr. Guy Rofe",
+            "observed_at": "2026-11-12T13:00:04.206388"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "e5db45aa53043718aa0200197b3bd9dc04640dcd689f3fd4ccc74be2b722d411",
+        "slug": "מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+          "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+          "alt_text": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Primary_endocrine_organs-1.png",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Primary_endocrine_organs-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "RWhitwam",
+          "license_name": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+              "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+              "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-square.jpg",
+              "sha256": "8eb8e4ab4a8489cf913fd7ff9b0da32438ab4e4ba171bf001d14f3bf99dd4fda",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-portrait.png",
+              "sha256": "e0eecb506dbc5804b736af2c567dcc900850c1dc89da594a1dbdfaece4b961a2",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "payload": {
+        "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
+        "text": "התשובה הקצרה: במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון.\n\nהמחסור באלדוסטרון גורם לאובדן נתרן ומים ולירידה בנפח הדם, ואילו המחסור בקורטיזול מחליש את יכולת כלי הדם לשמור על לחץ דם תקין.\n\nמאת ד״ר גיא רופא\n\nקרדיט תמונה: Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+        "link": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+          "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+          "alt_text": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Primary_endocrine_organs-1.png",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Primary_endocrine_organs-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "RWhitwam",
+          "license_name": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+              "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+              "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-square.jpg",
+              "sha256": "8eb8e4ab4a8489cf913fd7ff9b0da32438ab4e4ba171bf001d14f3bf99dd4fda",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-portrait.png",
+              "sha256": "e0eecb506dbc5804b736af2c567dcc900850c1dc89da594a1dbdfaece4b961a2",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "payload": {
+        "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
+        "text": "התשובה הקצרה: במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון.\n\n• המחסור באלדוסטרון גורם לאובדן נתרן ומים ולירידה בנפח הדם, ואילו המחסור בקורטיזול מחליש את יכולת כלי הדם לשמור על לחץ דם תקין.\n• במקביל, הגוף מייצר כמויות גדולות של ACTH בניסיון להפעיל את הבלוטות; תהליך זה מגביר גם את גירוי המלנוציטים ולכן עלול להכהות את העור והריריות.\n• החמרה מהירה הכוללת חולשה קיצונית, הקאות, כאבי בטן, בלבול, התייבשות או לחץ דם נמוך עלולה להעיד על משבר אדרנלי — מצב חירום מסכן חיים המחייב טיפול מיידי.\n\nמאת ד״ר גיא רופא\n\nקרדיט תמונה: Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+        "link": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+          "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+          "alt_text": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Primary_endocrine_organs-1.png",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Primary_endocrine_organs-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "RWhitwam",
+          "license_name": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+              "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+              "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-square.jpg",
+              "sha256": "8eb8e4ab4a8489cf913fd7ff9b0da32438ab4e4ba171bf001d14f3bf99dd4fda",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-portrait.png",
+              "sha256": "e0eecb506dbc5804b736af2c567dcc900850c1dc89da594a1dbdfaece4b961a2",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "blogger_blog",
+      "platform": "Blogger",
+      "asset": "configured Blogger blog",
+      "payload": {
+        "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
+        "html": "<h2>מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא</h2><p>מאת ד״ר גיא רופא</p><p>התשובה הקצרה: במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון.</p><p>המחסור באלדוסטרון גורם לאובדן נתרן ומים ולירידה בנפח הדם, ואילו המחסור בקורטיזול מחליש את יכולת כלי הדם לשמור על לחץ דם תקין.</p>\n<p><small>קרדיט תמונה: Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons</small></p>",
+        "link": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+        "image": {
+          "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+          "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+          "alt_text": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "דגם אנטומי של גוף האדם המציג את הכליות ואת בלוטות יותרת הכליה הקטנות שמעליהן.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Primary_endocrine_organs-1.png",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Primary_endocrine_organs-1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "RWhitwam",
+          "license_name": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "Primary endocrine organs-1.png — RWhitwam; CC BY-SA 4.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-hero.png",
+              "sha256": "c2cff40428ca64e72472b3d3de7e83aa53aebc55d056128e6cb930f12c7c2b8a",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-landscape.png",
+              "sha256": "f9abb65d80de9ea6eddbc9d34e3e7f56510f8d2ccd18e864c9c2becfdea8fca4",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-square.jpg",
+              "sha256": "8eb8e4ab4a8489cf913fd7ff9b0da32438ab4e4ba171bf001d14f3bf99dd4fda",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-11-30-topic-86-run-46484463986-attempt-1-portrait.png",
+              "sha256": "e0eecb506dbc5804b736af2c567dcc900850c1dc89da594a1dbdfaece4b961a2",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 27,
+      "supported_claim_count": 27,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי מחלת אדיסון ומה משתבש בבלוטות יותרת הכליה?",
+          "claim": "סיבות אחרות כוללות זיהומים מסוימים, דימום לתוך הבלוטות, מחלות גנטיות, חדירה של מחלה ממארת ופגיעה בעקבות טיפולים מסוימים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/mesh/D000224"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "הנתרן מופרש בשתן, מים נגררים בעקבותיו, נפח הנוזלים בכלי הדם יורד ועלולה להתפתח התייבשות.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "במקביל, הפרשת האשלגן נפגעת ולכן רמתו בדם עשויה לעלות.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "המחסור בנוזלים ובנתרן מסביר מדוע חלק מהאנשים חווים סחרחורת, טשטוש או תחושת עילפון בעת מעבר משכיבה או ישיבה לעמידה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "כאשר רמת הקורטיזול נמוכה, כלי הדם מתקשים לשמור על טונוס תקין ולחץ הדם עלול לרדת עוד יותר.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "לפי הסקירה הקלינית על מחלת אדיסון ב־NCBI Bookshelf, לחץ דם נמוך, ירידה בנתרן, עלייה באשלגן ולעיתים ירידה ברמת הסוכר עשויים להופיע באי־ספיקה ראשונית, ובמצב חריף הם עלולים להתקדם להתייבשות, קריסה ומצב של הלם.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע לחץ הדם יורד?",
+          "claim": "כל עוד חסר הקורטיזול אינו מטופל, הפגיעה בטונוס כלי הדם ובתגובה ההמודינמית עלולה להימשך.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע העור והריריות מתכהים?",
+          "claim": "התוצאה עשויה להיות היפרפיגמנטציה — התכהות הדרגתית של העור ושל ריריות מסוימות.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע העור והריריות מתכהים?",
+          "claim": "היא עשויה לבלוט בקפלי כפות הידיים, במרפקים, בפרקי האצבעות, בצלקות, באזורים הנתונים ללחץ או לחיכוך, סביב הפטמות, בשפתיים ובחלל הפה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "מדוע העור והריריות מתכהים?",
+          "claim": "היפרפיגמנטציה עשויה להיות עדינה, לא להופיע בשלבים מוקדמים או להיות קשה יותר לזיהוי בגוני עור מסוימים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK441994/"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת אדיסון?",
+          "claim": "המחלה מתפתחת לעיתים לאורך שבועות או חודשים.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת אדיסון?",
+          "claim": "על פי הנחיית NICE לזיהוי ולטיפול באי־ספיקה אדרנלית, השילוב של תסמינים קליניים עם ממצאים כגון תת־לחץ דם תנוחתי, ירידה בנתרן, עלייה באשלגן או היפוגליקמיה צריך להגביר את החשד לאי־ספיקה אדרנלית.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת אדיסון?",
+          "claim": "הבירור עשוי לכלול בדיקת קורטיזול בשעות הבוקר, מדידת ACTH, בדיקות נתרן, אשלגן וגלוקוז ולעיתים מבחן גירוי באמצעות ACTH סינתטי.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת אדיסון?",
+          "claim": "אפשר לקחת דגימות דם לפני הטיפול אם הדבר אינו מעכב אותו, אך הצלת החיים קודמת לאישור מעבדתי.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "כיצד מזהים משבר אדרנלי ומה עושים?",
+          "claim": "הוא עלול להתרחש אצל אדם שטרם אובחן, או אצל מי שמטופל אך חווה זיהום, חום, הקאות, שלשולים, פציעה, ניתוח או אירוע דחק גופני אחר.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "כיצד מזהים משבר אדרנלי ומה עושים?",
+          "claim": "הפסקה פתאומית של טיפול ממושך בסטרואידים עלולה אף היא לגרום לאי־ספיקה אדרנלית חריפה, אף שאין מדובר בהכרח במחלת אדיסון ראשונית.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "כיצד מזהים משבר אדרנלי ומה עושים?",
+          "claim": "עלולים להופיע גם ירידה ברמת הסוכר, ירידה בנתרן, עלייה באשלגן, פרכוסים והלם.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "כיצד מזהים משבר אדרנלי ומה עושים?",
+          "claim": "הטיפול המקובל כולל הידרוקורטיזון בהזרקה ומתן מהיר של תמיסת מלח דרך הווריד, לצד ניטור לחץ הדם, הדופק, האלקטרוליטים והגלוקוז וטיפול בגורם שהוביל למשבר.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "כיצד מזהים משבר אדרנלי ומה עושים?",
+          "claim": "הנחיית NICE לניהול משבר אדרנלי במבוגרים מדגישה כי יש לתת הידרוקורטיזון מיד כאשר המשבר נחשד, בלי לעכב את הטיפול לצורך אישור האבחנה.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations"
+          ]
+        },
+        {
+          "section": "טיפול קבוע ומניעת משבר",
+          "claim": "הטיפול במחלת אדיסון מבוסס על השלמת ההורמונים החסרים.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+            "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          ]
+        },
+        {
+          "section": "טיפול קבוע ומניעת משבר",
+          "claim": "המינון מותאם לפי תסמינים, לחץ דם, משקל, רמות אלקטרוליטים ולעיתים פעילות רנין.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+            "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          ]
+        },
+        {
+          "section": "טיפול קבוע ומניעת משבר",
+          "claim": "מאחר שבמחלת אדיסון הבלוטות אינן מסוגלות לבצע התאמה זו, נדרשת תוכנית ברורה להגדלת מינון הגלוקוקורטיקואידים בהתאם להנחיה רפואית.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+            "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          ]
+        },
+        {
+          "section": "טיפול קבוע ומניעת משבר",
+          "claim": "הקאות או שלשולים משמעותיים עלולים למנוע ספיגה של תרופה הנלקחת דרך הפה, ולכן הם מחייבים התייחסות דחופה.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+            "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          ]
+        },
+        {
+          "section": "טיפול קבוע ומניעת משבר",
+          "claim": "המלצות NICE למניעת משבר אדרנלי כוללות הדרכה להתאמת המינון בזמן דחק פיזיולוגי, נשיאת זיהוי רפואי מתאים והחזקת ערכת חירום במקרים שבהם היא נדרשת.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+            "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "לעומת זאת, הידרדרות מהירה עם הקאות, כאבי בטן, בלבול, התייבשות, עילפון או לחץ דם נמוך עלולה להצביע על משבר אדרנלי.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/NG243"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "בהתאם להנחיית NICE העדכנית לאי־ספיקה אדרנלית, חשד למשבר מחייב טיפול חירום מיידי ואין להמתין לאישור מעבדתי.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/NG243"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני ואינו מחליף הערכה רפואית.",
+          "source_urls": [
+            "https://www.nice.org.uk/guidance/NG243"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/mesh/D000224",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441994/",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng243/chapter/recommendations",
+          "host": "nice.org.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations",
+          "host": "nice.org.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/NG243",
+          "host": "nice.org.uk",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": false,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "e5db45aa53043718aa0200197b3bd9dc04640dcd689f3fd4ccc74be2b722d411",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/מחלת-אדיסון-מדוע-לחץ-הדם-יורד-והעור/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/",
+          "anchor": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%a7%d7%a1%d7%98%d7%9c%d7%9e%d7%9f-%d7%9e%d7%93%d7%95%d7%a2-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%9c%d7%99%d7%9e%d7%a4%d7%94/",
+          "anchor": "מחלת קסטלמן: מדוע בלוטות הלימפה גדלות וכיצד מבדילים בין מחלה חד־מוקדית לרב־מוקדית",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": 15,
+        "observed_query": "Dr. Guy Rofe",
+        "observed_at": "2026-11-12T13:00:04.206388"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_18413bdf8e4156809bebd39f52bfabb4f78c9f9276aabcac5e4b23ff59f04243"
+}

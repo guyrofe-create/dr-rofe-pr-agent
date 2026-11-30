@@ -1,6 +1,25 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md",
+      "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
+      "topic": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+      "excerpt": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: במחלת אדיסון בלוטות יותרת הכליה אינן מייצרות די קורטיזול ואלדוסטרון. המחסור באלדוסטרו",
+      "generated_at": "2026-11-30T18:28:01.847569+00:00",
+      "content_stream": "health_news",
+      "destination_site_key": "DRGUYROFE_CO_IL",
+      "scheduled_channels": [
+        "facebook",
+        "linkedin",
+        "blogger"
+      ],
+      "cadence_week": "week-of-2026-11-29",
+      "cadence_local_date": "2026-11-30",
+      "public_execution_allowed": false,
+      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
+      "topic_seed_usage": "discovery_only"
+    },
+    {
       "path": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
       "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף | ד״ר גיא רופא",
       "topic": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
@@ -478,25 +497,6 @@
       "public_execution_allowed": false,
       "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
       "topic_seed_usage": "discovery_only"
-    },
-    {
-      "path": "content_drafts/2026-10-05-topic-90-run-37318909033-attempt-1.md",
-      "title": "כבר לא גישה אחת לכולן: מה באמת עומד מאחורי הטיפול המותאם אישית בסרטן השחלות | ד״ר גיא רופא",
-      "topic": "מה עומד מאחורי הכותרת: כבר לא גישה אחת לכולן: מאחורי הטיפול המותאם אישית לחולות בסרטן השחלות",
-      "excerpt": "כבר לא גישה אחת לכולן: מה באמת עומד מאחורי הטיפול המותאם אישית בסרטן השחלות | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה היא שטיפול מותאם אישית בסרטן השחלות אינו תרופה אחת המתאימה לכולן, אלא תהליך המחבר בין ס",
-      "generated_at": "2026-10-05T13:43:08.700612+00:00",
-      "content_stream": "health_news",
-      "destination_site_key": "DRGUYROFE_CO_IL",
-      "scheduled_channels": [
-        "facebook",
-        "linkedin",
-        "blogger"
-      ],
-      "cadence_week": "week-of-2026-10-04",
-      "cadence_local_date": "2026-10-05",
-      "public_execution_allowed": false,
-      "source_brief": "opportunity_drafts/health-news-eec5def669b3799c.json",
-      "analyzed_news_url": "https://www.ynet.co.il/health/article/bkfi7tjsfx"
     }
   ]
 }

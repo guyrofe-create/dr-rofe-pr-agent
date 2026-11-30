@@ -3868,6 +3868,53 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_c72328d7947d346bbab092a1",
+      "topic": "מה עומד מאחורי הכותרת: \"אנחנו חיים בעידן של מהפכה\": הקשר המסוכן בין סוכרת, הלב והכבד",
+      "normalized_topic": "מה עומד מאחורי הכותרת אנחנו חיים בעידן של מהפכה הקשר המסוכן בין סוכרת הלב והכבד",
+      "first_seen_at": "2026-11-30T18:28:01.847569+00:00",
+      "last_seen_at": "2026-11-30T18:28:01.847569+00:00",
+      "titles": [],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-11-30T18:28:01.847569+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        }
+      ]
+    },
+    {
+      "topic_id": "topic_3ad4401bc1930a8dc017d5c4",
+      "topic": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+      "normalized_topic": "מחלת אדיסון מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
+      "first_seen_at": "2026-11-30T18:28:01.847569+00:00",
+      "last_seen_at": "2026-11-30T18:28:01.847569+00:00",
+      "titles": [
+        "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-11-30T18:28:01.847569+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-11-30T18:28:01.847569+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md"
+        }
+      ]
     }
   ]
 }
