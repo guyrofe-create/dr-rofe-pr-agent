@@ -1,0 +1,107 @@
+{
+  "draft": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
+  "title": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא",
+  "status": "completed",
+  "published_at": "2026-12-02T07:56:27.378739+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.com",
+      "status": "published",
+      "target_id": "canonical_wix",
+      "url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+      "detail": "idempotency_key=pub_dba17305cc36c910515b0da2f8362e0fd3ffeceb4157bef0de16e50ba5ac307e"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "seo_warning",
+      "url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+      "detail": "failed checks: canonical_person_linked, internal_links_present"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-02-topic-86-run-46786282006-attempt-1-hero.png",
+      "detail": "wikimedia_commons_licensed_photo"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.co.il",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
+  "search_target": {
+    "primary_query": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
+    "secondary_queries": [
+      "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית ד״ר גיא רופא",
+      "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "informational"
+  },
+  "canonical_url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}

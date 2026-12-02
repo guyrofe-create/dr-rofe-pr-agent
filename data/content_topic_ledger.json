@@ -3936,7 +3936,7 @@
       "topic": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
       "normalized_topic": "מספר נדרש לטיפול ומספר נדרש לנזק כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
       "first_seen_at": "2026-12-02T01:19:53.367724+00:00",
-      "last_seen_at": "2026-12-02T01:19:53.367724+00:00",
+      "last_seen_at": "2026-12-02T07:56:27.378739+00:00",
       "titles": [
         "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא"
       ],
@@ -3956,6 +3956,33 @@
           "source": "autonomous_content",
           "stream": "evergreen_knowledge",
           "draft_path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-02T01:19:53.367724+00:00",
+          "source": "draft",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-02T01:22:27Z",
+          "source": "approval_bundle",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
+          "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-02T07:56:27.378739+00:00",
+          "source": "campaign",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
+          "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
+          "campaign_status": "completed",
+          "urls": [
+            "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית"
+          ]
         }
       ]
     }

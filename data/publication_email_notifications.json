@@ -1869,6 +1869,23 @@
       "urls": [
         "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1/"
       ]
+    },
+    "expired:apr_18413bdf8e4156809bebd39f52bfabb4f78c9f9276aabcac5e4b23ff59f04243:2026-12-01T04:16:18Z": {
+      "sent_at": "2026-12-02T07:56:11.645052+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_18413bdf8e4156809bebd39f52bfabb4f78c9f9276aabcac5e4b23ff59f04243",
+      "state": "expired",
+      "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 1"
+    },
+    "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6:f380698ced48b3a241181c68fdc487a1b2ffe2f6ee01a682c018387331d38f1a": {
+      "sent_at": "2026-12-02T07:56:28.641875+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
+      "state": "success",
+      "subject": "אישור פרסום: מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית"
+      ]
     }
   }
 }

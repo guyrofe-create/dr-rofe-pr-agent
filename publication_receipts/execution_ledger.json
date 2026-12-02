@@ -4686,6 +4686,38 @@
         "account": "accounts/110345401117888665629",
         "location": "accounts/110345401117888665629/locations/14140768355740435987"
       }
+    },
+    "pub_8939f5a125348eedb92c7db7cd2c8aeb1cb72343cb08fe8a133fef0b9328669d": {
+      "version": 7,
+      "idempotency_key": "pub_8939f5a125348eedb92c7db7cd2c8aeb1cb72343cb08fe8a133fef0b9328669d",
+      "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
+      "target_id": "canonical_wix__media__hero",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "ffdb15197193601eb1fb58a0c06ac50661d2c1bedf885d58e5aface05b15009d",
+      "status": "published",
+      "started_at": "2026-12-02T07:56:18Z",
+      "published_at": "2026-12-02T07:56:24Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-02-topic-86-run-46786282006-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-02-topic-86-run-46786282006-attempt-1-hero",
+        "sha256": "7d72cfed7d913926993435f7c60f21245a652ae1356f2e9121aa019737facb8f",
+        "metadata_verified": true
+      }
+    },
+    "pub_dba17305cc36c910515b0da2f8362e0fd3ffeceb4157bef0de16e50ba5ac307e": {
+      "version": 7,
+      "idempotency_key": "pub_dba17305cc36c910515b0da2f8362e0fd3ffeceb4157bef0de16e50ba5ac307e",
+      "approval_id": "apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "request_sha256": "da177dda28265cefddef42d45a45d7ff2395fb3e26dcae6e417b764d3f0a2522",
+      "status": "published",
+      "started_at": "2026-12-02T07:56:24Z",
+      "published_at": "2026-12-02T07:56:25Z",
+      "url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+      "provider_receipt": null
     }
   }
 }
