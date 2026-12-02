@@ -3930,6 +3930,34 @@
           "approval_id": "apr_18413bdf8e4156809bebd39f52bfabb4f78c9f9276aabcac5e4b23ff59f04243"
         }
       ]
+    },
+    {
+      "topic_id": "topic_732aaa4e9f97c656f65bc6fd",
+      "topic": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
+      "normalized_topic": "מספר נדרש לטיפול ומספר נדרש לנזק כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
+      "first_seen_at": "2026-12-02T01:19:53.367724+00:00",
+      "last_seen_at": "2026-12-02T01:19:53.367724+00:00",
+      "titles": [
+        "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "evergreen_knowledge"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-02T01:19:53.367724+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-02T01:19:53.367724+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md"
+        }
+      ]
     }
   ]
 }

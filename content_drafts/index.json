@@ -1,6 +1,19 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
+      "title": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא",
+      "topic": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
+      "excerpt": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: מספר נדרש לטיפול, NNT, מציין בכמה אנשים יש לטפל במשך פרק זמן מוגדר כדי להשיג תוצ",
+      "generated_at": "2026-12-02T01:19:53.367724+00:00",
+      "content_stream": "evergreen_knowledge",
+      "destination_site_key": "DRGUYROFE_COM",
+      "scheduled_channels": [],
+      "cadence_week": "week-of-2026-11-29",
+      "cadence_local_date": "2026-12-01",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-11-30-topic-86-run-46484463986-attempt-1.md",
       "title": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים | ד״ר גיא רופא",
       "topic": "מחלת אדיסון: מדוע לחץ הדם יורד והעור מתכהה וכיצד מזהים משבר אדרנלי מסכן חיים",
@@ -480,23 +493,6 @@
       "cadence_week": "week-of-2026-10-11",
       "cadence_local_date": "2026-10-11",
       "public_execution_allowed": false
-    },
-    {
-      "path": "content_drafts/2026-10-08-topic-82-run-37780011057-attempt-1.md",
-      "title": "תסמונת POTS: מדוע הדופק מזנק בעמידה וכיצד מאבחנים את ההפרעה | ד״ר גיא רופא",
-      "topic": "תסמונת POTS: מדוע הדופק מזנק בעמידה וכיצד מאבחנים את ההפרעה",
-      "excerpt": "תסמונת POTS: מדוע הדופק מזנק בעמידה וכיצד מאבחנים את ההפרעה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) בקצרה: בתסמונת POTS הדופק עולה במידה חריגה לאחר מעבר משכיבה לעמידה, מפני שמנגנוני ויסות מחזור הדם אינם מפצים ביעילות",
-      "generated_at": "2026-10-08T12:52:56.897719+00:00",
-      "content_stream": "health_news",
-      "destination_site_key": "DRGUYROFE_CO_IL",
-      "scheduled_channels": [
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-10-04",
-      "cadence_local_date": "2026-10-08",
-      "public_execution_allowed": false,
-      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
-      "topic_seed_usage": "discovery_only"
     }
   ]
 }
