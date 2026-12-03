@@ -1,6 +1,23 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",
+      "title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
+      "topic": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
+      "excerpt": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: בקוליטיס מיקרוסקופית הדלקת נמצאת ברמה התאית של רירית המעי ",
+      "generated_at": "2026-12-03T06:20:02.655650+00:00",
+      "content_stream": "health_news",
+      "destination_site_key": "DRGUYROFE_CO_IL",
+      "scheduled_channels": [
+        "google_business"
+      ],
+      "cadence_week": "week-of-2026-11-29",
+      "cadence_local_date": "2026-12-03",
+      "public_execution_allowed": false,
+      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
+      "topic_seed_usage": "discovery_only"
+    },
+    {
       "path": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
       "title": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית | ד״ר גיא רופא",
       "topic": "מספר נדרש לטיפול ומספר נדרש לנזק: כיצד להשוות בין תועלת לסיכון בקבלת החלטה רפואית",
@@ -475,23 +492,6 @@
       "scheduled_channels": [],
       "cadence_week": "week-of-2026-10-11",
       "cadence_local_date": "2026-10-13",
-      "public_execution_allowed": false
-    },
-    {
-      "path": "content_drafts/2026-10-11-topic-85-run-38138231850-attempt-1.md",
-      "title": "צניחת איברי האגן: תסמינים, גורמי סיכון, אבחון ואפשרויות טיפול | ד״ר גיא רופא",
-      "topic": "צניחת איברי האגן: תסמינים, גורמי סיכון, אבחון ואפשרויות טיפול",
-      "excerpt": "צניחת איברי האגן: תסמינים, גורמי סיכון, אבחון ואפשרויות טיפול | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) צניחת איברי האגן היא מצב שבו אחד או יותר מאיברי האגן יורדים ממקומם הרגיל ויוצרים בליטה אל תוך הנרתיק, ולעיתים אף מ",
-      "generated_at": "2026-10-11T12:10:28.668027+00:00",
-      "content_stream": "canonical_depth",
-      "destination_site_key": "GUYROFE_COM",
-      "scheduled_channels": [
-        "facebook",
-        "linkedin",
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-10-11",
-      "cadence_local_date": "2026-10-11",
       "public_execution_allowed": false
     }
   ]

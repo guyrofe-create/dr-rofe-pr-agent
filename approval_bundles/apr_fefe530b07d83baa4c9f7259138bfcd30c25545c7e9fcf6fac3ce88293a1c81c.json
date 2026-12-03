@@ -1,0 +1,607 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-03T06:20:56Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",
+  "source_draft_sha256": "823c2591b80b6f18a99e5245f52f9283bba0a16791e0290dc80dc56191edbbd8",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1177/2050640620951905",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis",
+      "type": "citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/",
+      "type": "citation"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35170530/",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+    "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+    "alt_text": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ.",
+    "source_type": "wikimedia_commons_licensed_photo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Adenocarcinoma_of_the_colon-histology.JPG",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Adenocarcinoma_of_the_colon-histology.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Netha Hussain",
+    "license_name": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Adenocarcinoma of the colon-histology.JPG — Netha Hussain; CC BY-SA 3.0; Wikimedia Commons",
+    "generation_model": "",
+    "generation_prompt": "",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-hero.png",
+        "sha256": "71ff6f668ee2532dab8deab14ffd4d980b1b2a9114699f59804345507ff23c10",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+        "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-square.jpg",
+        "sha256": "feafd488d0afd6885f6096f650e9c1991b149c71f271e820f391c03179b47f0c",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-portrait.png",
+        "sha256": "9188ab6ae9eb307474a88ff955f5409bf27020ff44ffe97f78e20ce566ccaf7a",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
+        "cms_title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
+        "markdown": "# קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\n**התשובה הקצרה:** בקוליטיס מיקרוסקופית הדלקת נמצאת ברמה התאית של רירית המעי הגס, ולכן לא תמיד ניתן לראות אותה בעין במהלך קולונוסקופיה. למרות המראה התקין, הדלקת המיקרוסקופית עלולה לשבש את ספיגת המים והמלחים במעי ולגרום לשלשול מימי כרוני. האבחנה אינה מסתמכת על מראה המעי בלבד, אלא מחייבת נטילת ביופסיות מאזורים שונים במעי הגס ובדיקתן במעבדה פתולוגית.\n\nקוליטיס מיקרוסקופית היא מחלה דלקתית כרונית של המעי הגס. התסמין הטיפוסי שלה הוא שלשול מימי שאינו דמי, לעיתים בתדירות גבוהה ובמהלך הלילה. יכולים להתלוות אליו דחיפות ביציאות, כאבי בטן, עייפות, ירידה במשקל ולעיתים אי־שליטה ביציאות. הסתירה לכאורה בין תסמינים משמעותיים לבין קולונוסקופיה שנראית תקינה היא אחד המאפיינים המרכזיים של המחלה — וגם אחת הסיבות לכך שהאבחנה עלולה להתעכב.\n\n## מהי קוליטיס מיקרוסקופית?\n\nהמונח “קוליטיס” מתאר דלקת במעי הגס, ואילו “מיקרוסקופית” מציין כי השינויים האופייניים מתגלים בעיקר בבדיקה תחת מיקרוסקופ. לפי [המידע הרפואי של המכון הלאומי האמריקאי לסוכרת, מחלות עיכול וכליה — NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis), מדובר במחלת מעי דלקתית כרונית שבה תגובות לא תקינות של מערכת החיסון קשורות להתפתחות דלקת ברירית המעי הגס.\n\nמקובל לחלק את המחלה לשני סוגים היסטולוגיים עיקריים:\n\n- **קוליטיס לימפוציטית:** מתאפיינת בריבוי לימפוציטים — תאי דם לבנים המשתתפים בתגובה החיסונית — בתוך שכבת האפיתל המצפה את המעי.\n- **קוליטיס קולגנית:** לצד התהליך הדלקתי קיימת התעבות של שכבת הקולגן שמתחת לאפיתל.\n\nלפי [ההנחיות האירופיות לקוליטיס מיקרוסקופית](https://doi.org/10.1177/2050640620951905), בקוליטיס לימפוציטית הקריטריון ההיסטולוגי כולל לפחות 20 לימפוציטים תוך־אפיתליאליים לכל 100 תאי אפיתל שטחיים, בשילוב תסנין דלקתי ברקמה. בקוליטיס קולגנית נראית שכבת קולגן תת־אפיתליאלית בעובי של לפחות 10 מיקרומטר, לצד דלקת ברירית.\n\nשני הסוגים עשויים לגרום לתמונה קלינית דומה, ולכן ההבדל ביניהם נקבע בעיקר בידי פתולוג הבוחן את דגימות הרקמה. אצל חלק מהמטופלים הממצאים אינם מתאימים באופן מלא לאחד משני הסוגים, ועשויים להיות מתוארים כקוליטיס מיקרוסקופית בלתי שלמה.\n\n## כיצד נוצרת דלקת בלי שינוי הנראה בקולונוסקופיה?\n\nקולונוסקופיה מאפשרת לרופא להתבונן בפני השטח של רירית המעי. היא יעילה בזיהוי ממצאים כגון כיבים, דימום, פוליפים, גידולים ושינויים דלקתיים בולטים. עם זאת, היא אינה מאפשרת לראות ישירות את ההרכב התאי של הרירית או למדוד את עובייה של שכבת קולגן זעירה.\n\nבקוליטיס מיקרוסקופית השינויים עשויים להיות עדינים ומוגבלים לשכבות שטחיות ברמה התאית. לכן הרירית יכולה להיראות חלקה ובעלת צבע ומבנה רגילים, אף שבתוכה מתרחשת תגובה דלקתית פעילה. על פי [דף האבחון הרשמי של NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis), רירית המעי הגס נראית תקינה ברוב האנשים הלוקים במחלה, והאבחנה מתקבלת באמצעות קולונוסקופיה הכוללת נטילת ביופסיות.\n\nלעיתים ניתן לזהות ממצאים בלתי ספציפיים, כגון אודם קל, בצקת או שינוי בדגם כלי הדם, אך ממצאים אלה אינם מוכיחים את קיום המחלה ואינם שוללים אותה כאשר הם חסרים. מסיבה זו, הביטוי “קולונוסקופיה תקינה” עלול להיות מטעה אם במהלך הבדיקה לא נלקחו דגימות רקמה.\n\nהעיקרון החשוב הוא שקולונוסקופיה וביופסיה בוחנות שני רבדים שונים: הקולונוסקופיה בוחנת את המראה המאקרוסקופי, ואילו הביופסיה בוחנת את המבנה המיקרוסקופי. כאשר החשד הקליני מתאים, מראה תקין אינו סוף הבירור אלא סיבה לוודא שנלקחו ביופסיות מתאימות.\n\n## מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?\n\nהמעי הגס סופג מים ומלחים מתוכן המעי ומסייע להפוך תוכן נוזלי לצואה מוצקה. תהליך דלקתי ברירית עלול לפגוע בתפקוד המחסום של האפיתל, להפחית את ספיגת הנוזלים והאלקטרוליטים ולשנות את ההפרשה ואת תנועתיות המעי. כתוצאה מכך, כמות גדולה יותר של מים נשארת בחלל המעי ומופרשת כשלשול.\n\nעל פי [סקירת האבחון והטיפול בקוליטיס מיקרוסקופית הזמינה ב-NCBI](https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/), ההסתמנות האופיינית היא שלשול מימי כרוני שאינו דמי, והאבחנה מחייבת התאמה בין התמונה הקלינית לבין ממצאי הביופסיה. העובדה שהשלשול בדרך כלל אינו דמי מתיישבת עם כך שהרירית אינה מפתחת בהכרח כיבים עמוקים או פגיעה נרחבת הנראית לעין.\n\nמהלך המחלה אינו אחיד. אצל חלק מהאנשים השלשול רציף, ואצל אחרים הוא מופיע בתקופות של החמרה והפוגה. גם חומרתו משתנה: ממספר יציאות מימיות ביום ועד לשלשול תכוף המשבש שינה ופעילות יומיומית. שלשול משמעותי עלול לגרום להתייבשות, חולשה, סחרחורת והפרעות במאזן המלחים.\n\nהגורם המדויק למחלה אינו ידוע בכל מקרה. ההנחה היא שקיימת מעורבות משולבת של מערכת החיסון, נטייה אישית וגורמים סביבתיים. עישון ותרופות מסוימות נקשרו בספרות לסיכון מוגבר, אך קשר סטטיסטי אינו מוכיח שתרופה מסוימת היא הסיבה אצל אדם מסוים. אין להפסיק תרופות מרשם באופן עצמאי; הערכת הקשר האפשרי צריכה לכלול את מועד התחלת התרופה, חלופות רפואיות והסברים אחרים לשלשול.\n\n## כיצד מתבצע הבירור לפני האבחנה?\n\nשלשול מימי כרוני אינו ייחודי לקוליטיס מיקרוסקופית. הוא עשוי להופיע בזיהומי מעיים, צליאק, תופעות לוואי של תרופות, הפרעות בספיגת חומצות מרה, מחלות דלקתיות אחרות, הפרעות הורמונליות ומצבים תפקודיים כגון תסמונת המעי הרגיש המלווה בשלשול.\n\nהבירור מתחיל בדרך כלל באנמנזה רפואית: משך השלשול, מספר היציאות, הופעה בלילה, דם בצואה, ירידה במשקל, חום, כאבים, נסיעות, תזונה, מחלות רקע ותרופות קבועות. [NIDDK מפרט כי בדיקות דם וצואה משמשות לבדיקת מצבים בעלי תסמינים דומים](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis), לרבות זיהומים, צליאק ומחלות מעי דלקתיות אחרות.\n\nבדיקות המעבדה עשויות להשתנות לפי התמונה הקלינית ולכלול, בין היתר, ספירת דם, אלקטרוליטים, מדדי תפקוד כליה, מדדי דלקת, בדיקות לצליאק ובדיקות צואה. בדיקות אלה חשובות לזיהוי סיבוכים ולשלילת אבחנות אחרות, אך אין בדיקת דם או צואה יחידה המאשרת קוליטיס מיקרוסקופית.\n\nגם קלפרוטקטין בצואה אינו שולל את המחלה באופן מהימן. [ההנחיות האירופיות מציינות שקלפרוטקטין בצואה אינו שימושי לשלילה או למעקב אחר קוליטיס מיקרוסקופית](https://doi.org/10.1177/2050640620951905). לכן תוצאה תקינה אינה מספיקה כדי לוותר על ביופסיות כאשר קיימת תמונה קלינית מתאימה.\n\nיש חשיבות מיוחדת לזיהוי סימני אזהרה, ובהם התייבשות, דימום גלוי, אנמיה, חום, ירידה בלתי מוסברת במשקל, כאב חזק או התחלה חדשה של שלשול מתמשך בגיל מבוגר. סימנים אלה אינם מוכיחים קוליטיס מיקרוסקופית, אך מחייבים בירור רפואי מסודר ואבחנה מבדלת רחבה.\n\n## כיצד נלקחות הביופסיות ומה מחפש הפתולוג?\n\nהאבחנה נשענת על קולונוסקופיה עם דגימות רקמה מאזורים שונים במעי הגס. הביופסיות קטנות מאוד, ונטילתן אינה אמורה להיות מורגשת במהלך בדיקה המבוצעת תחת טשטוש. לאחר מכן הדגימות נשמרות, נצבעות ונבדקות במיקרוסקופ על ידי פתולוג.\n\nחשוב לדגום יותר מאזור אחד, משום שהשינויים עלולים להיות מפוזרים באופן שאינו אחיד לאורך המעי. [ההנחיות האירופיות ממליצות על אילאוקולונוסקופיה עם ביופסיות לפחות מהמעי הגס הימני ומהמעי הגס השמאלי](https://doi.org/10.1177/2050640620951905). מומלץ גם לסמן או לשלוח את הדגימות מהאזורים השונים במכלים נפרדים, כדי לאפשר הערכה מדויקת של פיזור הממצאים.\n\nסקירה שיטתית שבחנה את מספר הביופסיות ואת מיקומן מצאה כי דגימות מהמעי העולה ומהמעי היורד מספקות תשואה אבחנתית גבוהה, והציעה נטילה של שש ביופסיות בסך הכול — שלוש מכל אחד מאזורים אלה. עם זאת, פרוטוקול הדגימה בפועל נקבע לפי ההנחיות המקצועיות, נסיבות הבדיקה ושיקול הדעת הרפואי. ניתן לקרוא את תקציר [הסקירה השיטתית על מספר הביופסיות הדרוש לאבחון קוליטיס מיקרוסקופית](https://pubmed.ncbi.nlm.nih.gov/35170530/) באתר PubMed של הספרייה הלאומית לרפואה בארצות הברית.\n\nהפתולוג מחפש ריבוי של תאי דלקת, פגיעה באפיתל ושינויים בשכבת הקולגן. פרשנות הממצאים נעשית בהקשר הקליני, משום ששינויים דלקתיים מסוימים יכולים להופיע גם בעקבות זיהום, תרופות או מצבים אחרים. דוח פתולוגי תקין לאחר דגימה מצומצמת בלבד אינו תמיד שקול לשלילה מלאה של המחלה, במיוחד אם לא ברור מאילו אזורים נלקחו הביופסיות.\n\n## מה משמעות האבחנה ומה חשוב לזכור?\n\nאבחנה נכונה מסבירה כיצד שלשול ממושך יכול להתקיים לצד בדיקה אנדוסקופית שנראית תקינה. היא גם מונעת תיוג אוטומטי של התסמינים כהפרעה תפקודית בלבד. ההבדל אינו סמנטי: קוליטיס מיקרוסקופית היא אבחנה היסטולוגית המבוססת על דלקת ממשית ברירית, גם כאשר אין כיבים או ממצאים מאקרוסקופיים בולטים.\n\nלפי [ההנחיות האירופיות לקוליטיס מיקרוסקופית](https://doi.org/10.1177/2050640620951905), הטיפול נקבע בהתאם לחומרת התסמינים, להשפעתם על איכות החיים ולתגובה לטיפול. הוא עשוי לכלול בחינה של גורמים מחמירים ותרופות אפשריות, טיפול תומך ובמקרים מתאימים טיפול תרופתי ייעודי. אין להסיק מהאבחנה כי כל שלשול מימי מצריך אותו טיפול, ואין להתחיל או להפסיק תרופות ללא הערכה רפואית פרטנית.\n\n## סיכום\n\nקוליטיס מיקרוסקופית ממחישה שקולונוסקופיה בעלת מראה תקין אינה בהכרח מעידה על רירית תקינה ברמה התאית. הדלקת יכולה להיות עדינה מכדי להיראות דרך המצלמה, אך משמעותית מספיק כדי לפגוע בספיגת מים ומלחים ולגרום לשלשול מימי כרוני.\n\nהשלב המכריע באבחנה הוא נטילת ביופסיות ממספר אזורים במעי הגס, גם כאשר לא נראית פגיעה ברירית. כפי שמדגיש [המידע הרשמי של NIDDK על אבחון קוליטיס מיקרוסקופית](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis), בדיקת הרקמה תחת מיקרוסקופ היא שמאפשרת לזהות את המחלה. במקביל, יש לשלול זיהומים, צליאק, תופעות לוואי של תרופות וגורמים נוספים לשלשול כרוני.\n\nהמסר המעשי הוא פשוט: במצב של שלשול מימי מתמשך, תוצאת קולונוסקופיה “תקינה” אינה שוללת קוליטיס מיקרוסקופית אם לא בוצעה דגימה היסטולוגית מספקת. האבחנה נקבעת באמצעות שילוב של התסמינים, בירור אבחנתי מתאים וביופסיות שנבדקו בידי פתולוג.\n\n## מקורות\n\n1. National Institute of Diabetes and Digestive and Kidney Diseases, NIH — [Microscopic Colitis: Definition & Facts, Symptoms, Diagnosis and Treatment](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis)\n2. National Institute of Diabetes and Digestive and Kidney Diseases, NIH — [Diagnosis of Microscopic Colitis](https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis)\n3. United European Gastroenterology and European Microscopic Colitis Group — [European Guidelines on Microscopic Colitis: Statements and Recommendations](https://doi.org/10.1177/2050640620951905)\n4. National Center for Biotechnology Information — [Microscopic Colitis: Diagnosis and Management](https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/)\n5. National Library of Medicine, PubMed — [Estimating the Optimum Number of Colon Biopsies for Diagnosing Microscopic Colitis: A Systematic Review](https://pubmed.ncbi.nlm.nih.gov/35170530/)\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.co.il/קוליטיס-מיקרוסקופית-מדוע-מופיע/",
+        "meta_description": "ד״ר גיא רופא: בקוליטיס מיקרוסקופית הדלקת נמצאת ברמה התאית של רירית המעי הגס, ולכן לא תמיד ניתן לראות אותה בעין במהלך קולונוסקופיה.",
+        "search_target": {
+          "primary_query": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד",
+          "secondary_queries": [
+            "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים",
+            "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד ד״ר גיא רופא",
+            "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+            "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/"
+          },
+          {
+            "title": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+            "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/"
+          }
+        ],
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/קוליטיס-מיקרוסקופית-מדוע-מופיע/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/",
+              "anchor": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+              "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": 15,
+            "observed_query": "Dr. Guy Rofe",
+            "observed_at": "2026-11-12T13:00:04.206388"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "2c2e5450f21a3a06bf642897bce0ed2685e27aa35adfa191913e7fa083745092",
+        "slug": "קוליטיס-מיקרוסקופית-מדוע-מופיע",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-hero.png",
+          "sha256": "71ff6f668ee2532dab8deab14ffd4d980b1b2a9114699f59804345507ff23c10",
+          "alt_text": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Adenocarcinoma_of_the_colon-histology.JPG",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Adenocarcinoma_of_the_colon-histology.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Netha Hussain",
+          "license_name": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "Adenocarcinoma of the colon-histology.JPG — Netha Hussain; CC BY-SA 3.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-hero.png",
+              "sha256": "71ff6f668ee2532dab8deab14ffd4d980b1b2a9114699f59804345507ff23c10",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+              "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-square.jpg",
+              "sha256": "feafd488d0afd6885f6096f650e9c1991b149c71f271e820f391c03179b47f0c",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-portrait.png",
+              "sha256": "9188ab6ae9eb307474a88ff955f5409bf27020ff44ffe97f78e20ce566ccaf7a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא.\n\nהתשובה הקצרה: בקוליטיס מיקרוסקופית הדלקת נמצאת ברמה התאית של רירית המעי הגס, ולכן לא תמיד ניתן לראות אותה בעין במהלך קולונוסקופיה.\n\nלמרות המראה התקין, הדלקת המיקרוסקופית עלולה לשבש את ספיגת המים והמלחים במעי ולגרום לשלשול מימי כרוני.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://www.drguyrofe.co.il/קוליטיס-מיקרוסקופית-מדוע-מופיע/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+          "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+          "alt_text": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "חתך היסטולוגי צבוע של רקמת רירית המעי כפי שהוא נראה מבעד למיקרוסקופ.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Adenocarcinoma_of_the_colon-histology.JPG",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Adenocarcinoma_of_the_colon-histology.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Netha Hussain",
+          "license_name": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "Adenocarcinoma of the colon-histology.JPG — Netha Hussain; CC BY-SA 3.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-hero.png",
+              "sha256": "71ff6f668ee2532dab8deab14ffd4d980b1b2a9114699f59804345507ff23c10",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+              "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-square.jpg",
+              "sha256": "feafd488d0afd6885f6096f650e9c1991b149c71f271e820f391c03179b47f0c",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-03-topic-87-run-47049163594-attempt-1-portrait.png",
+              "sha256": "9188ab6ae9eb307474a88ff955f5409bf27020ff44ffe97f78e20ce566ccaf7a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 27,
+      "supported_claim_count": 27,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי קוליטיס מיקרוסקופית?",
+          "claim": "המונח “קוליטיס” מתאר דלקת במעי הגס, ואילו “מיקרוסקופית” מציין כי השינויים האופייניים מתגלים בעיקר בבדיקה תחת מיקרוסקופ.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מהי קוליטיס מיקרוסקופית?",
+          "claim": "לפי ההנחיות האירופיות לקוליטיס מיקרוסקופית, בקוליטיס לימפוציטית הקריטריון ההיסטולוגי כולל לפחות 20 לימפוציטים תוך־אפיתליאליים לכל 100 תאי אפיתל שטחיים, בשילוב תסנין דלקתי ברקמה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מהי קוליטיס מיקרוסקופית?",
+          "claim": "שני הסוגים עשויים לגרום לתמונה קלינית דומה, ולכן ההבדל ביניהם נקבע בעיקר בידי פתולוג הבוחן את דגימות הרקמה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מהי קוליטיס מיקרוסקופית?",
+          "claim": "אצל חלק מהמטופלים הממצאים אינם מתאימים באופן מלא לאחד משני הסוגים, ועשויים להיות מתוארים כקוליטיס מיקרוסקופית בלתי שלמה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "כיצד נוצרת דלקת בלי שינוי הנראה בקולונוסקופיה?",
+          "claim": "בקוליטיס מיקרוסקופית השינויים עשויים להיות עדינים ומוגבלים לשכבות שטחיות ברמה התאית.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד נוצרת דלקת בלי שינוי הנראה בקולונוסקופיה?",
+          "claim": "על פי דף האבחון הרשמי של NIDDK, רירית המעי הגס נראית תקינה ברוב האנשים הלוקים במחלה, והאבחנה מתקבלת באמצעות קולונוסקופיה הכוללת נטילת ביופסיות.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד נוצרת דלקת בלי שינוי הנראה בקולונוסקופיה?",
+          "claim": "מסיבה זו, הביטוי “קולונוסקופיה תקינה” עלול להיות מטעה אם במהלך הבדיקה לא נלקחו דגימות רקמה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "תהליך דלקתי ברירית עלול לפגוע בתפקוד המחסום של האפיתל, להפחית את ספיגת הנוזלים והאלקטרוליטים ולשנות את ההפרשה ואת תנועתיות המעי.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "על פי סקירת האבחון והטיפול בקוליטיס מיקרוסקופית הזמינה ב-NCBI, ההסתמנות האופיינית היא שלשול מימי כרוני שאינו דמי, והאבחנה מחייבת התאמה בין התמונה הקלינית לבין ממצאי הביופסיה.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "אצל חלק מהאנשים השלשול רציף, ואצל אחרים הוא מופיע בתקופות של החמרה והפוגה.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "שלשול משמעותי עלול לגרום להתייבשות, חולשה, סחרחורת והפרעות במאזן המלחים.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "הגורם המדויק למחלה אינו ידוע בכל מקרה.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "מדוע הדלקת גורמת דווקא לשלשול מימי כרוני?",
+          "claim": "עישון ותרופות מסוימות נקשרו בספרות לסיכון מוגבר, אך קשר סטטיסטי אינו מוכיח שתרופה מסוימת היא הסיבה אצל אדם מסוים.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/"
+          ]
+        },
+        {
+          "section": "כיצד מתבצע הבירור לפני האבחנה?",
+          "claim": "הוא עשוי להופיע בזיהומי מעיים, צליאק, תופעות לוואי של תרופות, הפרעות בספיגת חומצות מרה, מחלות דלקתיות אחרות, הפרעות הורמונליות ומצבים תפקודיים כגון תסמונת המעי הרגיש המלווה בשלשול.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "כיצד מתבצע הבירור לפני האבחנה?",
+          "claim": "בדיקות המעבדה עשויות להשתנות לפי התמונה הקלינית ולכלול, בין היתר, ספירת דם, אלקטרוליטים, מדדי תפקוד כליה, מדדי דלקת, בדיקות לצליאק ובדיקות צואה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "כיצד מתבצע הבירור לפני האבחנה?",
+          "claim": "ההנחיות האירופיות מציינות שקלפרוטקטין בצואה אינו שימושי לשלילה או למעקב אחר קוליטיס מיקרוסקופית.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis",
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "הביופסיות קטנות מאוד, ונטילתן אינה אמורה להיות מורגשת במהלך בדיקה המבוצעת תחת טשטוש.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "חשוב לדגום יותר מאזור אחד, משום שהשינויים עלולים להיות מפוזרים באופן שאינו אחיד לאורך המעי.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "ההנחיות האירופיות ממליצות על אילאוקולונוסקופיה עם ביופסיות לפחות מהמעי הגס הימני ומהמעי הגס השמאלי.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "מומלץ גם לסמן או לשלוח את הדגימות מהאזורים השונים במכלים נפרדים, כדי לאפשר הערכה מדויקת של פיזור הממצאים.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "עם זאת, פרוטוקול הדגימה בפועל נקבע לפי ההנחיות המקצועיות, נסיבות הבדיקה ושיקול הדעת הרפואי.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "כיצד נלקחות הביופסיות ומה מחפש הפתולוג?",
+          "claim": "ניתן לקרוא את תקציר הסקירה השיטתית על מספר הביופסיות הדרוש לאבחון קוליטיס מיקרוסקופית באתר PubMed של הספרייה הלאומית לרפואה בארצות הברית.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905",
+            "https://pubmed.ncbi.nlm.nih.gov/35170530/"
+          ]
+        },
+        {
+          "section": "מה משמעות האבחנה ומה חשוב לזכור?",
+          "claim": "אבחנה נכונה מסבירה כיצד שלשול ממושך יכול להתקיים לצד בדיקה אנדוסקופית שנראית תקינה.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מה משמעות האבחנה ומה חשוב לזכור?",
+          "claim": "לפי ההנחיות האירופיות לקוליטיס מיקרוסקופית, הטיפול נקבע בהתאם לחומרת התסמינים, להשפעתם על איכות החיים ולתגובה לטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מה משמעות האבחנה ומה חשוב לזכור?",
+          "claim": "הוא עשוי לכלול בחינה של גורמים מחמירים ותרופות אפשריות, טיפול תומך ובמקרים מתאימים טיפול תרופתי ייעודי.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "מה משמעות האבחנה ומה חשוב לזכור?",
+          "claim": "אין להסיק מהאבחנה כי כל שלשול מימי מצריך אותו טיפול, ואין להתחיל או להפסיק תרופות ללא הערכה רפואית פרטנית.",
+          "source_urls": [
+            "https://doi.org/10.1177/2050640620951905"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "כפי שמדגיש המידע הרשמי של NIDDK על אבחון קוליטיס מיקרוסקופית, בדיקת הרקמה תחת מיקרוסקופ היא שמאפשרת לזהות את המחלה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1177/2050640620951905",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/microscopic-colitis/diagnosis",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6788131/",
+          "host": "pmc.ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35170530/",
+          "host": "pubmed.ncbi.nlm.nih.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "2c2e5450f21a3a06bf642897bce0ed2685e27aa35adfa191913e7fa083745092",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/קוליטיס-מיקרוסקופית-מדוע-מופיע/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/",
+          "anchor": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+          "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": 15,
+        "observed_query": "Dr. Guy Rofe",
+        "observed_at": "2026-11-12T13:00:04.206388"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c"
+}

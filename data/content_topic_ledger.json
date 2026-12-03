@@ -3985,6 +3985,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_ba09c99aa0a774415ee161e1",
+      "topic": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
+      "normalized_topic": "קוליטיס מיקרוסקופית מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
+      "first_seen_at": "2026-12-03T06:20:02.655650+00:00",
+      "last_seen_at": "2026-12-03T06:20:02.655650+00:00",
+      "titles": [
+        "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-03T06:20:02.655650+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-03T06:20:02.655650+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md"
+        }
+      ]
     }
   ]
 }

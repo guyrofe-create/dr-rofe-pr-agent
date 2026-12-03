@@ -2,6 +2,25 @@
   "version": 1,
   "generated": [
     {
+      "stream": "health_news",
+      "site_key": "DRGUYROFE_CO_IL",
+      "channels": [
+        "google_business"
+      ],
+      "week": "week-of-2026-11-29",
+      "local_date": "2026-12-03",
+      "weekday": "thursday",
+      "topic_source": "mayo_public_catalog",
+      "is_backfill": false,
+      "recovery_run_date": null,
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
+      "title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",
+      "created_at": "2026-12-03T06:20:02.655650+00:00"
+    },
+    {
       "stream": "evergreen_knowledge",
       "site_key": "DRGUYROFE_COM",
       "channels": [],
@@ -980,23 +999,6 @@
       "source_brief": "opportunity_drafts/health-news-84a5ee525314e8c6.json",
       "draft_path": "content_drafts/2026-08-31-topic-90-run-33393591514-attempt-1.md",
       "created_at": "2026-08-31T12:48:44.815817+00:00"
-    },
-    {
-      "stream": "canonical_depth",
-      "site_key": "GUYROFE_COM",
-      "channels": [
-        "facebook",
-        "linkedin",
-        "pinterest",
-        "google_business"
-      ],
-      "week": "week-of-2026-08-30",
-      "local_date": "2026-08-30",
-      "weekday": "sunday",
-      "public_execution_allowed": false,
-      "source_brief": null,
-      "draft_path": "content_drafts/2026-08-30-topic-04-run-33308645627-attempt-1.md",
-      "created_at": "2026-08-30T11:20:03.203478+00:00"
     }
   ]
 }
