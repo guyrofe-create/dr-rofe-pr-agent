@@ -573,6 +573,12 @@
       "recipient": "guyrofe@gmail.com",
       "approval_url": "https://dr-rofe-reputation-center.guyrofe.chatgpt.site?approval_id=apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6",
       "bundle_path": "approval_bundles/apr_706472ff10f1e4ea60d09597c75bf8a5d834a6c3bebeaf97efc95935a0d526e6.json"
+    },
+    "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c": {
+      "sent_at": "2026-12-03T09:01:31.899199+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_url": "https://dr-rofe-reputation-center.guyrofe.chatgpt.site?approval_id=apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "bundle_path": "approval_bundles/apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c.json"
     }
   }
 }
