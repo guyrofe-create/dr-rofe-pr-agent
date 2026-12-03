@@ -1886,6 +1886,31 @@
       "urls": [
         "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית"
       ]
+    },
+    "expired:apr_6570c00b535d80c1faca92d45d006185d4a96eb87d663f8d4d6189d5e6ea0738:2026-08-06T08:44:43Z": {
+      "recorded_at": "2026-12-03T10:05:29.496000+00:00",
+      "approval_id": "apr_6570c00b535d80c1faca92d45d006185d4a96eb87d663f8d4d6189d5e6ea0738",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-06-topic-90-run-31085434851-attempt-1.md",
+      "published_approval_id": "apr_6570c00b535d80c1faca92d45d006185d4a96eb87d663f8d4d6189d5e6ea0738",
+      "campaign_result": "content_drafts/campaigns/2026-08-06-topic-90-run-31085434851-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1/",
+        "https://www.facebook.com/122198006234942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7491071391874875392/",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEOGF7-Sh3YXOxgE"
+      ]
+    },
+    "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c:ac8d13da2a2d4b0459de5ad8e9dfe0bc3812973061cb732af2acaa3b1a061790": {
+      "sent_at": "2026-12-03T10:06:18.983012+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "state": "success",
+      "subject": "אישור פרסום: קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%a7%d7%95%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a1%d7%a7%d7%95%d7%a4%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%95%d7%a4%d7%99%d7%a2/",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpMbE1uSU5QMTBLTmN6YWNYMHZDSUlB"
+      ]
     }
   }
 }

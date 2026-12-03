@@ -4718,6 +4718,77 @@
       "published_at": "2026-12-02T07:56:25Z",
       "url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
       "provider_receipt": null
+    },
+    "pub_63bd26c3bbc3fb55c6dd43f290853d98222f4ac1904623b988330d00ad9e7e16": {
+      "version": 7,
+      "idempotency_key": "pub_63bd26c3bbc3fb55c6dd43f290853d98222f4ac1904623b988330d00ad9e7e16",
+      "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "target_id": "canonical_wordpress__media__hero",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "811824425f0a36c190e754f28048227e87272cf85d33d33fe766fb6484f9d83a",
+      "status": "published",
+      "started_at": "2026-12-03T10:05:37Z",
+      "published_at": "2026-12-03T10:05:47Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-03-topic-87-run-47049163594-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-03-topic-87-run-47049163594-attempt-1-hero",
+        "sha256": "71ff6f668ee2532dab8deab14ffd4d980b1b2a9114699f59804345507ff23c10",
+        "metadata_verified": true
+      }
+    },
+    "pub_b98bf51d8950c8465a0cdfa880e661e10d2b766e79a78a20b9f340d5a4612eb2": {
+      "version": 7,
+      "idempotency_key": "pub_b98bf51d8950c8465a0cdfa880e661e10d2b766e79a78a20b9f340d5a4612eb2",
+      "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "request_sha256": "8d854c3bef3784b604f05656647c652612ba37cf2550a5e2bc958b9b6a0e2849",
+      "status": "published",
+      "started_at": "2026-12-03T10:05:47Z",
+      "published_at": "2026-12-03T10:05:54Z",
+      "url": "https://www.drguyrofe.co.il/%d7%a7%d7%95%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a1%d7%a7%d7%95%d7%a4%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%95%d7%a4%d7%99%d7%a2/",
+      "provider_receipt": null
+    },
+    "pub_cd7668dcf278dc5f68c55f254bf7b8a420122542ecf61ed1634321604de0171f": {
+      "version": 7,
+      "idempotency_key": "pub_cd7668dcf278dc5f68c55f254bf7b8a420122542ecf61ed1634321604de0171f",
+      "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "target_id": "google_business_profile__media__landscape",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "c979c93d2e5e87b53f83deeb35d87b79c3108a83ed057e57276f2cf677079c1a",
+      "status": "published",
+      "started_at": "2026-12-03T10:05:57Z",
+      "published_at": "2026-12-03T10:06:06Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-03-topic-87-run-47049163594-attempt-1-landscape.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-03-topic-87-run-47049163594-attempt-1-landscape",
+        "sha256": "e8d6116451a70e631aa65edc50f0ba6805a6143d9b6bbf6008ae2237fe0ab8c2",
+        "metadata_verified": true
+      }
+    },
+    "pub_6f9c0a8e327c071c329ec442612625e9064beb3e7c61c95de943feabf5204f5d": {
+      "version": 7,
+      "idempotency_key": "pub_6f9c0a8e327c071c329ec442612625e9064beb3e7c61c95de943feabf5204f5d",
+      "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "request_sha256": "60a59dc2256636282b7f924683db29f0ac0c33ad33c8c6575277fff16d3779e2",
+      "status": "published",
+      "started_at": "2026-12-03T10:06:06Z",
+      "published_at": "2026-12-03T10:06:16Z",
+      "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpMbE1uSU5QMTBLTmN6YWNYMHZDSUlB",
+      "provider_receipt": {
+        "name": "accounts/110345401117888665629/locations/14140768355740435987/localPosts/7160796034413981917",
+        "state": "LIVE",
+        "createTime": "2026-12-03T10:06:10.895640594Z",
+        "searchUrl": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpMbE1uSU5QMTBLTmN6YWNYMHZDSUlB",
+        "account": "accounts/110345401117888665629",
+        "location": "accounts/110345401117888665629/locations/14140768355740435987"
+      }
     }
   }
 }
