@@ -1911,6 +1911,20 @@
         "https://www.drguyrofe.co.il/%d7%a7%d7%95%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%9e%d7%99%d7%a7%d7%a8%d7%95%d7%a1%d7%a7%d7%95%d7%a4%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%95%d7%a4%d7%99%d7%a2/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpMbE1uSU5QMTBLTmN6YWNYMHZDSUlB"
       ]
+    },
+    "expired:apr_766721ab47f89f0bcdacbc7d3ad57dd0fe742d2f959b46dc3205df48b6233b0e:2026-09-17T14:23:14Z": {
+      "recorded_at": "2026-12-04T07:08:29.973399+00:00",
+      "approval_id": "apr_766721ab47f89f0bcdacbc7d3ad57dd0fe742d2f959b46dc3205df48b6233b0e",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-09-17-topic-90-run-35213563884-attempt-1.md",
+      "published_approval_id": "apr_766721ab47f89f0bcdacbc7d3ad57dd0fe742d2f959b46dc3205df48b6233b0e",
+      "campaign_result": "content_drafts/campaigns/2026-09-17-topic-90-run-35213563884-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%a7%d7%9e%d7%95%d7%9c-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f/",
+        "https://www.facebook.com/122204631002942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7506646967507308544/",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEIyzlKmM56mW_AE"
+      ]
     }
   }
 }
