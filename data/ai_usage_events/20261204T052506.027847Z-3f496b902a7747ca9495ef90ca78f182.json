@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "occurred_at": "2026-12-04T05:25:06.027847Z",
+  "operation": "ai_reputation_monitoring",
+  "model": "gpt-5.6-sol",
+  "input_tokens": 20991,
+  "cached_input_tokens": 4436,
+  "cache_write_tokens": 28,
+  "output_tokens": 500,
+  "reasoning_tokens": 369,
+  "web_search_calls": 2,
+  "estimated_cost_usd": 0.120028
+}
