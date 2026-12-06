@@ -1925,6 +1925,18 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7506646967507308544/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEIyzlKmM56mW_AE"
       ]
+    },
+    "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c:43c323b3f818d9a469c37ce39344d8e85c10e21794f2f82cce30d8df2bee634e": {
+      "sent_at": "2026-12-06T19:10:32.307985+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c",
+      "state": "partial",
+      "subject": "הפרסום הושלם עם תקלות: ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+      "urls": [
+        "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+        "https://www.facebook.com/122218939928942441",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpOQWMzRlhvQzVGcmxDeERMSXIzUzhB"
+      ]
     }
   }
 }

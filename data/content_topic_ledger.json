@@ -4047,7 +4047,7 @@
       "topic": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
       "normalized_topic": "ציסטות בשחלות סוגים תסמינים אבחון ומתי נדרש מעקב או טיפול",
       "first_seen_at": "2026-12-06T15:17:42.031455+00:00",
-      "last_seen_at": "2026-12-06T15:17:42.031455+00:00",
+      "last_seen_at": "2026-12-06T19:10:29.373871+00:00",
       "titles": [
         "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא"
       ],
@@ -4067,6 +4067,35 @@
           "source": "autonomous_content",
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-06T15:17:42.031455+00:00",
+          "source": "draft",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-06T15:20:00Z",
+          "source": "approval_bundle",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+          "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-06T19:10:29.373871+00:00",
+          "source": "campaign",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+          "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c",
+          "campaign_status": "completed_with_errors",
+          "urls": [
+            "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+            "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpOQWMzRlhvQzVGcmxDeERMSXIzUzhB",
+            "https://www.facebook.com/122218939928942441"
+          ]
         }
       ]
     }

@@ -1,6 +1,121 @@
 {
   "campaigns": [
     {
+      "draft": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+      "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+      "status": "completed_with_errors",
+      "published_at": "2026-12-06T19:10:29.373871+00:00",
+      "destinations": [
+        {
+          "name": "guyrofe.com",
+          "status": "published",
+          "target_id": "canonical_wordpress",
+          "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+          "detail": "idempotency_key=pub_618b9d78f5f2867f848a92ecb67a9fafad2024057b48b1278bda5a8120e82b73"
+        },
+        {
+          "name": "Canonical SEO verification",
+          "status": "verified",
+          "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+          "detail": "title, canonical, description, entity schema and internal links verified"
+        },
+        {
+          "name": "Canonical editorial hero",
+          "status": "hosted",
+          "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+          "detail": "openai_generated_text_free_visual"
+        },
+        {
+          "name": "drguyrofe.co.il",
+          "status": "not_in_approval_bundle",
+          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+        },
+        {
+          "name": "drguyrofe.com",
+          "status": "not_in_approval_bundle",
+          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+        },
+        {
+          "name": "guyrofe.wixsite.com",
+          "status": "not_in_approval_bundle",
+          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+        },
+        {
+          "name": "Facebook",
+          "status": "published",
+          "target_id": "facebook_page",
+          "url": "https://www.facebook.com/122218939928942441",
+          "detail": "idempotency_key=pub_73d46be8898b817dbe48011e1f775b1c27d799b8647f3cf20523c6554664f1f2"
+        },
+        {
+          "name": "LinkedIn",
+          "status": "failed",
+          "target_id": "linkedin_member",
+          "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://api.linkedin.com/v2/userinfo"
+        },
+        {
+          "name": "X",
+          "status": "disabled",
+          "detail": "מושבת במדיניות המוצר"
+        },
+        {
+          "name": "Tumblr",
+          "status": "deferred",
+          "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+        },
+        {
+          "name": "Telegram",
+          "status": "deferred",
+          "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+        },
+        {
+          "name": "Blogger",
+          "status": "not_scheduled"
+        },
+        {
+          "name": "Pinterest",
+          "status": "not_scheduled"
+        },
+        {
+          "name": "Google Business Profile",
+          "status": "published",
+          "target_id": "google_business_profile",
+          "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpOQWMzRlhvQzVGcmxDeERMSXIzUzhB",
+          "detail": "idempotency_key=pub_c41e488e8ad6d7285582d05ca5346e6be8ad9038a1f7078bab341fd3c9c0adff"
+        },
+        {
+          "name": "Medium",
+          "status": "paused",
+          "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+        },
+        {
+          "name": "Quora",
+          "status": "manual_only",
+          "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+        },
+        {
+          "name": "TikTok",
+          "status": "owner_managed",
+          "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+        }
+      ],
+      "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c",
+      "search_target": {
+        "primary_query": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+        "secondary_queries": [
+          "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול ד״ר גיא רופא",
+          "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול גיא רופא"
+        ],
+        "entity_queries": [
+          "ד״ר גיא רופא",
+          "גיא רופא"
+        ],
+        "intent": "informational_question"
+      },
+      "canonical_url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+      "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+    },
+    {
       "draft": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",
       "title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
       "status": "completed",
@@ -5261,122 +5376,6 @@
       "approval_id": "apr_d2b222c1fa23c31c21d4b79f82c3c5d8f160582a8b2f1e3912ae5b53c6694123",
       "search_target": {},
       "canonical_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1/",
-      "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
-    },
-    {
-      "draft": "content_drafts/2026-09-20-topic-07-run-35505806969-attempt-1.md",
-      "title": "איך להעריך מידע רפואי ברשת ולזהות מקור אמין | ד״ר גיא רופא",
-      "status": "completed",
-      "published_at": "2026-09-20T14:56:05.229214+00:00",
-      "destinations": [
-        {
-          "name": "guyrofe.com",
-          "status": "published",
-          "target_id": "canonical_wordpress",
-          "url": "https://guyrofe.com/%d7%90%d7%99%d7%9a-%d7%9c%d7%94%d7%a2%d7%a8%d7%99%d7%9a-%d7%9e%d7%99%d7%93%d7%a2-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%a8%d7%a9%d7%aa-%d7%95%d7%9c%d7%96%d7%94%d7%95%d7%aa/",
-          "detail": "idempotency_key=pub_be9975f3dc559a4fc71bd18e0ebdfaffe75f62c11ebaadbc0c996bb63c4f6748"
-        },
-        {
-          "name": "Canonical SEO verification",
-          "status": "seo_warning",
-          "url": "https://guyrofe.com/%d7%90%d7%99%d7%9a-%d7%9c%d7%94%d7%a2%d7%a8%d7%99%d7%9a-%d7%9e%d7%99%d7%93%d7%a2-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%a8%d7%a9%d7%aa-%d7%95%d7%9c%d7%96%d7%94%d7%95%d7%aa/",
-          "detail": "failed checks: canonical_person_linked"
-        },
-        {
-          "name": "Canonical editorial hero",
-          "status": "hosted",
-          "url": "https://guyrofe.com/wp-content/uploads/2026/09/guy-rofe-pilot-2026-09-20-topic-07-run-35505806969-attempt-1-hero.png",
-          "detail": "owner_provided_default"
-        },
-        {
-          "name": "drguyrofe.co.il",
-          "status": "not_in_approval_bundle",
-          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
-        },
-        {
-          "name": "drguyrofe.com",
-          "status": "not_in_approval_bundle",
-          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
-        },
-        {
-          "name": "guyrofe.wixsite.com",
-          "status": "not_in_approval_bundle",
-          "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
-        },
-        {
-          "name": "Facebook",
-          "status": "published",
-          "target_id": "facebook_page",
-          "url": "https://www.facebook.com/122205014246942441",
-          "detail": "idempotency_key=pub_6f7748b45f31bba08d3c22691fed5a95e0d9545be02480e06352f125c4ba0700"
-        },
-        {
-          "name": "LinkedIn",
-          "status": "published",
-          "target_id": "linkedin_member",
-          "url": "https://www.linkedin.com/feed/update/urn:li:share:7507452519506137088/",
-          "detail": "idempotency_key=pub_e69aefdda64ca83c746e4c41864c49d7b8afb79d894ac75806962c0756aeaf2a"
-        },
-        {
-          "name": "X",
-          "status": "disabled",
-          "detail": "מושבת במדיניות המוצר"
-        },
-        {
-          "name": "Tumblr",
-          "status": "deferred",
-          "detail": "לא יופעל ללא קהל או שימוש ייחודי"
-        },
-        {
-          "name": "Telegram",
-          "status": "deferred",
-          "detail": "לא יופעל ללא קהל או שימוש ייחודי"
-        },
-        {
-          "name": "Blogger",
-          "status": "not_scheduled"
-        },
-        {
-          "name": "Pinterest",
-          "status": "not_scheduled"
-        },
-        {
-          "name": "Google Business Profile",
-          "status": "published",
-          "target_id": "google_business_profile",
-          "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEKCp54es2_yL-QE",
-          "detail": "idempotency_key=pub_1b54dd71ca6a41bf898b3eb3f34c337103932fa3c42c033e4c21455147c88870"
-        },
-        {
-          "name": "Medium",
-          "status": "paused",
-          "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
-        },
-        {
-          "name": "Quora",
-          "status": "manual_only",
-          "detail": "אין כרגע חיבור פרסום רשמי בטוח"
-        },
-        {
-          "name": "TikTok",
-          "status": "owner_managed",
-          "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
-        }
-      ],
-      "approval_id": "apr_3e639a4e4200bf7c26bf2844c12ea478e4927121825f5ba35982abb6ba177eba",
-      "search_target": {
-        "primary_query": "איך להעריך מידע רפואי ברשת ולזהות מקור אמין",
-        "secondary_queries": [
-          "איך להעריך מידע רפואי ברשת ולזהות מקור אמין ד״ר גיא רופא",
-          "איך להעריך מידע רפואי ברשת ולזהות מקור אמין גיא רופא"
-        ],
-        "entity_queries": [
-          "ד״ר גיא רופא",
-          "גיא רופא"
-        ],
-        "intent": "informational_question"
-      },
-      "canonical_url": "https://guyrofe.com/%d7%90%d7%99%d7%9a-%d7%9c%d7%94%d7%a2%d7%a8%d7%99%d7%9a-%d7%9e%d7%99%d7%93%d7%a2-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%a8%d7%a9%d7%aa-%d7%95%d7%9c%d7%96%d7%94%d7%95%d7%aa/",
       "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
     }
   ]
