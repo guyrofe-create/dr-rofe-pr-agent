@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "occurred_at": "2026-12-06T15:18:01.626154Z",
+  "operation": "novel_topic_generation",
+  "model": "gpt-5.6",
+  "input_tokens": 14623,
+  "cached_input_tokens": 4435,
+  "cache_write_tokens": 6036,
+  "output_tokens": 177,
+  "reasoning_tokens": 147,
+  "web_search_calls": 1,
+  "estimated_cost_usd": 0.0760125
+}

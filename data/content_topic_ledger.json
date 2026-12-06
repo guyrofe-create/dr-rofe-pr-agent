@@ -4041,6 +4041,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_96d1c355caeacc8693e8e09e",
+      "topic": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+      "normalized_topic": "ציסטות בשחלות סוגים תסמינים אבחון ומתי נדרש מעקב או טיפול",
+      "first_seen_at": "2026-12-06T15:17:42.031455+00:00",
+      "last_seen_at": "2026-12-06T15:17:42.031455+00:00",
+      "titles": [
+        "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "canonical_depth"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-06T15:17:42.031455+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-06T15:17:42.031455+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md"
+        }
+      ]
     }
   ]
 }

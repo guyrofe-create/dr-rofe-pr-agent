@@ -2,6 +2,20 @@
   "version": 7,
   "bundles": [
     {
+      "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c",
+      "status": "awaiting_explicit_approval",
+      "draft_path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+      "bundle_path": "approval_bundles/apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c.json",
+      "preview_path": "approval_bundles/apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c.html",
+      "created_at": "2026-12-06T15:20:00Z",
+      "required_approval_scopes": [
+        "medical_content",
+        "public_publication"
+      ],
+      "image_status": "ready",
+      "image_selection_error": "PhotoSelectionError: No suitably licensed, topic-relevant real photograph was found. The draft was preserved and queued for a replacement image instead of using a generic or AI image. Diagnostics: queries=5; unique_candidates=5; downloaded=5; undersized=0; reviewed=5; rejected=5; search=[ovarian cyst ultrasound: commons=0, openverse=0, pexels=0, pixabay=0 | ovary anatomy model: commons=2, openverse=0, pexels=0, pixabay=0 | female pelvis model: commons=7, openverse=0, pexels=0, pixabay=0 | transvaginal ultrasound probe: commons=0, openverse=0, pexels=0, pixabay=0 | ovarian follicle microscopy: commons=0, openverse=0, pexels=0, pixabay=0]; review_notes=[דגם אנטומי כללי של איברי הגוף שאינו מציג שחלות או ציסטות שחלתיות. | התמונה מציגה מודלים אנטומיים של המוח ואיברי המין הזכריים, ולא שחלות או ציסטות שחלתיות. | איור היסטורי על כאבי גב, מחוכים ויציבה, שאינו קשור לציסטות בשחלות. | בתמונה מופיעים אנשים והיא אינה ממחישה ציסטות בשחלות. | נראה גוף של אדם, והתמונה אינה מציגה באופן ישיר ציסטה שחלתית או אמצעי אבחון רלוונטי.]"
+    },
+    {
       "approval_id": "apr_fefe530b07d83baa4c9f7259138bfcd30c25545c7e9fcf6fac3ce88293a1c81c",
       "status": "awaiting_explicit_approval",
       "draft_path": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",

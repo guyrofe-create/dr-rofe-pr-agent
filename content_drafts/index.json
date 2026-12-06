@@ -1,6 +1,23 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+      "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+      "topic": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+      "excerpt": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) ציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה. התשובה הקצרה לשאלה המרכזית היא שמרב",
+      "generated_at": "2026-12-06T15:17:42.031455+00:00",
+      "content_stream": "canonical_depth",
+      "destination_site_key": "GUYROFE_COM",
+      "scheduled_channels": [
+        "facebook",
+        "linkedin",
+        "google_business"
+      ],
+      "cadence_week": "week-of-2026-12-06",
+      "cadence_local_date": "2026-12-06",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-12-03-topic-87-run-47049163594-attempt-1.md",
       "title": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה | ד״ר גיא רופא",
       "topic": "קוליטיס מיקרוסקופית: מדוע מופיע שלשול מימי כרוני אף שבדיקת הקולונוסקופיה נראית תקינה וכיצד מאבחנים אותה",
@@ -480,19 +497,6 @@
       "public_execution_allowed": false,
       "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
       "topic_seed_usage": "discovery_only"
-    },
-    {
-      "path": "content_drafts/2026-10-13-topic-87-run-38406525760-attempt-1.md",
-      "title": "רגישות וסגוליות בבדיקות רפואיות: כיצד לפרש תוצאה חיובית או שלילית ולהבין את הסיכוי לטעות | ד״ר גיא רופא",
-      "topic": "רגישות וסגוליות בבדיקות רפואיות: כיצד לפרש תוצאה חיובית או שלילית ולהבין את הסיכוי לטעות",
-      "excerpt": "רגישות וסגוליות בבדיקות רפואיות: כיצד לפרש תוצאה חיובית או שלילית ולהבין את הסיכוי לטעות | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: תוצאה חיובית אינה מוכיחה בהכרח שקיימת מחלה, ותוצאה שלילית אינה שוללת אותה",
-      "generated_at": "2026-10-13T13:38:29.018912+00:00",
-      "content_stream": "evergreen_knowledge",
-      "destination_site_key": "DRGUYROFE_COM",
-      "scheduled_channels": [],
-      "cadence_week": "week-of-2026-10-11",
-      "cadence_local_date": "2026-10-13",
-      "public_execution_allowed": false
     }
   ]
 }

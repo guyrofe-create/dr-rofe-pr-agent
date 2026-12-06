@@ -1,0 +1,801 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-06T15:20:00Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+  "source_draft_sha256": "2242b4a1dcfc8d749663eb82d7cf2d1e6960758b73b73f784c5500c0e9ee0f7f",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nhs.uk/conditions/ovarian-cyst/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+    "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+    "alt_text": "אטריום מואר בבית חולים עם צוות מטפל ברקע, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "אטריום מואר בבית חולים עם צוות מטפל ברקע",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+        "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+        "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-square.jpg",
+        "sha256": "8c23c91b80b02e9ac1202df24546d63211a5471021723ae012f87faf9c118888",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-portrait.png",
+        "sha256": "b3cf3bb399b18acc5b4252a0e14ffb4d7cb0c8e2e29d8cdc4bc85db6ae706c1a",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "guyrofe.com",
+      "payload": {
+        "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+        "cms_title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+        "markdown": "# ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה. התשובה הקצרה לשאלה המרכזית היא שמרבית הציסטות בגיל הפוריות הן שפירות, אינן גורמות לתסמינים ולעיתים נעלמות מעצמן. לעומת זאת, ציסטה הגורמת לכאב משמעותי, נראית מורכבת באולטרסאונד, גדלה או נשארת לאורך זמן, או מתגלה לאחר גיל המעבר, עשויה לחייב בירור, מעקב ולעיתים טיפול.\n\nהמילה “ציסטה” מתארת את צורת הממצא ואינה קובעת אם הוא מסוכן. ההחלטה כיצד לנהוג מתקבלת לפי שילוב של גיל, מצב הווסת, תסמינים, גודל הציסטה, מראהּ בהדמיה, שינויים לאורך זמן וגורמי סיכון אישיים. לכן אין כלל יחיד שלפיו כל ציסטה בגודל מסוים מחייבת ניתוח, וגם בדיקת דם אחת אינה יכולה לספק לבדה אבחנה מלאה.\n\nמאמר זה נועד למסירת מידע רפואי כללי בלבד. הוא אינו תחליף לאבחון או לייעוץ רפואי פרטני, וכל טענה רפואית בו מחייבת בדיקת רופא וביקורת אנושית לפני פרסום.\n\n## אילו סוגים של ציסטות בשחלות קיימים?\n\nהחלוקה הבסיסית היא בין ציסטות תפקודיות, הנוצרות כחלק מפעילות המחזור החודשי, לבין ממצאים שאינם קשורים ישירות לביוץ. לפי [המידע הרשמי של ACOG על ציסטות שחלתיות](https://www.acog.org/womens-health/faqs/ovarian-cysts), ציסטות תפקודיות הן הסוג השכיח ביותר. ברוב המקרים הן שפירות, ולעיתים הן נעלמות ללא טיפול לאחר מחזור חודשי אחד או יותר.\n\n**ציסטה זקיקית** נוצרת כאשר הזקיק שבתוכו מתפתחת הביצית אינו נפתח ומשחרר אותה, אלא ממשיך לגדול ולצבור נוזל. **ציסטה של הגופיף הצהוב** עשויה להיווצר לאחר הביוץ, כאשר הפתח בזקיק נסגר ונוזל או דם מצטברים בתוכו. שני הסוגים יכולים להתגלות במקרה. ציסטה שבתוכה התרחש דימום עלולה לגרום לכאב חד יותר.\n\nלצד הציסטות התפקודיות קיימים סוגים נוספים:\n\n- **אנדומטריומה:** ציסטה הקשורה לאנדומטריוזיס ומכילה לעיתים דם ישן. היא עשויה להיות קשורה לכאב אגני, לכאבים סביב הווסת, לכאב בזמן יחסי מין ובחלק מהמקרים לקושי להרות.\n- **ציסטה דרמואידית, או טרטומה בשלה:** ממצא שמקורו בתאי נבט ולכן הוא עשוי להכיל סוגים שונים של רקמות. מרבית הממצאים מסוג זה שפירים, אך גודלם והסיכון לתסביב השחלה עשויים להשפיע על ניהולם.\n- **ציסטאדנומה:** ממצא המתפתח מרקמת פני השחלה ועשוי להכיל נוזל צלול או חומר סמיך. חלק מהציסטאדנומות יכולות לגדול במידה ניכרת.\n- **ציסטה דימומית:** מצב שבו מתרחש דימום לתוך ציסטה, לרוב ציסטה תפקודית. הדם עשוי להיספג בהדרגה, אך כאב חמור או חשד לדימום לחלל הבטן מחייבים הערכה רפואית.\n- **ממצא מורכב:** ציסטה הכוללת מחיצות, בליטות, דופן לא סדירה או אזורים מוצקים. מבנה מורכב אינו מוכיח שמדובר בממאירות, אך בדרך כלל מחייב אפיון קפדני יותר.\n\nחשוב להבדיל בין ציסטה שחלתית לבין **תסמונת השחלות הפוליציסטיות**. התסמונת היא הפרעה הורמונלית ומטבולית המתאפיינת בשילוב משתנה של הפרעת ביוץ, עודף אנדרוגנים ומראה מסוים של השחלות. היא אינה שקולה לציסטה בודדת ואינה מאובחנת רק על סמך מציאת “ציסטות” באולטרסאונד.\n\n## מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?\n\nציסטות רבות אינן גורמות לתסמינים ומתגלות במקרה באולטרסאונד שנערך מסיבה אחרת. כאשר מופיעים תסמינים, הם עשויים לכלול כאב עמום או תחושת לחץ בצד אחד של האגן, נפיחות בטנית, תחושת מלאות, כאב בזמן יחסי מין, כאב סביב הווסת או צורך תכוף במתן שתן בשל לחץ על שלפוחית השתן.\n\nתסמינים אלה אינם ייחודיים לציסטות. כאב ונפיחות יכולים לנבוע גם ממצבים במערכת העיכול או השתן, מאנדומטריוזיס, משרירנים, מזיהום או מבעיות בשרירים וברצפת האגן. גם דימום לא סדיר אינו מוכיח שהציסטה היא הגורם. בגיל הפוריות יש להביא בחשבון בין היתר היריון, הפרעות ביוץ, אמצעי מניעה הורמונליים ושינויים הורמונליים אחרים.\n\nכאב חד ופתאומי עלול להופיע כאשר ציסטה נקרעת, מדממת או גורמת לתסביב השחלה. בתסביב, השחלה מסתובבת סביב הרצועות וכלי הדם התומכים בה, מצב שעלול לפגוע באספקת הדם. על פי [הנחיות NHS בנושא ציסטות שחלתיות](https://www.nhs.uk/conditions/ovarian-cyst/), כאב אגן פתאומי וחמור, או כאב המלווה בבחילה ובהקאה, מצדיקים קבלת עזרה רפואית דחופה.\n\nגם חולשה ניכרת, סחרחורת, עילפון, חיוורון, דופק מהיר, חום או רגישות בטנית חריגה לצד כאב מחייבים הערכה דחופה. כאשר קיימת אפשרות להיריון, כאב אגני או דימום דורשים לשלול גם היריון מחוץ לרחם. אי אפשר להבחין בבטחה בין המצבים האלה על סמך תיאור התסמינים בלבד.\n\nלאחר גיל המעבר, כל דימום נרתיקי מצריך בירור רפואי, בין שנמצאה ציסטה ובין שלא. בנוסף, תסמינים מתמשכים כגון נפיחות, שובע מוקדם, כאב אגני או שינוי בהרגלי מתן שתן אינם מעידים בהכרח על ממאירות, אך ראוי שלא לייחס אותם אוטומטית לציסטה ללא הערכה מסודרת.\n\n## כיצד מאבחנים ומעריכים ציסטה שחלתית?\n\nהבירור מתחיל בדרך כלל באיסוף מידע על אופי הכאב, מיקומו ומשכו, הקשר שלו למחזור החודשי, דפוסי הדימום, אפשרות להיריון, שימוש בתרופות או בהורמונים, מחלות רקע והיסטוריה משפחתית רלוונטית. בדיקה גופנית או גינקולוגית עשויה לסייע בזיהוי רגישות או מסה אגנית, אך אינה יכולה לבדה לקבוע את סוג הציסטה.\n\nאולטרסאונד של האגן הוא בדיקת ההדמיה המרכזית. אולטרסאונד נרתיקי מאפשר בדרך כלל תצוגה מפורטת של השחלות, ואילו במצבים מסוימים נעשה שימוש באולטרסאונד בטני או בשילוב בין השניים. הבדיקה מתארת את גודל הממצא, צורתו, עובי הדופן, תוכנו, מספר החללים שבו, נוכחות מחיצות או רכיבים מוצקים ולעיתים גם את זרימת הדם.\n\nלפי [הנחיית RCOG לניהול מסות שחלתיות לפני גיל המעבר](https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf), אולטרסאונד אגן הוא כלי מרכזי להערכת ממצא שחלתי, ויש לשלב את ממצאיו עם הנתונים הקליניים. ציסטה פשוטה נראית בדרך כלל כמבנה בעל דופן דקה המכיל נוזל וללא רכיב מוצק. מאפיינים מורכבים אינם אבחנה בפני עצמם, אך עשויים להצדיק מעקב קרוב, בדיקות נוספות או הערכה מקצועית מתאימה.\n\nבדיקת היריון עשויה להידרש אצל מי שיכולה להיות בהיריון. בדיקות דם נוספות נשקלות כאשר קיים חשד לדימום, לזיהום או לממאירות. אחת הבדיקות האפשריות היא CA-125, אך היא אינה בדיקת סקר כללית ואינה יכולה לקבוע לבדה אם קיים סרטן שחלה. רמתה עשויה לעלות גם במצבים שפירים, ובהם אנדומטריוזיס, שרירנים, דלקת באגן והווסת עצמה; מנגד, ערך תקין אינו שולל ממאירות.\n\nכאשר האולטרסאונד אינו מספק תשובה ברורה, ניתן לשקול הדמיה נוספת, לרוב MRI, בהתאם לשאלה הקלינית. CT אינו בדרך כלל הבדיקה הראשונה לאפיון ציסטה פשוטה, אך הוא עשוי להיכלל בבירור כאשר נבדקות סיבות אחרות לתסמינים או כאשר קיים חשד למחלה נרחבת.\n\n## מתי מספיק מעקב, ומה הוא כולל?\n\nבמקרים רבים ניתן לבחור במעקב שמרני במקום בטיפול מיידי. אפשרות זו שכיחה במיוחד בגיל הפוריות, כאשר מדובר בציסטה פשוטה, ללא רכיבים מוצקים, ללא תסמינים משמעותיים וללא מאפיינים מחשידים. לפי [הנחיית RCOG לניהול מסות שחלתיות לפני גיל המעבר](https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf), ציסטות פשוטות קטנות רבות הן ממצאים פיזיולוגיים הצפויים להיעלם בתוך מספר מחזורי וסת.\n\nהמעקב עשוי לכלול תשומת לב לתסמינים ואולטרסאונד חוזר במועד הנקבע לפי גיל המטופלת, גודל הממצא, מראהו וההקשר הקליני. בבדיקות החוזרות בוחנים אם הציסטה נעלמה, קטנה, נשארה ללא שינוי, גדלה או שינתה את המבנה שלה. אין לוח מעקב אחיד המתאים לכל מקרה, ואין לקבוע את אופן הטיפול לפי הגודל בלבד.\n\nציסטה שנשארת יציבה אינה בהכרח מסוכנת, וציסטה שנעלמה אינה מצריכה בהכרח בדיקות נוספות. מנגד, גדילה מתמשכת, הופעת רכיב מוצק או התפתחות תסמינים חדשים עשויות לשנות את תוכנית המעקב. לכן חשובה השוואה מסודרת בין בדיקות ולא רק קריאת כל דו\"ח בנפרד.\n\nלאחר גיל המעבר נהוג להעריך ממצא שחלתי בזהירות רבה יותר, משום שציסטות תפקודיות שכיחות פחות. עם זאת, גם לאחר גיל המעבר ציסטה פשוטה אינה שוות ערך לסרטן. [הנחיית RCOG לניהול ציסטות שחלתיות לאחר גיל המעבר](https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf) מבססת את ההערכה על שילוב בין תסמינים, מאפייני האולטרסאונד, בדיקות מתאימות וגורמי סיכון, ולא על נתון יחיד.\n\nגלולות משולבות למניעת היריון עשויות להפחית היווצרות של ציסטות תפקודיות חדשות באמצעות דיכוי הביוץ, אך אינן נחשבות טיפול שנועד בהכרח להעלים ציסטה קיימת. לפי [הנחיית RCOG לניהול מסות שחלתיות לפני גיל המעבר](https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf), גלולות משולבות אינן מקדמות את היעלמותן של ציסטות תפקודיות פשוטות שכבר נוצרו.\n\n## מתי נדרש טיפול, ומתי המצב דחוף?\n\nטיפול עשוי להישקל כאשר הציסטה גורמת לכאב משמעותי או מתמשך, גדולה או ממשיכה לגדול, אינה נעלמת במעקב, בעלת מראה מורכב או מעלה חשד לממאירות. גיל, מצב גיל המעבר, הרצון לשמר פוריות, מחלות רקע והסיכונים הכרוכים בניתוח משפיעים גם הם על ההחלטה.\n\nכאשר נדרש ניתוח, ניתן לעיתים להסיר את הציסטה ולשמר את השחלה. במקרים אחרים עשוי להתעורר צורך להסיר שחלה אחת, בהתאם לסוג הממצא, גודלו, כמות רקמת השחלה התקינה והחשד האונקולוגי. לפי [המידע הרשמי של ACOG על אפשרויות הטיפול בציסטות שחלתיות](https://www.acog.org/womens-health/faqs/ovarian-cysts), האפשרויות הניתוחיות כוללות כריתת ציסטה או כריתת שחלה, ובחלק מהמקרים אפשר לבצע את ההליך בגישה לפרוסקופית.\n\nהחלטה על ניתוח אינה מעידה בהכרח על חשד לסרטן. לעיתים מטרת הטיפול היא להקל כאב, למנוע סיבוכים מכניים, להתמודד עם ממצא מתמשך או לקבל אבחנה רקמתית. אם קיים חשד ממשי לממאירות, יש חשיבות לתכנון ההליך בהתאם לממצאים ולהערכה הרפואית.\n\nקרע של ציסטה פשוטה עשוי לעיתים להסתיים במעקב ובטיפול בתסמינים, אך קרע המלווה בדימום משמעותי עלול לדרוש טיפול דחוף. גם תסביב שחלתי הוא מצב תלוי זמן. אין להמתין לבדיקת מעקב שגרתית אם מופיעים כאב פתאומי וחמור, כאב עם בחילה או הקאה, עילפון, סחרחורת משמעותית, חום או רגישות בטנית ניכרת. [הנחיות NHS בנושא ציסטות שחלתיות וסימני אזהרה](https://www.nhs.uk/conditions/ovarian-cyst/) מגדירות כאב אגן פתאומי וחמור, ובייחוד כאב עם בחילה או הקאה, כסיבה לקבלת עזרה רפואית דחופה.\n\n## סיכום\n\nמרבית הציסטות בשחלות, בעיקר בגיל הפוריות, הן שפירות ולעיתים זמניות. ציסטה פשוטה שאינה גורמת לתסמינים עשויה לדרוש מעקב בלבד, ואילו כאב משמעותי, התמדה או גדילה, מבנה מורכב או הופעה לאחר גיל המעבר מחייבים הערכה מותאמת יותר.\n\nהגודל הוא רק אחד מהנתונים החשובים. מראה הממצא באולטרסאונד, התסמינים, מצב הווסת והשינוי לאורך זמן משפיעים יחד על ההחלטה. בדיקת דם יחידה אינה יכולה להבחין לבדה בין ממצא שפיר לממאיר. כפי שמפורט ב[הנחיות RCOG להערכת מסות שחלתיות לפני גיל המעבר](https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf), ניהול נכון מבוסס על שילוב בין הנתונים הקליניים לבין מאפייני ההדמיה.\n\nמטרת הבירור היא להימנע מטיפול מיותר בציסטות הצפויות לחלוף, ובמקביל לזהות ממצאים המחייבים מעקב הדוק, טיפול מתוכנן או הערכה דחופה. כאב פתאומי וחמור, בחילות או הקאות לצד כאב אגני, עילפון או סימנים אפשריים לדימום מחייבים הערכה רפואית דחופה, בהתאם ל[הנחיות NHS לציסטות שחלתיות](https://www.nhs.uk/conditions/ovarian-cyst/).\n\nהמידע במאמר הוא כללי בלבד, אינו אבחנה או המלצה אישית, וכל הטענות הרפואיות בו מחייבות בדיקת רופא וביקורת אנושית לפני פרסום.\n\n## מקורות\n\n1. [ACOG — Ovarian Cysts](https://www.acog.org/womens-health/faqs/ovarian-cysts)  \n   מידע מוסדי רשמי על סוגי ציסטות, תסמינים, אבחון ואפשרויות טיפול.\n\n2. [NHS — Ovarian Cyst](https://www.nhs.uk/conditions/ovarian-cyst/)  \n   מידע רשמי על תסמינים, אבחון וסימנים המחייבים הערכה רפואית דחופה.\n\n3. [RCOG Green-top Guideline No. 62 — Management of Suspected Ovarian Masses in Premenopausal Women](https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf)  \n   הנחיה מקצועית להערכת מסות שחלתיות ולניהולן לפני גיל המעבר.\n\n4. [RCOG Green-top Guideline No. 34 — Ovarian Cysts in Postmenopausal Women](https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf)  \n   הנחיה מקצועית להערכה ולניהול של ציסטות שחלתיות לאחר גיל המעבר.\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+        "meta_description": "ד״ר גיא רופא: ציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה.",
+        "search_target": {
+          "primary_query": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+          "secondary_queries": [
+            "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול ד״ר גיא רופא",
+            "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "informational_question"
+        },
+        "internal_links": [
+          {
+            "title": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+            "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/"
+          },
+          {
+            "title": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+            "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/"
+          }
+        ],
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+            "host": "guyrofe.com",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+              "anchor": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/",
+              "anchor": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://guyrofe.com/",
+            "observed_position": 1,
+            "observed_query": "Guy Rofe",
+            "observed_at": "2026-11-12T13:00:04.206388"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "GUYROFE_COM",
+        "content_stream": "canonical_depth",
+        "content_fingerprint": "0d9485b8af21ff26627b7c753e2fa22224ae49e6e6434ccd417fe85a751d6615",
+        "slug": "ציסטות-בשחלות-סוגים-תסמינים-אבחון",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+          "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+          "alt_text": "אטריום מואר בבית חולים עם צוות מטפל ברקע, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אטריום מואר בבית חולים עם צוות מטפל ברקע",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+              "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+              "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-square.jpg",
+              "sha256": "8c23c91b80b02e9ac1202df24546d63211a5471021723ae012f87faf9c118888",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-portrait.png",
+              "sha256": "b3cf3bb399b18acc5b4252a0e14ffb4d7cb0c8e2e29d8cdc4bc85db6ae706c1a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "payload": {
+        "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+        "text": "ציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה.\n\nהתשובה הקצרה לשאלה המרכזית היא שמרבית הציסטות בגיל הפוריות הן שפירות, אינן גורמות לתסמינים ולעיתים נעלמות מעצמן.\n\nמאת ד״ר גיא רופא",
+        "link": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+          "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+          "alt_text": "אטריום מואר בבית חולים עם צוות מטפל ברקע, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אטריום מואר בבית חולים עם צוות מטפל ברקע",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+              "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+              "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-square.jpg",
+              "sha256": "8c23c91b80b02e9ac1202df24546d63211a5471021723ae012f87faf9c118888",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-portrait.png",
+              "sha256": "b3cf3bb399b18acc5b4252a0e14ffb4d7cb0c8e2e29d8cdc4bc85db6ae706c1a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "payload": {
+        "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+        "text": "ציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה.\n\n• התשובה הקצרה לשאלה המרכזית היא שמרבית הציסטות בגיל הפוריות הן שפירות, אינן גורמות לתסמינים ולעיתים נעלמות מעצמן.\n• לעומת זאת, ציסטה הגורמת לכאב משמעותי, נראית מורכבת באולטרסאונד, גדלה או נשארת לאורך זמן, או מתגלה לאחר גיל המעבר, עשויה לחייב בירור, מעקב ולעיתים טיפול.\n• המילה “ציסטה” מתארת את צורת הממצא ואינה קובעת אם הוא מסוכן.\n\nמאת ד״ר גיא רופא",
+        "link": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+          "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+          "alt_text": "אטריום מואר בבית חולים עם צוות מטפל ברקע, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אטריום מואר בבית חולים עם צוות מטפל ברקע",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+              "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+              "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-square.jpg",
+              "sha256": "8c23c91b80b02e9ac1202df24546d63211a5471021723ae012f87faf9c118888",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-portrait.png",
+              "sha256": "b3cf3bb399b18acc5b4252a0e14ffb4d7cb0c8e2e29d8cdc4bc85db6ae706c1a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא.\n\nציסטה שחלתית היא שקיק המכיל נוזל, דם או חומר אחר, המתפתח בתוך השחלה או על פניה.\n\nהתשובה הקצרה לשאלה המרכזית היא שמרבית הציסטות בגיל הפוריות הן שפירות, אינן גורמות לתסמינים ולעיתים נעלמות מעצמן.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
+          "מידע רפואי"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+          "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+          "alt_text": "אטריום מואר בבית חולים עם צוות מטפל ברקע, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אטריום מואר בבית חולים עם צוות מטפל ברקע",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-hero.png",
+              "sha256": "2216e0352591563bb6c7d5a4ea4d5634ff7e4ccfdbbba803f52eeb43b4059ead",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-landscape.png",
+              "sha256": "d65b33eae390c6d7247b2814cae3d4d714672876ca6922e0f4089cf24d454b4b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-square.jpg",
+              "sha256": "8c23c91b80b02e9ac1202df24546d63211a5471021723ae012f87faf9c118888",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-06-topic-89-run-47665966008-attempt-1-portrait.png",
+              "sha256": "b3cf3bb399b18acc5b4252a0e14ffb4d7cb0c8e2e29d8cdc4bc85db6ae706c1a",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 38,
+      "supported_claim_count": 38,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "החלוקה הבסיסית היא בין ציסטות תפקודיות, הנוצרות כחלק מפעילות המחזור החודשי, לבין ממצאים שאינם קשורים ישירות לביוץ.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "ברוב המקרים הן שפירות, ולעיתים הן נעלמות ללא טיפול לאחר מחזור חודשי אחד או יותר.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "**ציסטה של הגופיף הצהוב** עשויה להיווצר לאחר הביוץ, כאשר הפתח בזקיק נסגר ונוזל או דם מצטברים בתוכו.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "ציסטה שבתוכה התרחש דימום עלולה לגרום לכאב חד יותר.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "היא עשויה להיות קשורה לכאב אגני, לכאבים סביב הווסת, לכאב בזמן יחסי מין ובחלק מהמקרים לקושי להרות.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "- **ציסטה דרמואידית, או טרטומה בשלה:** ממצא שמקורו בתאי נבט ולכן הוא עשוי להכיל סוגים שונים של רקמות.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "מרבית הממצאים מסוג זה שפירים, אך גודלם והסיכון לתסביב השחלה עשויים להשפיע על ניהולם.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "- **ציסטאדנומה:** ממצא המתפתח מרקמת פני השחלה ועשוי להכיל נוזל צלול או חומר סמיך.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "אילו סוגים של ציסטות בשחלות קיימים?",
+          "claim": "הדם עשוי להיספג בהדרגה, אך כאב חמור או חשד לדימום לחלל הבטן מחייבים הערכה רפואית.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts"
+          ]
+        },
+        {
+          "section": "מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?",
+          "claim": "כאשר מופיעים תסמינים, הם עשויים לכלול כאב עמום או תחושת לחץ בצד אחד של האגן, נפיחות בטנית, תחושת מלאות, כאב בזמן יחסי מין, כאב סביב הווסת או צורך תכוף במתן שתן בשל לחץ על שלפוחית השתן.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?",
+          "claim": "גם דימום לא סדיר אינו מוכיח שהציסטה היא הגורם.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?",
+          "claim": "כאב חד ופתאומי עלול להופיע כאשר ציסטה נקרעת, מדממת או גורמת לתסביב השחלה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?",
+          "claim": "בתסביב, השחלה מסתובבת סביב הרצועות וכלי הדם התומכים בה, מצב שעלול לפגוע באספקת הדם.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מהם התסמינים האפשריים, ואילו סימנים מחייבים תשומת לב?",
+          "claim": "על פי הנחיות NHS בנושא ציסטות שחלתיות, כאב אגן פתאומי וחמור, או כאב המלווה בבחילה ובהקאה, מצדיקים קבלת עזרה רפואית דחופה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "הבירור מתחיל בדרך כלל באיסוף מידע על אופי הכאב, מיקומו ומשכו, הקשר שלו למחזור החודשי, דפוסי הדימום, אפשרות להיריון, שימוש בתרופות או בהורמונים, מחלות רקע והיסטוריה משפחתית רלוונטית.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "בדיקה גופנית או גינקולוגית עשויה לסייע בזיהוי רגישות או מסה אגנית, אך אינה יכולה לבדה לקבוע את סוג הציסטה.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "הבדיקה מתארת את גודל הממצא, צורתו, עובי הדופן, תוכנו, מספר החללים שבו, נוכחות מחיצות או רכיבים מוצקים ולעיתים גם את זרימת הדם.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "מאפיינים מורכבים אינם אבחנה בפני עצמם, אך עשויים להצדיק מעקב קרוב, בדיקות נוספות או הערכה מקצועית מתאימה.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "בדיקת היריון עשויה להידרש אצל מי שיכולה להיות בהיריון.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "רמתה עשויה לעלות גם במצבים שפירים, ובהם אנדומטריוזיס, שרירנים, דלקת באגן והווסת עצמה; מנגד, ערך תקין אינו שולל ממאירות.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומעריכים ציסטה שחלתית?",
+          "claim": "CT אינו בדרך כלל הבדיקה הראשונה לאפיון ציסטה פשוטה, אך הוא עשוי להיכלל בבירור כאשר נבדקות סיבות אחרות לתסמינים או כאשר קיים חשד למחלה נרחבת.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "במקרים רבים ניתן לבחור במעקב שמרני במקום בטיפול מיידי.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "המעקב עשוי לכלול תשומת לב לתסמינים ואולטרסאונד חוזר במועד הנקבע לפי גיל המטופלת, גודל הממצא, מראהו וההקשר הקליני.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "אין לוח מעקב אחיד המתאים לכל מקרה, ואין לקבוע את אופן הטיפול לפי הגודל בלבד.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "מנגד, גדילה מתמשכת, הופעת רכיב מוצק או התפתחות תסמינים חדשים עשויות לשנות את תוכנית המעקב.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "לאחר גיל המעבר נהוג להעריך ממצא שחלתי בזהירות רבה יותר, משום שציסטות תפקודיות שכיחות פחות.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "הנחיית RCOG לניהול ציסטות שחלתיות לאחר גיל המעבר מבססת את ההערכה על שילוב בין תסמינים, מאפייני האולטרסאונד, בדיקות מתאימות וגורמי סיכון, ולא על נתון יחיד.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי מספיק מעקב, ומה הוא כולל?",
+          "claim": "גלולות משולבות למניעת היריון עשויות להפחית היווצרות של ציסטות תפקודיות חדשות באמצעות דיכוי הביוץ, אך אינן נחשבות טיפול שנועד בהכרח להעלים ציסטה קיימת.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "טיפול עשוי להישקל כאשר הציסטה גורמת לכאב משמעותי או מתמשך, גדולה או ממשיכה לגדול, אינה נעלמת במעקב, בעלת מראה מורכב או מעלה חשד לממאירות.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "במקרים אחרים עשוי להתעורר צורך להסיר שחלה אחת, בהתאם לסוג הממצא, גודלו, כמות רקמת השחלה התקינה והחשד האונקולוגי.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "לפי המידע הרשמי של ACOG על אפשרויות הטיפול בציסטות שחלתיות, האפשרויות הניתוחיות כוללות כריתת ציסטה או כריתת שחלה, ובחלק מהמקרים אפשר לבצע את ההליך בגישה לפרוסקופית.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "לעיתים מטרת הטיפול היא להקל כאב, למנוע סיבוכים מכניים, להתמודד עם ממצא מתמשך או לקבל אבחנה רקמתית.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "קרע של ציסטה פשוטה עשוי לעיתים להסתיים במעקב ובטיפול בתסמינים, אך קרע המלווה בדימום משמעותי עלול לדרוש טיפול דחוף.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "מתי נדרש טיפול, ומתי המצב דחוף?",
+          "claim": "הנחיות NHS בנושא ציסטות שחלתיות וסימני אזהרה מגדירות כאב אגן פתאומי וחמור, ובייחוד כאב עם בחילה או הקאה, כסיבה לקבלת עזרה רפואית דחופה.",
+          "source_urls": [
+            "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "ציסטה פשוטה שאינה גורמת לתסמינים עשויה לדרוש מעקב בלבד, ואילו כאב משמעותי, התמדה או גדילה, מבנה מורכב או הופעה לאחר גיל המעבר מחייבים הערכה מותאמת יותר.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "כפי שמפורט בהנחיות RCOG להערכת מסות שחלתיות לפני גיל המעבר, ניהול נכון מבוסס על שילוב בין הנתונים הקליניים לבין מאפייני ההדמיה.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "מטרת הבירור היא להימנע מטיפול מיותר בציסטות הצפויות לחלוף, ובמקביל לזהות ממצאים המחייבים מעקב הדוק, טיפול מתוכנן או הערכה דחופה.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "כאב פתאומי וחמור, בחילות או הקאות לצד כאב אגני, עילפון או סימנים אפשריים לדימום מחייבים הערכה רפואית דחופה, בהתאם להנחיות NHS לציסטות שחלתיות.",
+          "source_urls": [
+            "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+            "https://www.nhs.uk/conditions/ovarian-cyst/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acog.org/womens-health/faqs/ovarian-cysts",
+          "host": "acog.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/ovarian-cyst/",
+          "host": "nhs.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.rcog.org.uk/media/0mebp0mv/gtg_62.pdf",
+          "host": "rcog.org.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.rcog.org.uk/media/4v3ncfib/gtg_34.pdf",
+          "host": "rcog.org.uk",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "0d9485b8af21ff26627b7c753e2fa22224ae49e6e6434ccd417fe85a751d6615",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://guyrofe.com/ציסטות-בשחלות-סוגים-תסמינים-אבחון/",
+        "host": "guyrofe.com",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+          "anchor": "ציסטה בבלוטת ברתולין: תסמינים, זיהום, אבחון ומתי נדרש בירור נוסף",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/",
+          "anchor": "דימום רחמי חריג – סיבות אפשריות ומתי לפנות לבדיקה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://guyrofe.com/",
+        "observed_position": 1,
+        "observed_query": "Guy Rofe",
+        "observed_at": "2026-11-12T13:00:04.206388"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_8147014c0b6a45cd573f53c435d2daed89b2f79f7d7207857ca2dfe56d21de7c"
+}
