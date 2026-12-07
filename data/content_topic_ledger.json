@@ -4123,7 +4123,7 @@
       "topic": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
       "normalized_topic": "תסמונת וולף־פרקינסון־וייט מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
       "first_seen_at": "2026-12-07T18:33:23.247098+00:00",
-      "last_seen_at": "2026-12-07T18:33:23.247098+00:00",
+      "last_seen_at": "2026-12-07T23:44:53.555110+00:00",
       "titles": [
         "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא"
       ],
@@ -4143,6 +4143,35 @@
           "source": "autonomous_content",
           "stream": "health_news",
           "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-07T18:33:23.247098+00:00",
+          "source": "draft",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-07T18:37:26Z",
+          "source": "approval_bundle",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md",
+          "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-07T23:44:53.555110+00:00",
+          "source": "campaign",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md",
+          "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+          "campaign_status": "completed_with_errors",
+          "urls": [
+            "https://guyrofe.blogspot.com/2026/12/blog-post.html",
+            "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+            "https://www.facebook.com/122219141168942441"
+          ]
         }
       ]
     }

@@ -1951,6 +1951,18 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7507452519506137088/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEKCp54es2_yL-QE"
       ]
+    },
+    "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152:b2e8f7f80fb48d5a3c5c854aff6f1f8b14b6402a436893fe8be6f86152d471be": {
+      "sent_at": "2026-12-07T23:44:56.383697+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "state": "partial",
+      "subject": "הפרסום הושלם עם תקלות: תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+        "https://www.facebook.com/122219141168942441",
+        "https://guyrofe.blogspot.com/2026/12/blog-post.html"
+      ]
     }
   }
 }

@@ -4886,6 +4886,96 @@
         "account": "accounts/110345401117888665629",
         "location": "accounts/110345401117888665629/locations/14140768355740435987"
       }
+    },
+    "pub_e724cebba2f412726ecc47ee7a1b492efb8dbd2debaf231acd8ae781dd95071f": {
+      "version": 7,
+      "idempotency_key": "pub_e724cebba2f412726ecc47ee7a1b492efb8dbd2debaf231acd8ae781dd95071f",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "canonical_wordpress__media__hero",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "d19387c7fc6757038ce565519343e1bec867a8331661bee871fa68aed49125e4",
+      "status": "published",
+      "started_at": "2026-12-07T23:44:16Z",
+      "published_at": "2026-12-07T23:44:25Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-07-topic-82-run-47891905262-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-07-topic-82-run-47891905262-attempt-1-hero",
+        "sha256": "dd92d62cc8d8dcb5158cea461450060ba7c0f3c856a31255aac59a95fe856540",
+        "metadata_verified": true
+      }
+    },
+    "pub_3d0e9929d3e1645bb34a5701ab233ac3d13b2230ac9722cc66c3b4f84c452adf": {
+      "version": 7,
+      "idempotency_key": "pub_3d0e9929d3e1645bb34a5701ab233ac3d13b2230ac9722cc66c3b4f84c452adf",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "request_sha256": "f976ad67ab5d2b435dd3fbe1e4fae8f075a7526ba1763ab19941a17b67690936",
+      "status": "published",
+      "started_at": "2026-12-07T23:44:25Z",
+      "published_at": "2026-12-07T23:44:32Z",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+      "provider_receipt": null
+    },
+    "pub_3b5f75f20e6e5684971cb9d934407cd0d86d6b6a5432e4e8f942c203a1875fe6": {
+      "version": 7,
+      "idempotency_key": "pub_3b5f75f20e6e5684971cb9d934407cd0d86d6b6a5432e4e8f942c203a1875fe6",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "facebook_page__media__landscape",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "d83ccf06d537b50bcfa5dfc5e550648029813d21fefbc4c296b97e7ef9e38f34",
+      "status": "published",
+      "started_at": "2026-12-07T23:44:34Z",
+      "published_at": "2026-12-07T23:44:40Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-07-topic-82-run-47891905262-attempt-1-landscape.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-07-topic-82-run-47891905262-attempt-1-landscape",
+        "sha256": "79142e72040fd283dfb822918d8c9c5ace479fd67c86a2a8ee242c4246f65220",
+        "metadata_verified": true
+      }
+    },
+    "pub_d0bf82041f7d9a13b2a1f2a5301260585a15f82b8490c2889c0d899543bc82d5": {
+      "version": 7,
+      "idempotency_key": "pub_d0bf82041f7d9a13b2a1f2a5301260585a15f82b8490c2889c0d899543bc82d5",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "request_sha256": "af899a1a9cc77e905be2058e34970903120f69ade57e4205e4c561e17fc3a398",
+      "status": "published",
+      "started_at": "2026-12-07T23:44:40Z",
+      "published_at": "2026-12-07T23:44:52Z",
+      "url": "https://www.facebook.com/122219141168942441",
+      "provider_receipt": null
+    },
+    "pub_978c8e5023348ebf502cd7c733f25b0225e708447c72b1a5409cd8aa2248e8e4": {
+      "version": 7,
+      "idempotency_key": "pub_978c8e5023348ebf502cd7c733f25b0225e708447c72b1a5409cd8aa2248e8e4",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "request_sha256": "998755b28705b2ad7d89daafbece2dbd595d22e00264b0cad52224c82463e012",
+      "status": "reconciliation_required",
+      "started_at": "2026-12-07T23:44:52Z",
+      "updated_at": "2026-12-07T23:44:52Z"
+    },
+    "pub_518fe88f1f51d915dd6080d492a43cf4170b82f2b79a8f6ced3c5904ad8796cb": {
+      "version": 7,
+      "idempotency_key": "pub_518fe88f1f51d915dd6080d492a43cf4170b82f2b79a8f6ced3c5904ad8796cb",
+      "approval_id": "apr_29d730e845ce1713037734d7316a2941e08d8524cfe367fbbbf0038103a9c152",
+      "target_id": "blogger_blog",
+      "platform": "Blogger",
+      "asset": "configured Blogger blog",
+      "request_sha256": "49202a587f473e341bf1a8aad0b19bc0967fc666a1d05ffd95f0751d1e8c082a",
+      "status": "published",
+      "started_at": "2026-12-07T23:44:52Z",
+      "published_at": "2026-12-07T23:44:53Z",
+      "url": "https://guyrofe.blogspot.com/2026/12/blog-post.html",
+      "provider_receipt": null
     }
   }
 }
