@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-04T05:24:47.984657+00:00",
+  "generated_at": "2026-12-07T15:51:31.681708+00:00",
   "objective": "Maximize accurate first-page and discovery visibility with the existing asset portfolio.",
   "policy": "Effort follows authority, measured visibility, audience fit and control; account count alone is not a success metric.",
   "asset_count": 67,
@@ -11,10 +11,10 @@
     "retain_only": 8,
     "quarantine": 24
   },
-  "audit_complete_count": 4,
-  "action_required_count": 63,
+  "audit_complete_count": 5,
+  "action_required_count": 62,
   "focus_cohort_policy": "Rotate new future publications across up to 12 highest-authority eligible assets; never edit existing content merely to fill inventory.",
-  "focus_cohort_count": 12,
+  "focus_cohort_count": 11,
   "focus_cohort": [
     {
       "platform": "Canonical website",
@@ -63,13 +63,6 @@
       "url": "https://www.slideshare.net/DrGuyRofe",
       "tier": "B",
       "priority": 75,
-      "effort": "selective"
-    },
-    {
-      "platform": "Blogger",
-      "url": "https://guyrofe.blogspot.com/",
-      "tier": "B",
-      "priority": 70,
       "effort": "selective"
     },
     {
@@ -514,7 +507,7 @@
       "final_url": "https://www.facebook.com/drguyrofe",
       "content_audit": "complete",
       "title": "ד״ר גיא רופא - יוצר תוכן רפואי | Haifa",
-      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 6 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
+      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 5 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
       "canonical": "https://www.facebook.com/drguyrofe",
       "noindex": false,
       "entity_in_title": true,
@@ -833,30 +826,27 @@
       "status": "content_audit_required",
       "controlled": true,
       "automation": "draft_then_approval",
-      "future_publication_eligible": true,
+      "future_publication_eligible": false,
       "existing_content_mutation_allowed": false,
       "page_one": false,
       "effort": "selective",
       "reason": "Use only when the platform can carry unique, audience-native material or a factual profile improvement.",
       "next_action": "one_time_audit_then_use_only_for_unique_fit",
-      "reachability": "reachable",
-      "http_status": 200,
-      "final_url": "https://guyrofe.blogspot.com/",
-      "content_audit": "complete",
-      "title": "Rotem - First Week",
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 429,
+      "final_url": "https://www.google.com/sorry/index?continue=https://guyrofe.blogspot.com/&q=EgQUN18XGNKr29gGIi2kG16i0QQohJ_SV3O4zjMrQ3ph2CO6MMJR-uziJqlGTMIjLe4ktnWcyy8DqzEyAnJSWgFDYIbq1-f14vzdJg",
+      "content_audit": "manual_required",
+      "title": null,
       "meta_description": null,
-      "canonical": "http://guyrofe.blogspot.com/",
-      "noindex": false,
-      "entity_in_title": false,
-      "entity_in_page": true,
-      "official_link_present": true,
+      "canonical": null,
+      "noindex": null,
+      "entity_in_title": null,
+      "entity_in_page": null,
+      "official_link_present": null,
       "schema_types": [],
-      "seo_issues": [
-        "missing_meta_description"
-      ],
+      "seo_issues": [],
       "action_checklist": [
-        "record_missing_meta_description_for_future_publication_routing",
-        "require_entity_name_in_new_future_publications",
+        "manual_browser_audit",
         "complete_registered_factual_audit"
       ],
       "audit_complete": false,
@@ -1203,15 +1193,15 @@
       "noindex": false,
       "entity_in_title": true,
       "entity_in_page": true,
-      "official_link_present": false,
-      "schema_types": [],
-      "seo_issues": [
-        "h1_count_not_one"
+      "official_link_present": true,
+      "schema_types": [
+        "ImageObject",
+        "Person",
+        "ProfilePage"
       ],
-      "action_checklist": [
-        "record_h1_count_not_one_for_future_publication_routing"
-      ],
-      "audit_complete": false,
+      "seo_issues": [],
+      "action_checklist": [],
+      "audit_complete": true,
       "public_execution_allowed": false
     },
     {
@@ -1719,25 +1709,21 @@
       "effort": "quarantine",
       "reason": "Low-quality mirror/network risk outweighs routine publishing value.",
       "next_action": "no_automation_no_cross_link_network",
-      "reachability": "reachable",
-      "http_status": 200,
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 403,
       "final_url": "https://www.cake.me/me/drguyrofe",
-      "content_audit": "complete",
-      "title": "ד\"ר גיא רופא | Cake",
-      "meta_description": "ד\"ר גיא רופא הוא גינקולוג ומיילד בעל הסמכה גבוהה ומנוסה המתמחה בניתוח גינקולוגי זעיר פולשני. הוא מוסמך בגינקולוגיה ומיילדות ומתעניין במיוחד בהיסטרוסקופיה, אנדוסקופיה ולפרוסקופיה. לד\"ר רופא קריירה מרשימה בתחום הרפואי, לאחר שימשה כמנהלת לשעבר של המרכז לבריאות האישה \"ליס\" במרכז הרפואי סוראסקי-איכילוב תל אביב. כיום ד\"ר רופא הוא חלק מהצוות הרפואי הבכיר במחלקת נשים ויולדות וביחידה לאנדוסקופיה גינקולוגית. הוא גם מעורב במחקר וחינוך מתמשכים, מלמד בפקולטה לרפואה. ד\"ר רופא סיים את התואר ברפואה בפקולטה לרפואה של הטכניון, שם סיים בהצטיינות. לאחר מכן סיים את התמחותו ברפואת נשים בבית החולים כרמל ועבר הכשרה נוספת בלפרוסקופיה אונקולוגית מתקדמת באוולינו, איטליה. אחד מתחומי ההתמחות של ד\"ר רופא הוא היסטרוסקופיה. הוא מבצע היסטרוסקופיה למטרות אבחון, לרבות איתור וטיפול בפתולוגיות רחם במסגרת חקירת בעיות פוריות. כמו כן, הוא מבצע כריתת פוליפים ושרירנים ברחם, הפרדת מחיצת הרחם וטיפול בדימום רחמי מוגבר, כולל אבלציה של רירית הרחם והפרדה של הידבקויות תוך רחמיות. בנוסף להיסטרוסקופיה, ד\"ר רופא מתמחה בניתוחים לפרוסקופיים. הוא מבצע כריתת רחם, כריתת שחלות, הסרת חצוצרות, כריתת ציסטה בשחלה, כריתת שריר הרחם, קשירת חצוצרות ותיקון של גדם נרתיק צניחת ואנדומטריוזיס. ד\"ר רופא חבר במספר ארגונים מקצועיים, ביניהם האגודה הישראלית לגינקולוגיה אנדוסקופית, האיגוד הישראלי למיילדות וגינקולוגיה והאגודה האמריקאית לניתוחים גינקולוגיים לפרוסקופיים מתקדמים (AAGL).",
-      "canonical": "https://www.cake.me/me/drguyrofe",
-      "noindex": true,
-      "entity_in_title": true,
-      "entity_in_page": true,
-      "official_link_present": false,
+      "content_audit": "manual_required",
+      "title": null,
+      "meta_description": null,
+      "canonical": null,
+      "noindex": null,
+      "entity_in_title": null,
+      "entity_in_page": null,
+      "official_link_present": null,
       "schema_types": [],
-      "seo_issues": [
-        "noindex",
-        "h1_count_not_one"
-      ],
+      "seo_issues": [],
       "action_checklist": [
-        "record_noindex_for_future_publication_routing",
-        "record_h1_count_not_one_for_future_publication_routing"
+        "manual_browser_audit"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
@@ -1828,8 +1814,8 @@
       "effort": "quarantine",
       "reason": "Low-quality mirror/network risk outweighs routine publishing value.",
       "next_action": "no_automation_no_cross_link_network",
-      "reachability": "not_found",
-      "http_status": 410,
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 429,
       "final_url": "https://dr-guy-rofe.creator-spring.com/",
       "content_audit": "manual_required",
       "title": null,
@@ -1842,7 +1828,7 @@
       "schema_types": [],
       "seo_issues": [],
       "action_checklist": [
-        "read_only_confirm_public_url_before_future_publication"
+        "manual_browser_audit"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
