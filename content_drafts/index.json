@@ -1,6 +1,25 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md",
+      "title": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא",
+      "topic": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+      "excerpt": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) בקצרה: בתסמונת וולף־פרקינסון־וייט קיים מלידה מסלול חשמלי נוסף המחבר בין העליות לחדרי הלב. המסל",
+      "generated_at": "2026-12-07T18:33:23.247098+00:00",
+      "content_stream": "health_news",
+      "destination_site_key": "DRGUYROFE_CO_IL",
+      "scheduled_channels": [
+        "facebook",
+        "linkedin",
+        "blogger"
+      ],
+      "cadence_week": "week-of-2026-12-06",
+      "cadence_local_date": "2026-12-07",
+      "public_execution_allowed": false,
+      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
+      "topic_seed_usage": "discovery_only"
+    },
+    {
       "path": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
       "title": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול | ד״ר גיא רופא",
       "topic": "ציסטות בשחלות: סוגים, תסמינים, אבחון ומתי נדרש מעקב או טיפול",
@@ -478,25 +497,6 @@
       "cadence_week": "week-of-2026-10-18",
       "cadence_local_date": "2026-10-18",
       "public_execution_allowed": false
-    },
-    {
-      "path": "content_drafts/2026-10-13-topic-81-run-38406525760-attempt-1.md",
-      "title": "מיאסטניה גרביס: מדוע השרירים נחלשים במאמץ וכיצד מאבחנים את המחלה | ד״ר גיא רופא",
-      "topic": "מיאסטניה גרביס: מדוע השרירים נחלשים במאמץ וכיצד מאבחנים את המחלה",
-      "excerpt": "מיאסטניה גרביס: מדוע השרירים נחלשים במאמץ וכיצד מאבחנים את המחלה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) מיאסטניה גרביס היא מחלה אוטואימונית שבה נפגעת התקשורת בין העצבים לשרירים. האות העצבי אמנם מגיע לקצה העצב, אך אי",
-      "generated_at": "2026-10-13T13:38:29.018912+00:00",
-      "content_stream": "health_news",
-      "destination_site_key": "DRGUYROFE_CO_IL",
-      "scheduled_channels": [
-        "facebook",
-        "linkedin",
-        "blogger"
-      ],
-      "cadence_week": "week-of-2026-10-11",
-      "cadence_local_date": "2026-10-12",
-      "public_execution_allowed": false,
-      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
-      "topic_seed_usage": "discovery_only"
     }
   ]
 }

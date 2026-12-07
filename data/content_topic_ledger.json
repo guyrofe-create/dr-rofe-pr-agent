@@ -4098,6 +4098,53 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_0227268b9842135ad6edf5d6",
+      "topic": "מה עומד מאחורי הכותרת: הגוף תוקף את עצמו, ותרופה לסרטן הדם נרתמה לבלום אותו",
+      "normalized_topic": "מה עומד מאחורי הכותרת הגוף תוקף את עצמו ותרופה לסרטן הדם נרתמה לבלום אותו",
+      "first_seen_at": "2026-12-07T18:33:23.247098+00:00",
+      "last_seen_at": "2026-12-07T18:33:23.247098+00:00",
+      "titles": [],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-07T18:33:23.247098+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        }
+      ]
+    },
+    {
+      "topic_id": "topic_20d75ab7a1ac07b165051f04",
+      "topic": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+      "normalized_topic": "תסמונת וולף־פרקינסון־וייט מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+      "first_seen_at": "2026-12-07T18:33:23.247098+00:00",
+      "last_seen_at": "2026-12-07T18:33:23.247098+00:00",
+      "titles": [
+        "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-07T18:33:23.247098+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-07T18:33:23.247098+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md"
+        }
+      ]
     }
   ]
 }

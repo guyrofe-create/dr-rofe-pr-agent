@@ -2,6 +2,27 @@
   "version": 1,
   "generated": [
     {
+      "stream": "health_news",
+      "site_key": "DRGUYROFE_CO_IL",
+      "channels": [
+        "facebook",
+        "linkedin",
+        "blogger"
+      ],
+      "week": "week-of-2026-12-06",
+      "local_date": "2026-12-07",
+      "weekday": "monday",
+      "topic_source": "fresh_news_radar",
+      "is_backfill": false,
+      "recovery_run_date": null,
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+      "title": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md",
+      "created_at": "2026-12-07T18:33:23.247098+00:00"
+    },
+    {
       "stream": "canonical_depth",
       "site_key": "GUYROFE_COM",
       "channels": [
@@ -991,18 +1012,6 @@
       "public_execution_allowed": false,
       "source_brief": "opportunity_drafts/health-news-1e564808cda0c3f0.json",
       "draft_path": "content_drafts/2026-09-01-topic-90-run-33501045144-attempt-1.md",
-      "created_at": "2026-09-01T11:10:03.031534+00:00"
-    },
-    {
-      "stream": "evergreen_knowledge",
-      "site_key": "DRGUYROFE_COM",
-      "channels": [],
-      "week": "week-of-2026-08-30",
-      "local_date": "2026-09-01",
-      "weekday": "tuesday",
-      "public_execution_allowed": false,
-      "source_brief": null,
-      "draft_path": "content_drafts/2026-09-01-topic-07-run-33501045144-attempt-1.md",
       "created_at": "2026-09-01T11:10:03.031534+00:00"
     }
   ]
