@@ -1963,6 +1963,20 @@
         "https://www.facebook.com/122219141168942441",
         "https://guyrofe.blogspot.com/2026/12/blog-post.html"
       ]
+    },
+    "expired:apr_d2b222c1fa23c31c21d4b79f82c3c5d8f160582a8b2f1e3912ae5b53c6694123:2026-08-10T07:54:45Z": {
+      "recorded_at": "2026-12-08T08:40:14.562167+00:00",
+      "approval_id": "apr_d2b222c1fa23c31c21d4b79f82c3c5d8f160582a8b2f1e3912ae5b53c6694123",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-10-topic-90-run-31366723350-attempt-1.md",
+      "published_approval_id": "apr_d2b222c1fa23c31c21d4b79f82c3c5d8f160582a8b2f1e3912ae5b53c6694123",
+      "campaign_result": "content_drafts/campaigns/2026-08-10-topic-90-run-31366723350-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1/",
+        "https://www.facebook.com/122198678054942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7492494507427446784/",
+        "https://guyrofe.blogspot.com/2026/08/blog-post_10.html"
+      ]
     }
   }
 }
