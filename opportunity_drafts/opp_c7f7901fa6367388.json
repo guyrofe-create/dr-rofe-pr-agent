@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "opportunity_id": "opp_c7f7901fa6367388",
+  "prepared_at": "2026-12-10T19:57:19Z",
+  "status": "awaiting_item_approval",
+  "public_execution_allowed": false,
+  "approval_invalidated_by_any_edit": true,
+  "opportunity": {
+    "id": "opp_c7f7901fa6367388",
+    "version": 4,
+    "action_type": "create_media_or_page",
+    "kind": "create_media_or_page",
+    "source_kind": "create_media_or_page",
+    "asset_id": "Canonical website",
+    "asset_url": "https://guyrofe.com/",
+    "query": "ד״ר גיא רופא",
+    "reason": "The observed SERP lacks these approved media surfaces: images, video",
+    "recommended_actions": [
+      "Prepare the highest-value missing visual, video, document or page",
+      "Include accessible text, natural alt text, sources and canonical URL"
+    ],
+    "evidence": {
+      "engine": "google",
+      "surface": "web_search",
+      "device": "mobile",
+      "desired_gap": 6,
+      "represented_unique_assets": [
+        "Canonical website"
+      ],
+      "existing_asset_first": true,
+      "rotation_seed": 1374,
+      "missing_media": [
+        "images",
+        "video"
+      ]
+    },
+    "factors": {
+      "expected_impact": 7.0,
+      "asset_authority": 10.0,
+      "query_relevance": 10.0,
+      "control": 10.0,
+      "time_cost": 6.0,
+      "financial_cost": 5.0,
+      "risk": 3.0,
+      "benefit_product": 7000.0,
+      "burden_sum": 14.0,
+      "raw_priority_index": 500.0,
+      "opportunity_score": 97.67,
+      "formula": "impact × authority × relevance × control ÷ (time + financial cost + risk)"
+    },
+    "score": 97.67,
+    "confidence": 0.85,
+    "status": "selected_for_preparation",
+    "blocked_reasons": [],
+    "preparation_autonomous": true,
+    "final_execution_requires_approval": true,
+    "authorization_scope": "prepare_action_only",
+    "future_publication_only": false,
+    "new_asset_build_authorized": false,
+    "approval_required": "medical_editor",
+    "approval_bundle_requirements": [
+      "Evidence and exact target",
+      "Expected benefit, cost, risk and measurement plan",
+      "Exact proposed change or outreach text",
+      "Rollback or stop condition",
+      "Complete draft and sources",
+      "Medical and publication policy validation"
+    ],
+    "measurement_after_action": [
+      "Re-measure the same engine, surface, query and locale",
+      "Compare against 7-day and 28-day baselines",
+      "Stop or reverse if risk, duplication or cannibalization rises"
+    ],
+    "execution_mode": "autonomous_prepare_then_approval"
+  }
+}
