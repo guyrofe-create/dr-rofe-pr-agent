@@ -1,0 +1,611 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-10T22:01:21Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-10-topic-82-run-48657388658-attempt-1.md",
+  "source_draft_sha256": "605fd904576b797c67794782908be57a789e21a35df241f7ddd6d88115084bb0",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nhs.uk/conditions/bronchiectasis/",
+      "type": "citation"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-landscape.png",
+    "sha256": "c32bb8fb8579ff52921c39825099cbb67060e79505c3edfa8ba092f5554128d5",
+    "alt_text": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות.",
+    "source_type": "wikimedia_commons_licensed_photo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Hellerhoff",
+    "license_name": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Massive Bronchiektasen - CT LF axial 001.jpg — Hellerhoff; CC BY-SA 3.0; Wikimedia Commons",
+    "generation_model": "",
+    "generation_prompt": "",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-hero.png",
+        "sha256": "98d668a92415706456052fd43c0b9aa90da64c089e1c53e6dbd40740a1cd7301",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-landscape.png",
+        "sha256": "c32bb8fb8579ff52921c39825099cbb67060e79505c3edfa8ba092f5554128d5",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-square.jpg",
+        "sha256": "f5aec82bd8fb58bfb79e11ab480c1b1023a394693ec81c703be9e3169fc166c9",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-portrait.png",
+        "sha256": "d863ecf557ab5157175558d988b0d5e6ea40d6fe0dcf741613bc1f66b48dd78c",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה | ד״ר גיא רופא",
+        "cms_title": "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+        "markdown": "# ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\n**ברונכיאקטזיות הן התרחבות בלתי תקינה וקבועה של הסימפונות, הפוגעת ביכולת הריאות לפנות ליחה ומיקרואורגניזמים. הצטברות ההפרשות מעודדת דלקת וזיהומים חוזרים, ואלה עלולים לגרום נזק נוסף לדרכי האוויר. כך נוצר מעגל מתמשך המתבטא בדרך כלל בשיעול כרוני, בליחה ובהחמרות נשימתיות. האבחנה נשענת על התסמינים וההיסטוריה הרפואית, אך בדיקת CT בחתכים דקים של בית החזה היא הבדיקה המרכזית לאישור השינויים המבניים.**\n\nברונכיאקטזיות אינן מחלה אחת בעלת סיבה יחידה, אלא תוצאה אפשרית של מצבים שונים שפגעו בדופן הסימפונות או במנגנוני ההגנה של דרכי הנשימה. אצל חלק מהאנשים ניתן לזהות זיהום ריאתי קודם, הפרעה במערכת החיסון, מחלה דלקתית, חסימה מקומית או בעיה מולדת. אצל אחרים הסיבה אינה מתבררת גם לאחר בירור מקיף.\n\nחשוב להבדיל בין ממצא מקרי בבדיקת הדמיה לבין מחלה בעלת משמעות קלינית. הרחבה קלה של סימפונות עשויה להיראות לעיתים ב-CT בלי לגרום לתסמינים, בעוד שאבחנה קלינית של ברונכיאקטזיות מביאה בחשבון גם שיעול, ייצור ליחה, זיהומי ריאה חוזרים וממצאים תומכים נוספים.\n\n## מהן ברונכיאקטזיות ומה מתרחש בתוך דרכי האוויר?\n\nהסימפונות הם צינורות המוליכים אוויר מקנה הנשימה אל אזורי הריאה השונים. דופנם מצופה בשכבת ריר ובריסים זעירים הנעים בתיאום. הריר לוכד חלקיקים ומיקרואורגניזמים, והריסים מניעים אותו לכיוון הלוע, שם ניתן לבלוע אותו או לסלקו בשיעול. מנגנון זה מכונה הפינוי הרירי־ריסני, והוא אחד ממנגנוני ההגנה המרכזיים של מערכת הנשימה.\n\nבברונכיאקטזיות דופן הסימפון ניזוקה, והסימפון נעשה רחב מהרגיל ואינו נעשה צר בהדרגה ככל שהוא מתקדם לעבר היקף הריאה. השינוי המבני פוגע בתנועת ההפרשות. במקום להתפנות, הליחה עלולה להישאר בכיסים שנוצרו בדרכי האוויר המורחבות. לפי [הסקירה הרפואית על אבחון וניהול ברונכיאקטזיות שאינן קשורות לסיסטיק פיברוזיס](https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/), המחלה מאופיינת בנזק בלתי הפיך ובהתרחבות של הסימפונות, והביטויים הקליניים שלה נעים מממצא מקרי ועד שיעול כרוני, ייצור ליחה והחמרות חוזרות.\n\nהמחלה מתוארת לעיתים באמצעות מעגל של ארבעה תהליכים המשפיעים זה על זה:\n\n1. פגיעה בפינוי הליחה מדרכי האוויר;\n2. הצטברות הפרשות ונוכחות ממושכת של מיקרואורגניזמים;\n3. תגובה דלקתית מתמשכת;\n4. נזק נוסף לדופן הסימפונות והחמרה בהפרעת הפינוי.\n\nזהו הסבר מרכזי לכך שהמחלה עלולה להימשך ואף להתקדם. עם זאת, המהלך משתנה מאדם לאדם. יש אנשים עם מחלה מקומית ויציבה יחסית, ולעומתם אחרים מתמודדים עם פגיעה נרחבת, ירידה בתפקוד הריאות והחמרות תכופות.\n\n## מדוע מתפתחים שיעול כרוני וליחה מרובה?\n\nשיעול הוא מנגנון הגנה טבעי שנועד לסלק הפרשות, חומרים מגרים וגופים זרים מדרכי הנשימה. כאשר הפינוי באמצעות הריסים אינו יעיל, הגוף נשען במידה רבה יותר על השיעול כדי להוציא את הליחה. לכן השיעול בברונכיאקטזיות אינו רק תגובה לגירוי מקומי, אלא לעיתים ניסיון מתמשך לפנות הפרשות שנלכדו בסימפונות.\n\nכמות הליחה ומאפייניה אינם אחידים. בתקופה יציבה היא עשויה להיות שקופה, לבנה, צהובה או ירקרקה, ובזמן החמרה עשויה להופיע עלייה בכמותה או שינוי בסמיכותה. צבע הליחה לבדו אינו מאפשר לזהות את המזהם ואינו מספיק לצורך בחירת טיפול. לשם כך עשויה להידרש תרבית ליחה, הנבחנת יחד עם התסמינים והמצב הכללי.\n\nלפי [המידע הרשמי של שירות הבריאות הלאומי הבריטי על ברונכיאקטזיות](https://www.nhs.uk/conditions/bronchiectasis/), ביטויים שכיחים כוללים שיעול מתמשך, פליטת ליחה וזיהומי חזה חוזרים. תסמינים נוספים עשויים לכלול קוצר נשימה, צפצופים, עייפות, כאבים בחזה ושיעול דמי.\n\nלא כל אדם עם ברונכיאקטזיות פולט כמות גדולה של ליחה. קיימים מקרים שבהם השיעול יבש יחסית, או שהליחה מופיעה בעיקר בתקופות של החמרה. מנגד, שיעול כרוני וליחה יכולים לנבוע גם מאסתמה, מחלת ריאות חסימתית כרונית, זיהום ממושך, נזלת אחורית, רפלוקס או מחלות ריאה אחרות. התסמינים מעלים אפוא חשד, אך אינם מוכיחים לבדם את קיום המחלה.\n\nדם בליחה יכול להופיע עקב רגישותם של כלי הדם בדפנות הסימפונות המודלקים. הופעה של כמות ניכרת של דם, קושי נשימתי חריף, כחלון, בלבול או כאב חזה משמעותי מחייבת הערכה רפואית דחופה.\n\n## מדוע זיהומי ריאה חוזרים שכיחים במחלה?\n\nדרכי הנשימה נחשפות בכל נשימה לחלקיקים ולמיקרואורגניזמים. בריאה בריאה, השילוב בין הריר, הריסים, השיעול ומערכת החיסון מסלק את רובם. כאשר הליחה נשארת זמן ממושך בסימפונות מורחבים, היכולת לסלק חיידקים נפגעת. מיקרואורגניזמים עשויים להתמיד בדרכי האוויר ולעורר תגובה דלקתית, וזו עלולה להחמיר את הפגיעה המבנית.\n\nהחמרה של ברונכיאקטזיות היא שינוי לרעה ביחס למצב הרגיל. היא עשויה להתבטא בעלייה בשיעול, בכמות הליחה או במוגלתיות שלה, בקוצר נשימה מוגבר, בעייפות, בחום, בצפצופים, בכאב בחזה או בדם בליחה. לא כל שינוי זמני מעיד בהכרח על זיהום חיידקי, ולכן חשוב להעריך את מכלול התסמינים ולא להסתמך על סימן יחיד.\n\n[ההנחיה של האיגוד הבריטי למחלות בית החזה לברונכיאקטזיות במבוגרים](https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/) ממליצה על בדיקות מיקרוביולוגיות תקופתיות של ליחה, ובכלל זה בדיקות המכוונות למיקובקטריות, כדי לזהות מזהמים בעלי משמעות קלינית. כאשר אפשר, נטילת דגימת ליחה לפני התחלת אנטיביוטיקה יכולה לסייע בזיהוי החיידק ובהערכת רגישותו לתרופות.\n\nלעיתים חיידק מסוים נשאר בדרכי הנשימה גם בין החמרה אחת לאחרת. מצב כזה אינו אומר בהכרח שקיים זיהום חריף בכל רגע, אך הוא עשוי להיות קשור לדלקת ממושכת ולסיכון מוגבר להחמרות. יש משמעות מיוחדת לזיהוי חוזר של *Pseudomonas aeruginosa* או של מיקובקטריות שאינן שחפת, משום שהתוצאה עשויה להשפיע על המשך הבירור והמעקב.\n\nכל החמרה משמעותית עלולה להעמיק את הדלקת ולהוסיף נזק לדופן הסימפונות. משום כך חשוב לתעד את מספר ההחמרות, משכן, תוצאות התרביות, טיפולים קודמים, ביקורים דחופים ואשפוזים. נתונים אלה מסייעים להעריך את פעילות המחלה ואת חומרתה.\n\n## מה עלול לגרום להתפתחות ברונכיאקטזיות?\n\nברונכיאקטזיות יכולות להתפתח לאחר אירוע שפגע בריאה או עקב תהליך מתמשך. אחת האפשרויות היא זיהום ריאתי קשה בעבר, כגון דלקת ריאות משמעותית או שחפת. גם חסימה של סימפון על ידי גוף זר, גידול או היצרות יכולה למנוע ניקוז תקין ולגרום למחלה המוגבלת לאזור מסוים.\n\nגורמים ומצבים נלווים אפשריים כוללים:\n\n- הפרעות במערכת החיסון, לרבות חסר בנוגדנים;\n- סיסטיק פיברוזיס;\n- הפרעה מולדת בתנועת הריסים;\n- אספרגילוזיס ברונכופולמונרי אלרגי;\n- דלקת מפרקים שגרונית ומחלות רקמת חיבור אחרות;\n- מחלות מעי דלקתיות;\n- שאיפה חוזרת של מזון, נוזלים או תוכן קיבה לדרכי הנשימה;\n- זיהומים במיקובקטריות;\n- מחלות נשימה כרוניות מסוימות;\n- נזק ריאתי שנותר לאחר זיהום קודם.\n\nלפי [הסקירה הקלינית על אבחון וניהול ברונכיאקטזיות](https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/), לאחר אישור האבחנה יש לחפש גורם בסיסי באמצעות שילוב של היסטוריה רפואית, הדמיה, בדיקות דם, תרביות ובדיקות נוספות המותאמות למאפייני האדם. מטרת הבירור אינה רק להעניק שם למחלה, אלא לזהות מצבים שעשויים לדרוש התייחסות ייחודית.\n\nלדוגמה, תסמינים שהחלו בילדות, דלקות אוזניים חוזרות ובעיות בסינוסים עשויים לעורר חשד להפרעה בתנועת הריסים. אסתמה, פקקי ליחה ורגישות לפטריות עשויים להצדיק בירור לאספרגילוזיס אלרגי. זיהומים חוזרים באיברים שונים יכולים לרמז על הפרעה חיסונית. כאשר השינויים ב-CT מוגבלים לאונה אחת, עולה צורך לשלול חסימה מקומית.\n\nלמרות בירור מסודר, בחלק מהמקרים לא מזוהה גורם מוגדר. מקרים אלה מכונים ברונכיאקטזיות אידיופתיות. המונח מציין שהסיבה אינה ידועה, ולא שהמחלה אינה ממשית או שאינה מצריכה מעקב רפואי מתאים.\n\n## כיצד מאבחנים ברונכיאקטזיות?\n\nהאבחון מתחיל בחשד קליני. שיעול ליחתי ממושך, זיהומי ריאה חוזרים, תוצאות חריגות בתרביות ליחה, דם בליחה או החמרות נשימתיות חוזרות עשויים להצדיק בירור. החשד מתחזק כאשר קיימת מחלה הקשורה לברונכיאקטזיות או כאשר תסמינים שיוחסו לאסתמה או למחלה חסימתית אינם מתנהגים כמצופה.\n\nהבירור הראשוני כולל סקירה של משך השיעול, כמות הליחה, מספר הזיהומים, שימוש קודם באנטיביוטיקה, עישון וחשיפות סביבתיות. נבדקים גם זיהומים בילדות, מחלות בסינוסים ובאוזניים, בעיות בבליעה, אירועי חנק, מחלות דלקתיות והיסטוריה משפחתית רלוונטית.\n\nבדיקות אפשריות כוללות:\n\n- **צילום חזה:** עשוי להציג שינויים מחשידים או הסבר חלופי, אך צילום תקין אינו שולל ברונכיאקטזיות.\n- **ספירומטריה:** מעריכה את זרימת האוויר ונפחי הנשימה. התוצאה יכולה להיות חסימתית, מגבילה או תקינה.\n- **תרבית ליחה:** מסייעת לזהות חיידקים ומזהמים אחרים ולהעריך את רגישותם לתרופות.\n- **בדיקות דם:** עשויות לכלול ספירת דם, אימונוגלובולינים ובדיקות המכוונות לגורם חשוד.\n- **בדיקות ייעודיות:** נשקלות בהתאם לגיל, להיסטוריה, לתסמינים ולפיזור הממצאים בריאות.\n\nהבדיקה המרכזית לאישור האבחנה היא **CT של בית החזה בחתכים דקים**. [ההנחיה הבריטית לברונכיאקטזיות במבוגרים](https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/) ממליצה לבצע CT בחתכים דקים כאשר קיים חשד קליני. הבדיקה מאפשרת לראות אם הסימפונות רחבים ביחס לעורקים הסמוכים, אם הם אינם נעשים צרים לכיוון היקף הריאה ואם דרכי אוויר נראות בסמיכות חריגה לקרום הריאה. ניתן לזהות גם עיבוי של דופן הסימפונות, פקקי ליחה וממצאים המלמדים על מחלות נלוות.\n\nמומלץ לפרש את ההדמיה יחד עם התמונה הקלינית. ממצא רדיולוגי קל ללא תסמינים אינו שקול בהכרח למחלה פעילה, ואילו תסמינים ברורים ללא ממצאים מתאימים מחייבים חיפוש אחר הסבר אחר. לאחר האישור מעריכים את הגורם האפשרי, היקף המחלה, תפקוד הריאות, המיקרוביולוגיה ותדירות ההחמרות.\n\n## סיכום\n\nברונכיאקטזיות הן התרחבות קבועה של הסימפונות, המשבשת את פינוי הליחה מדרכי הנשימה. ההפרשות המצטברות מעוררות שיעול ומאפשרות למיקרואורגניזמים להישאר בריאות. דלקת וזיהומים חוזרים עלולים להעמיק את הנזק, וכך נוצר מעגל של שיעול כרוני, ליחה והחמרות נשימתיות.\n\nהתסמינים אינם מספיקים לבדם לאבחנה. הבירור כולל היסטוריה רפואית, בדיקה גופנית, תרביות ליחה, תפקודי ריאות ובדיקות דם. כפי שמפורט ב[מידע הרשמי של NHS על בדיקות לאבחון ברונכיאקטזיות](https://www.nhs.uk/conditions/bronchiectasis/), כאשר הבדיקות הראשוניות מעלות חשד, בדיקת CT משמשת לאישור האבחנה. לאחר מכן חשוב לברר אם קיימת סיבה בסיסית שעשויה להשפיע על ההתייחסות הרפואית.\n\nהמידע במאמר הוא מידע רפואי כללי בלבד, אינו מחליף אבחון או הוראה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת של רופא או רופאה מוסמכים לפני פרסום.\n\n## מקורות\n\n1. National Center for Biotechnology Information — [Diagnosis and management of non-cystic fibrosis bronchiectasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/)\n2. National Center for Biotechnology Information — [British Thoracic Society guideline for bronchiectasis in adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/)\n3. NHS — [Bronchiectasis](https://www.nhs.uk/conditions/bronchiectasis/)\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.co.il/ברונכיאקטזיות-מדוע-מתפתחים-שיעול/",
+        "meta_description": "ד״ר גיא רופא: ברונכיאקטזיות הן התרחבות בלתי תקינה וקבועה של הסימפונות, הפוגעת ביכולת הריאות לפנות ליחה ומיקרואורגניזמים.",
+        "search_target": {
+          "primary_query": "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+          "secondary_queries": [
+            "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה ד״ר גיא רופא",
+            "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+            "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/"
+          },
+          {
+            "title": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+            "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/"
+          }
+        ],
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/ברונכיאקטזיות-מדוע-מתפתחים-שיעול/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+              "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/",
+              "anchor": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": null,
+            "observed_query": "ד״ר גיא רופא",
+            "observed_at": "2026-12-10T19:56:53.748835"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "6b229c8676b5c1d42c2f27458c2b24325b5dd246b4b46b96ac6858eccbb8f9f5",
+        "slug": "ברונכיאקטזיות-מדוע-מתפתחים-שיעול",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-hero.png",
+          "sha256": "98d668a92415706456052fd43c0b9aa90da64c089e1c53e6dbd40740a1cd7301",
+          "alt_text": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Hellerhoff",
+          "license_name": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "Massive Bronchiektasen - CT LF axial 001.jpg — Hellerhoff; CC BY-SA 3.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-hero.png",
+              "sha256": "98d668a92415706456052fd43c0b9aa90da64c089e1c53e6dbd40740a1cd7301",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-landscape.png",
+              "sha256": "c32bb8fb8579ff52921c39825099cbb67060e79505c3edfa8ba092f5554128d5",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-square.jpg",
+              "sha256": "f5aec82bd8fb58bfb79e11ab480c1b1023a394693ec81c703be9e3169fc166c9",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-portrait.png",
+              "sha256": "d863ecf557ab5157175558d988b0d5e6ea40d6fe0dcf741613bc1f66b48dd78c",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה | ד״ר גיא רופא.\n\nברונכיאקטזיות הן התרחבות בלתי תקינה וקבועה של הסימפונות, הפוגעת ביכולת הריאות לפנות ליחה ומיקרואורגניזמים.\n\nהצטברות ההפרשות מעודדת דלקת וזיהומים חוזרים, ואלה עלולים לגרום נזק נוסף לדרכי האוויר.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה | ד״ר גיא רופא",
+          "מידע רפואי"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://www.drguyrofe.co.il/ברונכיאקטזיות-מדוע-מתפתחים-שיעול/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-landscape.png",
+          "sha256": "c32bb8fb8579ff52921c39825099cbb67060e79505c3edfa8ba092f5554128d5",
+          "alt_text": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "חתך CT רוחבי של בית החזה המציג הרחבות מרובות של הסימפונות בשתי הריאות.",
+          "source_type": "wikimedia_commons_licensed_photo",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Massive_Bronchiektasen_-_CT_LF_axial_001.jpg",
+          "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Massive_Bronchiektasen_-_CT_LF_axial_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "creator": "Hellerhoff",
+          "license_name": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "Massive Bronchiektasen - CT LF axial 001.jpg — Hellerhoff; CC BY-SA 3.0; Wikimedia Commons",
+          "generation_model": "",
+          "generation_prompt": "",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-hero.png",
+              "sha256": "98d668a92415706456052fd43c0b9aa90da64c089e1c53e6dbd40740a1cd7301",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-landscape.png",
+              "sha256": "c32bb8fb8579ff52921c39825099cbb67060e79505c3edfa8ba092f5554128d5",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-square.jpg",
+              "sha256": "f5aec82bd8fb58bfb79e11ab480c1b1023a394693ec81c703be9e3169fc166c9",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-10-topic-82-run-48657388658-attempt-1-portrait.png",
+              "sha256": "d863ecf557ab5157175558d988b0d5e6ea40d6fe0dcf741613bc1f66b48dd78c",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 32,
+      "supported_claim_count": 32,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהן ברונכיאקטזיות ומה מתרחש בתוך דרכי האוויר?",
+          "claim": "במקום להתפנות, הליחה עלולה להישאר בכיסים שנוצרו בדרכי האוויר המורחבות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מהן ברונכיאקטזיות ומה מתרחש בתוך דרכי האוויר?",
+          "claim": "לפי הסקירה הרפואית על אבחון וניהול ברונכיאקטזיות שאינן קשורות לסיסטיק פיברוזיס, המחלה מאופיינת בנזק בלתי הפיך ובהתרחבות של הסימפונות, והביטויים הקליניים שלה נעים מממצא מקרי ועד שיעול כרוני, ייצור ליחה והחמרות חוזרות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מהן ברונכיאקטזיות ומה מתרחש בתוך דרכי האוויר?",
+          "claim": "זהו הסבר מרכזי לכך שהמחלה עלולה להימשך ואף להתקדם.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מהן ברונכיאקטזיות ומה מתרחש בתוך דרכי האוויר?",
+          "claim": "יש אנשים עם מחלה מקומית ויציבה יחסית, ולעומתם אחרים מתמודדים עם פגיעה נרחבת, ירידה בתפקוד הריאות והחמרות תכופות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מדוע מתפתחים שיעול כרוני וליחה מרובה?",
+          "claim": "בתקופה יציבה היא עשויה להיות שקופה, לבנה, צהובה או ירקרקה, ובזמן החמרה עשויה להופיע עלייה בכמותה או שינוי בסמיכותה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "מדוע מתפתחים שיעול כרוני וליחה מרובה?",
+          "claim": "צבע הליחה לבדו אינו מאפשר לזהות את המזהם ואינו מספיק לצורך בחירת טיפול.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "מדוע מתפתחים שיעול כרוני וליחה מרובה?",
+          "claim": "לשם כך עשויה להידרש תרבית ליחה, הנבחנת יחד עם התסמינים והמצב הכללי.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "מדוע מתפתחים שיעול כרוני וליחה מרובה?",
+          "claim": "תסמינים נוספים עשויים לכלול קוצר נשימה, צפצופים, עייפות, כאבים בחזה ושיעול דמי.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "מיקרואורגניזמים עשויים להתמיד בדרכי האוויר ולעורר תגובה דלקתית, וזו עלולה להחמיר את הפגיעה המבנית.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "היא עשויה להתבטא בעלייה בשיעול, בכמות הליחה או במוגלתיות שלה, בקוצר נשימה מוגבר, בעייפות, בחום, בצפצופים, בכאב בחזה או בדם בליחה.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "מצב כזה אינו אומר בהכרח שקיים זיהום חריף בכל רגע, אך הוא עשוי להיות קשור לדלקת ממושכת ולסיכון מוגבר להחמרות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "יש משמעות מיוחדת לזיהוי חוזר של *Pseudomonas aeruginosa* או של מיקובקטריות שאינן שחפת, משום שהתוצאה עשויה להשפיע על המשך הבירור והמעקב.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "כל החמרה משמעותית עלולה להעמיק את הדלקת ולהוסיף נזק לדופן הסימפונות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מדוע זיהומי ריאה חוזרים שכיחים במחלה?",
+          "claim": "משום כך חשוב לתעד את מספר ההחמרות, משכן, תוצאות התרביות, טיפולים קודמים, ביקורים דחופים ואשפוזים.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "מה עלול לגרום להתפתחות ברונכיאקטזיות?",
+          "claim": "לפי הסקירה הקלינית על אבחון וניהול ברונכיאקטזיות, לאחר אישור האבחנה יש לחפש גורם בסיסי באמצעות שילוב של היסטוריה רפואית, הדמיה, בדיקות דם, תרביות ובדיקות נוספות המותאמות למאפייני האדם.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מה עלול לגרום להתפתחות ברונכיאקטזיות?",
+          "claim": "מטרת הבירור אינה רק להעניק שם למחלה, אלא לזהות מצבים שעשויים לדרוש התייחסות ייחודית.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מה עלול לגרום להתפתחות ברונכיאקטזיות?",
+          "claim": "לדוגמה, תסמינים שהחלו בילדות, דלקות אוזניים חוזרות ובעיות בסינוסים עשויים לעורר חשד להפרעה בתנועת הריסים.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מה עלול לגרום להתפתחות ברונכיאקטזיות?",
+          "claim": "אסתמה, פקקי ליחה ורגישות לפטריות עשויים להצדיק בירור לאספרגילוזיס אלרגי.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "מה עלול לגרום להתפתחות ברונכיאקטזיות?",
+          "claim": "למרות בירור מסודר, בחלק מהמקרים לא מזוהה גורם מוגדר.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "האבחון מתחיל בחשד קליני.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "שיעול ליחתי ממושך, זיהומי ריאה חוזרים, תוצאות חריגות בתרביות ליחה, דם בליחה או החמרות נשימתיות חוזרות עשויים להצדיק בירור.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "- **צילום חזה:** עשוי להציג שינויים מחשידים או הסבר חלופי, אך צילום תקין אינו שולל ברונכיאקטזיות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "- **בדיקות דם:** עשויות לכלול ספירת דם, אימונוגלובולינים ובדיקות המכוונות לגורם חשוד.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "הבדיקה המרכזית לאישור האבחנה היא **CT של בית החזה בחתכים דקים**.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "הבדיקה מאפשרת לראות אם הסימפונות רחבים ביחס לעורקים הסמוכים, אם הם אינם נעשים צרים לכיוון היקף הריאה ואם דרכי אוויר נראות בסמיכות חריגה לקרום הריאה.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "מומלץ לפרש את ההדמיה יחד עם התמונה הקלינית.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ברונכיאקטזיות?",
+          "claim": "לאחר האישור מעריכים את הגורם האפשרי, היקף המחלה, תפקוד הריאות, המיקרוביולוגיה ותדירות ההחמרות.",
+          "source_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "דלקת וזיהומים חוזרים עלולים להעמיק את הנזק, וכך נוצר מעגל של שיעול כרוני, ליחה והחמרות נשימתיות.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הבירור כולל היסטוריה רפואית, בדיקה גופנית, תרביות ליחה, תפקודי ריאות ובדיקות דם.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "כפי שמפורט במידע הרשמי של NHS על בדיקות לאבחון ברונכיאקטזיות, כאשר הבדיקות הראשוניות מעלות חשד, בדיקת CT משמשת לאישור האבחנה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "לאחר מכן חשוב לברר אם קיימת סיבה בסיסית שעשויה להשפיע על ההתייחסות הרפואית.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מחליף אבחון או הוראה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת של רופא או רופאה מוסמכים לפני פרסום.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/bronchiectasis/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806287/",
+          "host": "pmc.ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/bronchiectasis/",
+          "host": "nhs.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326298/",
+          "host": "pmc.ncbi.nlm.nih.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "6b229c8676b5c1d42c2f27458c2b24325b5dd246b4b46b96ac6858eccbb8f9f5",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/ברונכיאקטזיות-מדוע-מתפתחים-שיעול/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+          "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/",
+          "anchor": "יתר לחץ דם תוך־גולגולתי אידיופתי: מדוע מופיעים כאבי ראש והפרעות ראייה וכיצד מאבחנים את המחלה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": null,
+        "observed_query": "ד״ר גיא רופא",
+        "observed_at": "2026-12-10T19:56:53.748835"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e"
+}

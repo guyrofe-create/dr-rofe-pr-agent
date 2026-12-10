@@ -4174,6 +4174,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_f438d6e6fabe9d71145df834",
+      "topic": "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+      "normalized_topic": "ברונכיאקטזיות מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה",
+      "first_seen_at": "2026-12-10T21:59:31.514116+00:00",
+      "last_seen_at": "2026-12-10T21:59:31.514116+00:00",
+      "titles": [
+        "ברונכיאקטזיות: מדוע מתפתחים שיעול כרוני וזיהומי ריאה חוזרים וכיצד מאבחנים את המחלה | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-10T21:59:31.514116+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-10T21:59:31.514116+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-10-topic-82-run-48657388658-attempt-1.md"
+        }
+      ]
     }
   ]
 }
