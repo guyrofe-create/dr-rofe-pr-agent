@@ -1,7 +1,10 @@
-"""Choose and render the owner's book box at the end of an article.
+"""Choose and render the owner's book promotion for every publication.
 
-The box choice is made when the approval bundle is prepared, so the owner
-sees it in the approved payload; the HTML is rendered at publication time.
+Every article on an enabled site ends with a book box: a topic-matched box
+for pregnancy or fertility articles and a short general box otherwise.
+Social and syndication channels get one plain line linking to the books.
+Everything is rendered when the approval bundle is prepared, so the exact
+text, prices and links are part of the approved payload.
 """
 
 from __future__ import annotations
@@ -63,20 +66,29 @@ def select_book_box(markdown: str, site_key: str | None, config: dict | None = N
     return "general"
 
 
-def _link(url: str, config: dict, medium: str = "article_box") -> str:
-    utm = config.get("utm", "").replace("utm_medium=article_box", f"utm_medium={medium}")
-    full = f"{url}?{utm}" if utm else url
-    return html.escape(full, quote=True)
+def book_url(url: str, config: dict, source: str = "site", medium: str = "article_box") -> str:
+    campaign = config.get("utm_campaign", "books")
+    return f"{url}?utm_source={source}&utm_medium={medium}&utm_campaign={campaign}"
+
+
+def _link(url: str, config: dict, medium: str = "article_box", source: str = "site") -> str:
+    return html.escape(book_url(url, config, source, medium), quote=True)
 
 
 def _price(book: dict) -> str:
     return f'מודפס {book["price_print"]} ש"ח | דיגיטלי {book["price_digital"]} ש"ח'
 
 
-def render_book_box_html(key: str | None, config: dict | None = None) -> str:
+def render_book_box_html(
+    key: str | None, config: dict | None = None, source: str = "site"
+) -> str:
     if not key:
         return ""
     config = config if config is not None else load_config()
+
+    def _link(url: str, _config: dict, medium: str = "article_box") -> str:
+        return html.escape(book_url(url, _config, source, medium), quote=True)
+
     books = config.get("books", {})
     if key == "pregnancy":
         book = books["pregnancy"]
@@ -140,3 +152,15 @@ def render_book_box_html(key: str | None, config: dict | None = None) -> str:
             "לכל הספרים</a></aside>"
         )
     raise ValueError(f"Unknown book box: {key}")
+
+
+def render_book_line(platform: str, config: dict | None = None) -> str:
+    """One plain-text line for a social or syndication post, or "" if off."""
+    config = config if config is not None else load_config()
+    if not config.get("enabled") or platform not in set(config.get("platforms", [])):
+        return ""
+    link = book_url(config["author_page_url"], config, platform, "post")
+    return (
+        "כתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי "
+        f"וטיפולי פוריות בישראל. לכל הספרים: {link}"
+    )

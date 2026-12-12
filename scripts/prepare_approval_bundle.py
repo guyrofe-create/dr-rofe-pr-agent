@@ -45,7 +45,11 @@ from reputation_core.asset_reinforcement import (
     build_asset_reinforcement_plan,
 )
 from reputation_core.medical_evidence import audit_medical_claim_sources
-from reputation_core.book_promotion import render_book_box_html, select_book_box
+from reputation_core.book_promotion import (
+    render_book_box_html,
+    render_book_line,
+    select_book_box,
+)
 import social_image
 
 
@@ -172,6 +176,14 @@ def existing_bundle_matches_draft(draft: Path, output_root: str | Path) -> bool:
     return False
 
 
+def _pinterest_description(text: str, book_line: str, limit: int = 500) -> str:
+    """Keep the book line whole and trim the article text to make room."""
+    if not book_line:
+        return text[:limit]
+    room = max(0, limit - len(book_line) - 1)
+    return f"{text[:room].rstrip()}\n{book_line}"[:limit]
+
+
 def prepare_bundle(
     draft_path: str | Path,
     *,
@@ -265,7 +277,20 @@ def prepare_bundle(
         assets=asset_registry,
     )
     publication_links = approved_reinforcement_links(reinforcement_plan)
-    variants = build_platform_variants(title, content, canonical_url)
+    # The owner's book promotion is rendered now so the approved hash covers
+    # its exact text, prices and links on every channel.
+    book_box = select_book_box(content, primary["key"])
+    book_lines = {
+        platform: render_book_line(platform)
+        for platform in ("facebook", "linkedin", "pinterest", "google_business")
+    }
+    if render_book_line("blogger"):
+        book_lines["blogger"] = render_book_box_html(
+            book_box or "general", source="blogger"
+        )
+    variants = build_platform_variants(
+        title, content, canonical_url, book_lines=book_lines
+    )
     primary_query = client["search_goal"]["primary_queries"][0]["query"]
     sources = [{"url": url, "type": "citation"} for url in extract_citation_urls(content)]
     media = None
@@ -369,9 +394,8 @@ def prepare_bundle(
                 "meta_description": meta_description(content, client),
                 "search_target": search_target,
                 "internal_links": publication_links,
-                "book_box": (book_box := select_book_box(content, primary["key"])),
-                # Freeze the rendered box so the approved hash covers its exact
-                # titles, prices and links; publication never re-reads the config.
+                "book_box": book_box,
+                # Frozen rendered box: publication never re-reads the config.
                 "book_box_html": render_book_box_html(book_box),
                 "asset_reinforcement_plan": reinforcement_plan,
                 "site_key": primary["key"],
@@ -430,9 +454,10 @@ def prepare_bundle(
             "asset": "configured public Pinterest board",
             "payload": {
                 **variants["pinterest"],
-                "description": credited_text(variants["pinterest"]["description"])[
-                    :500
-                ],
+                "description": _pinterest_description(
+                    credited_text(variants["pinterest"]["description"]),
+                    book_lines.get("pinterest", ""),
+                ),
                 "link": canonical_url,
                 "image": media_variant("portrait"),
                 "disclosure": variants["disclosure"],

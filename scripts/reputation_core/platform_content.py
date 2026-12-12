@@ -33,8 +33,19 @@ def build_platform_variants(
     markdown: str,
     canonical_url: str,
     profile: dict | None = None,
+    book_lines: dict | None = None,
 ) -> dict:
-    """Deterministic transformations; facts remain bounded to approved content."""
+    """Deterministic transformations; facts remain bounded to approved content.
+
+    ``book_lines`` maps a platform to the owner's approved book promotion
+    (plain text, or HTML for ``blogger``); it is placed after the content.
+    """
+    books = book_lines or {}
+
+    def _with_book(text: str, platform: str) -> str:
+        line = books.get(platform)
+        return f"{text}\n\n{line}" if line else text
+
     profile_data = profile or load_client_profile()
     context = build_entity_context(profile_data)
     branded_title = title_with_entity(title, context)
@@ -62,19 +73,24 @@ def build_platform_variants(
     # Keep the material current-status disclosure readable but visually neutral:
     # one unformatted final sentence, never a headline and never hidden.
     disclosure = context.public_status.strip()
-    body_limit = max(0, 700 - len(disclosure) - 2)
+    business_book = books.get("google_business", "")
+    body_limit = max(
+        0, 700 - len(disclosure) - 2 - (len(business_book) + 2 if business_book else 0)
+    )
     google_business_summary = (
         google_business_body[:body_limit].rstrip()
+        + (f"\n\n{business_book}" if business_book else "")
         + "\n\n"
         + disclosure
     ).strip()
     return {
         "disclosure": disclosure,
-        "facebook": f"{lead}\n\n{detail}\n\n{signature}".strip(),
-        "linkedin": (
+        "facebook": _with_book(f"{lead}\n\n{detail}\n\n{signature}".strip(), "facebook"),
+        "linkedin": _with_book(
             f"{lead}\n\n"
             + "\n".join(f"• {item}" for item in bullets)
-            + f"\n\n{signature}"
+            + f"\n\n{signature}",
+            "linkedin",
         ),
         "instagram": (
             f"נקודה רפואית שכדאי להכיר:\n\n{lead}\n\n"
@@ -88,6 +104,7 @@ def build_platform_variants(
         "blogger": (
             f"<h2>{_clean(branded_title)}</h2><p>{signature}</p><p>{lead}</p>"
             + (f"<p>{detail}</p>" if detail else "")
+            + books.get("blogger", "")
         ),
         "google_business": {
             "summary": google_business_summary,
