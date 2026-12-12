@@ -1,6 +1,8 @@
 import os
 import sys
+import json
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
@@ -58,7 +60,9 @@ class BookPromotionTest(unittest.TestCase):
 
     def test_box_sits_before_author_disclosure(self):
         content = PREGNANCY + "\n## על המחבר\n\nד״ר גיא רופא.\n"
-        rendered = article_html_with_related_links(content, None, "pregnancy")
+        rendered = article_html_with_related_links(
+            content, None, render_book_box_html("pregnancy", self.config)
+        )
         self.assertLess(
             rendered.index("book-box-pregnancy"),
             rendered.index('class="author-disclosure"'),
@@ -71,6 +75,18 @@ class BookPromotionTest(unittest.TestCase):
             article_html_with_related_links(content, None, None),
         )
         self.assertNotIn("book-box", article_html_with_related_links(content))
+
+    def test_publication_uses_frozen_box_not_current_config(self):
+        # The approved payload carries the rendered box; a later config change
+        # must not alter what gets published under that approval.
+        content = PREGNANCY + "\n## על המחבר\n\nד״ר גיא רופא.\n"
+        frozen = render_book_box_html("pregnancy", self.config)
+        changed = json.loads(json.dumps(self.config))
+        changed["books"]["pregnancy"]["title"] = "כותרת אחרת לגמרי"
+        with patch("reputation_core.book_promotion.load_config", return_value=changed):
+            rendered = article_html_with_related_links(content, None, frozen)
+        self.assertIn(frozen, rendered)
+        self.assertNotIn("כותרת אחרת לגמרי", rendered)
 
 
 if __name__ == "__main__":
