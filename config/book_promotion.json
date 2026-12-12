@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "sites": ["GUYROFE_COM"],
+  "prices_checked_on": "2026-12-12",
+  "min_keyword_hits": 2,
+  "utm": "utm_source=site&utm_medium=article_box&utm_campaign=books",
+  "books": {
+    "pregnancy": {
+      "title": "הריון ולידה - מהבדיקה החיובית ועד אחרי הלידה",
+      "url": "https://bookpod.co.il/book/%D7%94%D7%A8%D7%99%D7%95%D7%9F-%D7%95%D7%9C%D7%99%D7%93%D7%94-17036",
+      "price_print": 149,
+      "price_digital": 119
+    },
+    "natural": {
+      "title": "איך להרות באופן טבעי - לנסות חכם ומתי לפנות לעזרה",
+      "url": "https://bookpod.co.il/book/%D7%90%D7%99%D7%9A-%D7%9C%D7%94%D7%A8%D7%95%D7%AA-%D7%91%D7%90%D7%95%D7%A4%D7%9F-%D7%98%D7%91%D7%A2%D7%99-%D7%9C%D7%A0%D7%A1%D7%95%D7%AA-%D7%97%D7%9B%D7%9D-%D7%95%D7%9E%D7%AA%D7%99-%D7%9C%D7%A4%D7%A0%D7%95%D7%AA-%D7%9C%D7%A2%D7%96%D7%A8%D7%94-17463",
+      "price_print": 89,
+      "price_digital": 49
+    },
+    "fertility": {
+      "title": "המדריך הישראלי לטיפולי פוריות",
+      "url": "https://bookpod.co.il/book/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99-%D7%A4%D7%A8%D7%99%D7%95%D7%9F-17634",
+      "price_print": 149,
+      "price_digital": 79
+    }
+  },
+  "author_page_url": "https://bookpod.co.il/author/%D7%93%D7%A8-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90",
+  "keywords": {
+    "pregnancy": [
+      "הריון", "לידה", "שליש ראשון", "שליש שני", "שליש שלישי", "עובר",
+      "הנקה", "קיסרי", "צירים", "סוכרת הריון", "רעלת הריון",
+      "שקיפות עורפית", "סקירת מערכות", "NIPT", "משכב לידה"
+    ],
+    "fertility": [
+      "פוריות", "פריון", "IVF", "הפריה חוץ גופית", "הזרעה", "ביוץ",
+      "ביציות", "הקפאת ביציות", "רזרבה שחלתית", "AMH", "להרות",
+      "PCOS", "שחלות פוליציסטיות", "תכנון הריון"
+    ]
+  }
+}

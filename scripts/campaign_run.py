@@ -28,6 +28,7 @@ from publication_policy import enforce_channel_policy, enforce_publication_polic
 import social_image
 import wix_blog
 from reputation_core import data_path, load_client_profile
+from reputation_core.book_promotion import render_book_box_html
 from reputation_core.approval_workflow import (
     DefinitiveProviderRejection,
     ExecutionLedger,
@@ -185,10 +186,15 @@ def markdown_to_html(content):
     return "\n".join(blocks)
 
 
-def article_html_with_related_links(content, links=None):
-    """Place signed contextual links before the final author disclosure."""
+def article_html_with_related_links(content, links=None, book_box=None):
+    """Place the approved book box and signed contextual links before the
+    final author disclosure."""
     rendered = markdown_to_html(content)
-    related = render_related_links_html(links)
+    related = "\n".join(
+        part
+        for part in (render_book_box_html(book_box), render_related_links_html(links))
+        if part
+    )
     if not related:
         return rendered
     marker = '<section class="author-disclosure"'
@@ -756,7 +762,9 @@ def publish_campaign(draft_path, approved_bundle=None, ledger=None):
                         os.environ[primary_password_env],
                         payload.get("cms_title") or unbranded_title(payload["title"]),
                         hero_html + article_html_with_related_links(
-                            payload["markdown"], payload.get("internal_links")
+                            payload["markdown"],
+                            payload.get("internal_links"),
+                            payload.get("book_box"),
                         ),
                         idempotency_key=payload["slug"],
                         meta_description=seo_description,
@@ -788,7 +796,9 @@ def publish_campaign(draft_path, approved_bundle=None, ledger=None):
                         title=payload.get("cms_title")
                         or unbranded_title(payload["title"]),
                         html=hero_html + article_html_with_related_links(
-                            payload["markdown"], payload.get("internal_links")
+                            payload["markdown"],
+                            payload.get("internal_links"),
+                            payload.get("book_box"),
                         ),
                         excerpt=seo_description,
                         slug=payload["slug"],

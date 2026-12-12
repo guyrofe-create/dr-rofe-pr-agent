@@ -45,6 +45,7 @@ from reputation_core.asset_reinforcement import (
     build_asset_reinforcement_plan,
 )
 from reputation_core.medical_evidence import audit_medical_claim_sources
+from reputation_core.book_promotion import select_book_box
 import social_image
 
 
@@ -368,6 +369,7 @@ def prepare_bundle(
                 "meta_description": meta_description(content, client),
                 "search_target": search_target,
                 "internal_links": publication_links,
+                "book_box": select_book_box(content, primary["key"]),
                 "asset_reinforcement_plan": reinforcement_plan,
                 "site_key": primary["key"],
                 "content_stream": metadata.get("content_stream"),
