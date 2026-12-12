@@ -185,10 +185,15 @@ def markdown_to_html(content):
     return "\n".join(blocks)
 
 
-def article_html_with_related_links(content, links=None):
-    """Place signed contextual links before the final author disclosure."""
+def article_html_with_related_links(content, links=None, book_box_html=None):
+    """Place the approved book box (pre-rendered and frozen in the signed
+    payload) and signed contextual links before the final author disclosure."""
     rendered = markdown_to_html(content)
-    related = render_related_links_html(links)
+    related = "\n".join(
+        part
+        for part in (book_box_html or "", render_related_links_html(links))
+        if part
+    )
     if not related:
         return rendered
     marker = '<section class="author-disclosure"'
@@ -756,7 +761,9 @@ def publish_campaign(draft_path, approved_bundle=None, ledger=None):
                         os.environ[primary_password_env],
                         payload.get("cms_title") or unbranded_title(payload["title"]),
                         hero_html + article_html_with_related_links(
-                            payload["markdown"], payload.get("internal_links")
+                            payload["markdown"],
+                            payload.get("internal_links"),
+                            payload.get("book_box_html"),
                         ),
                         idempotency_key=payload["slug"],
                         meta_description=seo_description,
@@ -788,7 +795,9 @@ def publish_campaign(draft_path, approved_bundle=None, ledger=None):
                         title=payload.get("cms_title")
                         or unbranded_title(payload["title"]),
                         html=hero_html + article_html_with_related_links(
-                            payload["markdown"], payload.get("internal_links")
+                            payload["markdown"],
+                            payload.get("internal_links"),
+                            payload.get("book_box_html"),
                         ),
                         excerpt=seo_description,
                         slug=payload["slug"],
