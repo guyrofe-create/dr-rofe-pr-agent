@@ -57,6 +57,7 @@ class BookPromotionTest(unittest.TestCase):
         for platform in ("facebook", "linkedin", "blogger", "pinterest", "google_business"):
             line = render_book_line(platform, self.config)
             self.assertIn(f"utm_source={platform}", line)
+            self.assertIn("https://guyrofe.com/https-guyrofe-com-books/?", line)
             self.assertIn("utm_campaign=books", line)
             self.assertEqual(enforce_publication_policy(line), line)
         self.assertEqual(render_book_line("tiktok", self.config), "")

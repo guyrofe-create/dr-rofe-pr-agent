@@ -75,6 +75,11 @@ def _link(url: str, config: dict, medium: str = "article_box", source: str = "si
     return html.escape(book_url(url, config, source, medium), quote=True)
 
 
+def _books_page(config: dict) -> str:
+    """The owner's own books page; Bookpod's author page only as a fallback."""
+    return config.get("books_page_url") or config["author_page_url"]
+
+
 def _price(book: dict) -> str:
     return f'מודפס {book["price_print"]} ש"ח | דיגיטלי {book["price_digital"]} ש"ח'
 
@@ -147,7 +152,7 @@ def render_book_box_html(
             'color:#444;line-height:1.6;">'
             "כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי "
             "ועל טיפולי פוריות בישראל. "
-            f'<a href="{_link(config["author_page_url"], config, "article_line")}" '
+            f'<a href="{_link(_books_page(config), config, "article_line")}" '
             'target="_blank" rel="noopener" style="color:#8a6d47;font-weight:bold;">'
             "לכל הספרים</a></aside>"
         )
@@ -159,7 +164,7 @@ def render_book_line(platform: str, config: dict | None = None) -> str:
     config = config if config is not None else load_config()
     if not config.get("enabled") or platform not in set(config.get("platforms", [])):
         return ""
-    link = book_url(config["author_page_url"], config, platform, "post")
+    link = book_url(_books_page(config), config, platform, "post")
     return (
         "כתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי "
         f"וטיפולי פוריות בישראל. לכל הספרים: {link}"
