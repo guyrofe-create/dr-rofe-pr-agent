@@ -176,12 +176,33 @@ def existing_bundle_matches_draft(draft: Path, output_root: str | Path) -> bool:
     return False
 
 
-def _pinterest_description(text: str, book_line: str, limit: int = 500) -> str:
-    """Keep the book line whole and trim the article text to make room."""
-    if not book_line:
-        return text[:limit]
-    room = max(0, limit - len(book_line) - 1)
-    return f"{text[:room].rstrip()}\n{book_line}"[:limit]
+def _pinterest_description(
+    text: str,
+    book_line: str,
+    credit: str | None,
+    *,
+    title: str,
+    url: str,
+    disclosure: str | None,
+    limit: int = 500,
+) -> str:
+    """Build the approved pin description so it survives the publisher's
+    final caption (title + description + link + disclosure, 500 characters)
+    with the image credit and the book line whole. The credit is required for
+    licensed images, so the book line is dropped before the credit is cut."""
+    credit_part = f"\n\nקרדיט תמונה: {credit}" if credit else ""
+    link_part = f"\n\nמידע נוסף: {url}" if url else ""
+    footer_part = f"\n\n{disclosure.strip()}" if disclosure and disclosure.strip() else ""
+    # shorten_for_social joins the title and this description with a blank line.
+    room = limit - len(link_part) - len(footer_part) - len(title) - 2
+    book_part = f"\n{book_line}" if book_line else ""
+    if len(book_part) + len(credit_part) + 20 > room:
+        book_part = ""
+    text_room = max(0, room - len(book_part) - len(credit_part))
+    body = text.strip()
+    if len(body) > text_room:
+        body = body[: max(0, text_room - 1)].rstrip() + "…"
+    return f"{body}{book_part}{credit_part}"
 
 
 def prepare_bundle(
@@ -455,8 +476,12 @@ def prepare_bundle(
             "payload": {
                 **variants["pinterest"],
                 "description": _pinterest_description(
-                    credited_text(variants["pinterest"]["description"]),
+                    variants["pinterest"]["description"],
                     book_lines.get("pinterest", ""),
+                    credit,
+                    title=variants["pinterest"]["title"],
+                    url=canonical_url,
+                    disclosure=variants["disclosure"],
                 ),
                 "link": canonical_url,
                 "image": media_variant("portrait"),

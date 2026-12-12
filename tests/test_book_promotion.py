@@ -85,11 +85,31 @@ class BookPromotionTest(unittest.TestCase):
         a = build_platform_variants("כותרת", PREGNANCY, "https://guyrofe.com/x/")
         self.assertNotIn("bookpod", json.dumps(a, ensure_ascii=False))
 
-    def test_pinterest_keeps_whole_book_line_under_limit(self):
+    def test_pinterest_final_caption_keeps_credit_and_book_line(self):
+        from social_publishers.common import shorten_for_social
+
         line = render_book_line("pinterest", self.config)
-        result = _pinterest_description("א" * 600, line)
-        self.assertLessEqual(len(result), 500)
-        self.assertTrue(result.endswith(line))
+        title = "כותרת של סיכה שיכולה להיות די ארוכה לפעמים"
+        url = "https://guyrofe.com/some-article-slug/"
+        disclosure = "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+        description = _pinterest_description(
+            "א" * 600, line, "Jane Example, CC BY 4.0",
+            title=title, url=url, disclosure=disclosure,
+        )
+        caption = shorten_for_social(title, url, max_len=500, body=description, footer=disclosure)
+        self.assertLessEqual(len(caption), 500)
+        self.assertIn(line, caption)
+        self.assertIn("קרדיט תמונה: Jane Example, CC BY 4.0", caption)
+
+    def test_pinterest_drops_book_line_before_credit_when_no_room(self):
+        line = render_book_line("pinterest", self.config)
+        description = _pinterest_description(
+            "טקסט", line, "Jane Example, CC BY 4.0",
+            title="כ" * 100, url="https://guyrofe.com/" + "x" * 60 + "/",
+            disclosure="ד" * 150,
+        )
+        self.assertNotIn(line, description)
+        self.assertIn("Jane Example, CC BY 4.0", description)
 
     def test_disabled_config_gives_no_box(self):
         config = {**self.config, "enabled": False}
