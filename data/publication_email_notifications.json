@@ -1977,6 +1977,13 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7492494507427446784/",
         "https://guyrofe.blogspot.com/2026/08/blog-post_10.html"
       ]
+    },
+    "expired:apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e:2026-12-11T03:45:08Z": {
+      "sent_at": "2026-12-12T08:53:35.086300+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e",
+      "state": "expired",
+      "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 1"
     }
   }
 }
