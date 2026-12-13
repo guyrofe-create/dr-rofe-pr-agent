@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "run_at": "2026-12-10T20:32:02.987884+00:00",
+  "run_at": "2026-12-13T19:41:35.493112+00:00",
   "destination_site_key": "DRGUYROFE_CO_IL",
   "destination_url": "https://www.drguyrofe.co.il",
   "public_execution_allowed": false,
@@ -23,11 +23,11 @@
   ],
   "ranked_candidates": [
     {
-      "title": "שמן זית וחמש דקות במדרגות: ההרגלים שעשויים להפחית סיכון לדמנציה",
-      "url": "https://www.ynet.co.il/health/article/s1uopbslqe",
-      "summary": "סקירה מדעית בינלאומית מצביעה על קשר בין תזונה ים תיכונית לסיכון נמוך יותר לדמנציה, גם אצל נשאים של גן שמעלה את הסיכון לאלצהיימר. ד\"ר סיימון ישראלי קורן, נוירולוג במכבי: \"אחד ההסברים האפשריים הוא הפחתת תהליכי דלקת כרוניים, לצד שמירה על כלי הדם ותמיכה בתפקוד המוח\". במחקר אחר, חמש דקות ביום של מאמץ נמרץ, כמו עלייה במדרגות, נקשרו לסיכון נמוך בכמחצית לדמנציה",
-      "feed_position": 4,
-      "published_at": "2026-12-10T03:30:06+00:00",
+      "title": "ליפומה: הגוש התמים מתחת לעור שעלול לרמז על בעיה נסתרת",
+      "url": "https://www.ynet.co.il/health/article/bkb5eifgml",
+      "summary": "גוש שומן מתחת לעור עשוי להיות הזדמנות לזהות בעיות בריאותיות שאינן מורגשות: מחקר ישראלי מצא קשר בין ליפומות לתחלואה מטבולית. ד\"ר רן טליסמן, מנהל המחלקה לכירורגיה פלסטית במרכז הרפואי ברזילי: \"זה לא נראה לעין אלא בבדיקות המעבדה, אבל זה משמעותי בטווח הארוך\". מה כדאי לבדוק ומתי להסיר?",
+      "feed_position": 2,
+      "published_at": "2026-12-13T05:45:43+00:00",
       "source_id": "ynet_health",
       "source_name": "ynet בריאות",
       "source_kind": "major_news",
@@ -36,22 +36,22 @@
       "public_health_relevance": 2,
       "client_topic_relevance": 0,
       "analysis_gap": 3,
-      "sensationalism_risk": 0,
+      "sensationalism_risk": 1,
       "source_diversity_penalty": 5,
       "prohibited": false,
-      "age_hours": 17.0,
-      "opportunity_score": 34,
+      "age_hours": 13.9,
+      "opportunity_score": 31,
       "eligible": true,
       "requires_primary_source_research": true,
       "requires_medical_review": true
     }
   ],
   "selected": {
-    "title": "שמן זית וחמש דקות במדרגות: ההרגלים שעשויים להפחית סיכון לדמנציה",
-    "url": "https://www.ynet.co.il/health/article/s1uopbslqe",
-    "summary": "סקירה מדעית בינלאומית מצביעה על קשר בין תזונה ים תיכונית לסיכון נמוך יותר לדמנציה, גם אצל נשאים של גן שמעלה את הסיכון לאלצהיימר. ד\"ר סיימון ישראלי קורן, נוירולוג במכבי: \"אחד ההסברים האפשריים הוא הפחתת תהליכי דלקת כרוניים, לצד שמירה על כלי הדם ותמיכה בתפקוד המוח\". במחקר אחר, חמש דקות ביום של מאמץ נמרץ, כמו עלייה במדרגות, נקשרו לסיכון נמוך בכמחצית לדמנציה",
-    "feed_position": 4,
-    "published_at": "2026-12-10T03:30:06+00:00",
+    "title": "ליפומה: הגוש התמים מתחת לעור שעלול לרמז על בעיה נסתרת",
+    "url": "https://www.ynet.co.il/health/article/bkb5eifgml",
+    "summary": "גוש שומן מתחת לעור עשוי להיות הזדמנות לזהות בעיות בריאותיות שאינן מורגשות: מחקר ישראלי מצא קשר בין ליפומות לתחלואה מטבולית. ד\"ר רן טליסמן, מנהל המחלקה לכירורגיה פלסטית במרכז הרפואי ברזילי: \"זה לא נראה לעין אלא בבדיקות המעבדה, אבל זה משמעותי בטווח הארוך\". מה כדאי לבדוק ומתי להסיר?",
+    "feed_position": 2,
+    "published_at": "2026-12-13T05:45:43+00:00",
     "source_id": "ynet_health",
     "source_name": "ynet בריאות",
     "source_kind": "major_news",
@@ -60,23 +60,17 @@
     "public_health_relevance": 2,
     "client_topic_relevance": 0,
     "analysis_gap": 3,
-    "sensationalism_risk": 0,
+    "sensationalism_risk": 1,
     "source_diversity_penalty": 5,
     "prohibited": false,
-    "age_hours": 17.0,
-    "opportunity_score": 34,
+    "age_hours": 13.9,
+    "opportunity_score": 31,
     "eligible": true,
     "requires_primary_source_research": true,
     "requires_medical_review": true
   },
-  "brief_path": "opportunity_drafts/health-news-72fd16eadffba9ac.json",
+  "brief_path": "opportunity_drafts/health-news-446c2b130ff052e5.json",
   "selection_history": [
-    {
-      "selection_id": "640cb39856832ce1",
-      "source_id": "walla_health",
-      "url": "https://www.walla.co.il/healthy/myhealth/383959542",
-      "selected_at": "2026-11-01T11:37:45.636328+00:00"
-    },
     {
       "selection_id": "ed9e5d7684501e72",
       "source_id": "walla_health",
@@ -250,6 +244,12 @@
       "source_id": "ynet_health",
       "url": "https://www.ynet.co.il/health/article/s1uopbslqe",
       "selected_at": "2026-12-10T20:32:02.987884+00:00"
+    },
+    {
+      "selection_id": "446c2b130ff052e5",
+      "source_id": "ynet_health",
+      "url": "https://www.ynet.co.il/health/article/bkb5eifgml",
+      "selected_at": "2026-12-13T19:41:35.493112+00:00"
     }
   ]
 }
