@@ -131,6 +131,9 @@ if __name__ == "__main__":
     mode = os.environ.get("MODE", "inspect")
     if mode == "inspect":
         inspect(a)
+    elif mode == "snippet":
+        from drguyrofe_snippet import apply as sn  # noqa
+        sn(a)
     elif mode == "diag":
         from drguyrofe_diag import apply as diag  # noqa
         diag(a)
