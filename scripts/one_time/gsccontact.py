@@ -20,7 +20,7 @@ def q(dims, days, filters=None):
 def kind(p):
     p = unquote(p)
     if p.rstrip("/") in ("https://www.drguyrofe.com", "https://drguyrofe.com"): return "HOME"
-    if "קשר" in p or "contact" in p.lower(): return "CONTACT"
+    if "צור-קשר" in p: return "CONTACT"
     return None
 for days in (480, 90):
     rows = q(["query", "page"], days)
