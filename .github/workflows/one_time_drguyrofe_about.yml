@@ -20,9 +20,12 @@ jobs:
       - run: pip install requests
       - name: Run
         working-directory: scripts/one_time
-        run: python drguyrofe_about_update.py
+        run: if [ "$MODE" = gsc ]; then python drguyrofe_gsc.py; else python drguyrofe_about_update.py; fi
         env:
-          MODE: diag
+          MODE: gsc
+          GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+          GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+          GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
           WORDPRESS_DRGUYROFE_CO_IL_USER: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_USER }}
           WORDPRESS_DRGUYROFE_CO_IL_API: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_API }}
       - name: Keep before and after copies
