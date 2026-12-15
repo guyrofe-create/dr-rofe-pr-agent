@@ -1208,7 +1208,7 @@ def default_reputation_image(title, image_dir=DEFAULT_REPUTATION_IMAGE_DIR):
         source_type="openai_generated_text_free_visual",
         generation_model="OpenAI image generation",
         generation_prompt=(
-            "Text-free editorial default image from the curated ten-image pool; "
+            "Text-free editorial default image from the curated twenty-image pool; "
             "selected by a stable SHA-256 hash of the article title."
         ),
         variants=variants,
@@ -1216,8 +1216,11 @@ def default_reputation_image(title, image_dir=DEFAULT_REPUTATION_IMAGE_DIR):
 
 
 def generate(title, summary, client=None):
-    """Return four variants of a verified topic photo, or fail closed."""
-    licensed = select_licensed_photo(title, summary, client=client)
+    """Prefer a verified topic photo, then use the curated owner image pool."""
+    try:
+        licensed = select_licensed_photo(title, summary, client=client)
+    except PhotoSelectionError:
+        return default_reputation_image(title)
     try:
         base = Image.open(BytesIO(licensed.content)).convert("RGB")
     except Exception as exc:
