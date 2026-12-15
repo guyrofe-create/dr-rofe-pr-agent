@@ -1,0 +1,29 @@
+name: One-time profile page update
+
+# Runs once, when this change is merged to main. The script writes only if
+# its section is not on guyrofe.com/profile/ yet, so a re-run changes nothing.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/one_time_profile_page_update.py'
+      - '.github/workflows/one_time_profile_page_update.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Add the profile section and verify the public page
+        run: python scripts/one_time_profile_page_update.py
+        env:
+          WORDPRESS_GUYROFE_COM_USER: ${{ secrets.WORDPRESS_GUYROFE_COM_USER }}
+          WORDPRESS_GUYROFE_COM_API: ${{ secrets.WORDPRESS_GUYROFE_COM_API }}
