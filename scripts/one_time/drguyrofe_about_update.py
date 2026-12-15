@@ -13,7 +13,12 @@ import requests
 BASE = "https://www.drguyrofe.co.il"
 ABOUT_SLUG = "%d7%90%d7%95%d7%93%d7%95%d7%aa"
 HERE = Path(__file__).resolve().parent
-UA = {"User-Agent": "dr-rofe-pr-agent/one-time-about-update"}
+_CID = json.load(open(HERE.parent.parent / "config" / "client_profile.json"))["client_id"]
+UA = {
+    "Accept": "application/json",
+    "Cache-Control": "no-cache",
+    "User-Agent": f"ReputationAgent/{_CID} (+https://guyrofe.com)",
+}
 
 
 def auth():
@@ -25,13 +30,25 @@ def auth():
     return (u, p)
 
 
+def _is_json(r):
+    try:
+        r.json()
+        return True
+    except ValueError:
+        return False
+
+
 def get(path, a, **params):
     r = requests.get(f"{BASE}/wp-json{path}", auth=a, params=params, headers=UA, timeout=30)
+    if not _is_json(r):
+        r = requests.get(f"{BASE}/", auth=a, params={"rest_route": path, **params}, headers=UA, timeout=30)
     return r
 
 
 def post(path, a, payload):
     r = requests.post(f"{BASE}/wp-json{path}", auth=a, json=payload, headers=UA, timeout=30)
+    if not _is_json(r):
+        r = requests.post(f"{BASE}/", auth=a, params={"rest_route": path}, json=payload, headers=UA, timeout=30)
     return r
 
 
