@@ -423,11 +423,21 @@ class SocialImageTests(unittest.TestCase):
         "scripts.social_image.select_licensed_photo",
         side_effect=social_image.PhotoSelectionError("none"),
     )
-    def test_generate_fails_closed_without_creating_an_ai_image(self, select):
+    def test_generate_uses_curated_pool_without_creating_an_ai_image(self, select):
         client = Mock()
-        with self.assertRaisesRegex(social_image.PhotoSelectionError, "none"):
-            social_image.generate("כותרת", "תקציר", client=client)
-        self.assertFalse(hasattr(client, "images") and client.images.generate.called)
+        result = social_image.generate("כותרת", "תקציר", client=client)
+        self.assertEqual(result.source_type, "openai_generated_text_free_visual")
+        self.assertEqual(set(result.variants), {"hero", "landscape", "square", "portrait"})
+        self.assertEqual(result.content, social_image.default_reputation_image("כותרת").content)
+        client.images.generate.assert_not_called()
+
+    @patch("scripts.social_image.default_reputation_image")
+    @patch("scripts.social_image.select_licensed_photo",
+           side_effect=social_image.PhotoSelectionError("all rejected"))
+    def test_generate_still_fails_when_curated_pool_unavailable(self, select, fallback):
+        fallback.side_effect = social_image.PhotoSelectionError("pool unavailable")
+        with self.assertRaisesRegex(social_image.PhotoSelectionError, "pool unavailable"):
+            social_image.generate("כותרת", "תקציר", client=Mock())
 
     def test_commons_candidate_rejects_ai_or_illustration(self):
         page = {
