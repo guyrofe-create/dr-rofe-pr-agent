@@ -4242,7 +4242,7 @@
       "topic": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
       "normalized_topic": "היפרפלזיה של רירית הרחם תסמינים גורמי סיכון אבחון והסיכון להתפתחות סרטן הרחם",
       "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
-      "last_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "last_seen_at": "2026-12-15T00:43:41Z",
       "titles": [
         "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם | ד״ר גיא רופא"
       ],
@@ -4262,6 +4262,21 @@
           "source": "autonomous_content",
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "draft",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-15T00:43:41Z",
+          "source": "approval_bundle",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
+          "approval_id": "apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24"
         }
       ]
     },
@@ -4270,7 +4285,7 @@
       "topic": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
       "normalized_topic": "תסמונת ההקאות המחזוריות כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
       "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
-      "last_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "last_seen_at": "2026-12-15T00:44:08Z",
       "titles": [
         "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא"
       ],
@@ -4290,6 +4305,21 @@
           "source": "autonomous_content",
           "stream": "health_news",
           "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "draft",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-15T00:44:08Z",
+          "source": "approval_bundle",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+          "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef"
         }
       ]
     }
