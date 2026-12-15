@@ -4217,6 +4217,81 @@
           "approval_id": "apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e"
         }
       ]
+    },
+    {
+      "topic_id": "topic_c91615d7044ccb3360432f9e",
+      "topic": "הריון מולרי: תסמינים, אבחון, מעקב אחר hCG והסיכון למחלה טרופובלסטית מתמשכת",
+      "normalized_topic": "הריון מולרי תסמינים אבחון מעקב אחר hcg והסיכון למחלה טרופובלסטית מתמשכת",
+      "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "last_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "titles": [],
+      "streams": [
+        "canonical_depth"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth"
+        }
+      ]
+    },
+    {
+      "topic_id": "topic_0b2eb19d2c211bb1103afb5b",
+      "topic": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
+      "normalized_topic": "היפרפלזיה של רירית הרחם תסמינים גורמי סיכון אבחון והסיכון להתפתחות סרטן הרחם",
+      "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "last_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "titles": [
+        "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "canonical_depth"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "autonomous_content",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md"
+        }
+      ]
+    },
+    {
+      "topic_id": "topic_d25d84918c854517aa32808f",
+      "topic": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+      "normalized_topic": "תסמונת ההקאות המחזוריות כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+      "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "last_seen_at": "2026-12-15T00:39:12.571759+00:00",
+      "titles": [
+        "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-15T00:39:12.571759+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md"
+        }
+      ]
     }
   ]
 }

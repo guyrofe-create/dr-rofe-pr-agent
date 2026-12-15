@@ -2,6 +2,48 @@
   "version": 1,
   "generated": [
     {
+      "stream": "canonical_depth",
+      "site_key": "GUYROFE_COM",
+      "channels": [
+        "facebook",
+        "linkedin",
+        "google_business"
+      ],
+      "week": "week-of-2026-12-13",
+      "local_date": "2026-12-13",
+      "weekday": "sunday",
+      "topic_source": "approved_stream_policy",
+      "is_backfill": true,
+      "recovery_run_date": "2026-12-15",
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
+      "title": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
+      "created_at": "2026-12-15T00:39:12.571759+00:00"
+    },
+    {
+      "stream": "health_news",
+      "site_key": "DRGUYROFE_CO_IL",
+      "channels": [
+        "facebook",
+        "linkedin",
+        "blogger"
+      ],
+      "week": "week-of-2026-12-13",
+      "local_date": "2026-12-14",
+      "weekday": "monday",
+      "topic_source": "mayo_public_catalog",
+      "is_backfill": true,
+      "recovery_run_date": "2026-12-15",
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+      "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+      "created_at": "2026-12-15T00:39:12.571759+00:00"
+    },
+    {
       "stream": "health_news",
       "site_key": "DRGUYROFE_CO_IL",
       "channels": [
@@ -991,35 +1033,6 @@
       "source_brief": "opportunity_drafts/health-news-56fcbfcc27ad5b8e.json",
       "draft_path": "content_drafts/2026-09-03-topic-90-run-33745856763-attempt-1.md",
       "created_at": "2026-09-03T10:43:59.970226+00:00"
-    },
-    {
-      "stream": "canonical_depth",
-      "site_key": "GUYROFE_COM",
-      "channels": [
-        "facebook",
-        "linkedin",
-        "blogger",
-        "google_business"
-      ],
-      "week": "week-of-2026-08-30",
-      "local_date": "2026-09-02",
-      "weekday": "wednesday",
-      "public_execution_allowed": false,
-      "source_brief": null,
-      "draft_path": "content_drafts/2026-09-02-topic-03-run-33620841392-attempt-1.md",
-      "created_at": "2026-09-02T10:42:44.197936+00:00"
-    },
-    {
-      "stream": "health_news",
-      "site_key": "DRGUYROFE_CO_IL",
-      "channels": [],
-      "week": "week-of-2026-08-30",
-      "local_date": "2026-09-02",
-      "weekday": "wednesday",
-      "public_execution_allowed": false,
-      "source_brief": "opportunity_drafts/health-news-5ab9d95572ba5295.json",
-      "draft_path": "content_drafts/2026-09-02-topic-90-run-33620841392-attempt-1.md",
-      "created_at": "2026-09-02T10:42:44.197936+00:00"
     }
   ]
 }

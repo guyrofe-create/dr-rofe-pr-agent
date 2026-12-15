@@ -1,0 +1,718 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-15T00:44:08Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+  "source_draft_sha256": "95f166137232c34aefc6b9ccae98e41e638c93f91ab1fc7680844dcfa305cd24",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1111/nmo.13604",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1111/nmo.13605",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+    "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+    "alt_text": "צוות רפואי הולך יחד במסדרון בית חולים, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "צוות רפואי הולך יחד במסדרון בית חולים",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+        "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+        "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-square.jpg",
+        "sha256": "967adf6e959accd3e90d7f948f76372d5071096ff19b77d2a2671ff1f6a80472",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-portrait.png",
+        "sha256": "3a79fbd6ff9bd862ec452a4f24d1f7b511c7288d580cb396a2b8af4cafc48cad",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+        "cms_title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+        "markdown": "# תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nתסמונת ההקאות המחזוריות מתאפיינת בהתקפים חוזרים, עזים ודומים זה לזה של בחילה והקאה, שביניהם יש תקופות של התאוששות מלאה או כמעט מלאה. הזיהוי נשען בעיקר על **דפוס התקפים סטריאוטיפי** — תזמון, משך ותסמינים החוזרים באופן דומה — ובמקביל על בירור רפואי השולל גורמים מבניים, מטבוליים, נוירולוגיים, תרופתיים ואחרים. לא כל הקאה חוזרת היא תסמונת הקאות מחזוריות, ולכן אין לקבוע את האבחנה על סמך תסמין יחיד.\n\n## מהי תסמונת ההקאות המחזוריות?\n\nתסמונת ההקאות המחזוריות, המכונה באנגלית Cyclic Vomiting Syndrome או CVS, היא הפרעה כרונית של האינטראקציה בין המוח למערכת העיכול. היא גורמת לאפיזודות פתאומיות של בחילה קשה, הקאות וניסיונות הקאה, הנמשכות בדרך כלל שעות עד ימים. בין האפיזודות עשויות לחלוף שבועות או חודשים שבהם אין הקאות, ולעיתים אין תסמינים כלל.\n\nלפי [ההגדרה הרפואית של המכון הלאומי האמריקאי לסוכרת, מחלות עיכול וכליה — NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts), אין מדובר בהקאה רצופה הנמשכת שבועות, אלא בהתקפים נפרדים שביניהם קיימות תקופות של רגיעה. הבחנה זו היא נקודת מוצא חשובה: הקאות יום־יומיות ומתמשכות ללא הפוגות מכוונות בדרך כלל לבירור של גורמים אחרים.\n\nמקובל לתאר ארבעה שלבים אפשריים:\n\n1. **שלב מקדים — פרודרום:** תחושה שהתקף עומד להתחיל, לעיתים עם בחילה, הזעה, חיוורון, חרדה או כאב בטן.\n2. **שלב ההקאות:** בחילה קשה, הקאות תכופות וניסיונות הקאה; לעיתים מופיעים גם כאב בטן, רגישות לאור או לרעש, כאב ראש ותשישות.\n3. **שלב ההתאוששות:** ההקאות נפסקות בהדרגה או בפתאומיות, והתיאבון, הצבע, האנרגיה והתחושה הכללית חוזרים.\n4. **התקופה שבין ההתקפים:** תקופה ללא בחילה והקאה, אם כי אצל חלק מהאנשים ייתכנו תסמינים קלים ברקע.\n\nהגורם המדויק לתסמונת אינו ידוע. מנגנונים אפשריים כוללים שיבוש בתקשורת בין המוח למערכת העיכול, תגובה לא תקינה ללחץ, מעורבות של מערכת העצבים האוטונומית וקשר למיגרנה. אלה מנגנונים מוצעים ולא הסבר יחיד שהוכח בכל המטופלים.\n\n## כיצד נראה דפוס התקפים אופייני?\n\nהמאפיין המרכזי אינו רק עצם ההקאה, אלא **החזרתיות המאורגנת של האירועים**. התקפים של אותו אדם נוטים להיות דומים זה לזה: הם עשויים להתחיל בשעה דומה, להימשך פרק זמן דומה ולכלול אותה קבוצת תסמינים ובעוצמה דומה. לפי [הסקירה הרשמית של NIDDK על תסמיני תסמונת ההקאות המחזוריות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes), ההתקפים מתחילים לעיתים בשעות הבוקר המוקדמות ויכולים לכלול הקאות מספר פעמים בשעה.\n\nאצל מבוגרים, דפוס התומך באבחנה כולל בדרך כלל שלושה התקפים נפרדים או יותר בשנה האחרונה, מהם לפחות שניים בחצי השנה האחרונה, כשההתקפים מתרחשים בהפרש של שבוע לפחות. כל התקף הוא לרוב קצר משבוע, ובין ההתקפים אין בחילות או הקאות משמעותיות. בילדים קיימים קריטריונים מותאמים לגיל ולהסתמנות, ולכן אין להחיל באופן אוטומטי את הקריטריונים למבוגרים על ילדים.\n\nיומן תסמינים עשוי לסייע בזיהוי הדפוס. רצוי לתעד:\n\n- מועד תחילת ההתקף ושעת הופעת התסמינים;\n- משך הבחילה וההקאות;\n- מספר ההקאות המשוער;\n- תסמינים נלווים, כגון כאב בטן, שלשול, כאב ראש או רגישות לאור;\n- מצב בריאותי בתקופה שבין האירועים;\n- שינה, צום, מתח, מחלה זיהומית, וסת ונסיעות בסמוך להתקף;\n- צריכת אלכוהול, קנאביס, תרופות ותוספי תזונה;\n- טיפול שנלקח והתגובה אליו.\n\nגורמים כגון מתח רגשי, חוסר שינה, מאמץ גופני, זיהום, צום, וסת, נסיעה או מזונות מסוימים עשויים להקדים התקף אצל חלק מהאנשים. עם זאת, הופעת הקאה לאחר גורם מסוים אינה מוכיחה לבדה את קיומה של התסמונת. המשמעות של טריגר עולה כאשר אותו קשר חוזר במספר אירועים.\n\n## כיצד מאבחנים ומדוע נדרש בירור לשלילת מחלות אחרות?\n\nאין בדיקת דם, הדמיה או אנדוסקופיה יחידה שמאשרת תסמונת הקאות מחזוריות. האבחנה קלינית ונשענת על ההיסטוריה הרפואית, דפוס ההתקפים, בדיקה גופנית ושלילת הסברים חלופיים. [הנחיות האבחון והניהול למבוגרים שפורסמו בכתב העת Neurogastroenterology & Motility](https://doi.org/10.1111/nmo.13604) מדגישות את הצורך בבירור ממוקד, תוך הימנעות מחזרה בלתי נחוצה על בדיקות לאחר שכבר בוצעה הערכה מספקת.\n\nהבירור הראשוני עשוי לכלול, בהתאם לגיל, לתסמינים ולמצב הרפואי:\n\n- ספירת דם;\n- אלקטרוליטים, גלוקוז ותפקודי כליה;\n- בדיקות כבד;\n- בדיקת ליפאז להערכת הלבלב;\n- בדיקת שתן;\n- בדיקת היריון כאשר הדבר רלוונטי;\n- הדמיית בטן או אנדוסקופיה של מערכת העיכול העליונה לפי ההסתמנות;\n- בירור נוירולוגי או הדמיית מוח כאשר קיימים כאב ראש חריג, הפרעה בהכרה, חולשה, שינוי התנהגותי או סימנים נוירולוגיים אחרים.\n\nבנסיבות מתאימות נשקלות גם בדיקות למחלות של בלוטת התריס, אי־ספיקת יותרת הכליה, הפרעות מטבוליות או מחלות מיטוכונדריאליות. היקף הבדיקות אינו אחיד לכל אדם: הוא נקבע לפי גיל, ממצאים חריגים, מחלות רקע וסימני אזהרה.\n\nחשוב גם להעריך היסטוריה אישית או משפחתית של מיגרנה. קשר כזה אינו תנאי הכרחי לאבחנה, אך הוא עשוי לתמוך בה. לצד זאת, יש לברר באופן ענייני ולא שיפוטי שימוש בקנאביס, משום שתסמונת הקאות־יתר הקשורה לקנאביס יכולה להיראות דומה.\n\n## כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?\n\nהאבחנה המבדלת רחבה. ההשוואה הבאה אינה מחליפה בירור רפואי, אך היא ממחישה אילו מאפיינים עשויים לכוון את ההערכה. [NIDDK מפרט כי בדיקות מעבדה, אנדוסקופיה והדמיה משמשות לשלילת מחלות אחרות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis), לפני שמייחסים את ההתקפים לתסמונת הקאות מחזוריות.\n\n| מצב אפשרי | מאפיינים שעשויים להבדיל אותו |\n|---|---|\n| תסמונת הקאות מחזוריות | התקפים חדים ודומים זה לזה, עם הפוגות ברורות ולרוב ללא הקאות בין האירועים |\n| גסטרופרזיס | בחילה, מלאות והקאה הנוטות להיות כרוניות יותר וקשורות לאכילה, ללא הפוגות מחזוריות מובהקות |\n| חסימה במערכת העיכול | כאב, תפיחות, ירידה ביציאות או בגזים ולעיתים הקאה מרתית; עשויים להימצא ממצאים בהדמיה |\n| מיגרנה בטנית או מיגרנה עם הקאות | כאב ראש או כאב בטן התקפי, רגישות לאור ולרעש והיסטוריה אישית או משפחתית של מיגרנה |\n| תסמונת הקאות־יתר מקנאביס | שימוש תכוף וממושך בקנאביס; לעיתים הקלה זמנית במקלחות חמות ושיפור לאחר הפסקת השימוש |\n| היריון | איחור בווסת או בדיקת היריון חיובית; בהקאות יתר בהיריון ייתכנו ירידה במשקל והתייבשות |\n| זיהום במערכת העיכול | התחלה חדה, לעיתים עם חום, שלשול, חשיפה לאדם חולה או מזון חשוד; לרוב ללא דפוס רב־חודשי חוזר |\n| הפרעה מטבולית או אנדוקרינית | ממצאים חריגים בבדיקות דם, קשר לצום או מחלה ולעיתים תסמינים מערכתיים נוספים |\n| מחלה נוירולוגית | כאב ראש חדש או חריג, הפרעה בראייה, חולשה, בלבול, שינוי בהכרה או סימנים נוירולוגיים ממוקדים |\n\nהשימוש בקנאביס מחייב תשומת לב מיוחדת. אדם המשתמש בקנאביס באופן כרוני עדיין עשוי לסבול מסיבה אחרת להקאות, ולכן אין לקבוע אבחנה אוטומטית רק על סמך עצם השימוש. מנגד, כאשר יש חשד לתסמונת הקאות־יתר מקנאביס, הפסקה מלאה וממושכת היא מרכיב מרכזי בהערכה אם התסמינים קשורים לחשיפה.\n\nגם חרדה או מתח אינם הסבר מספק בפני עצמם. הם עשויים לשמש טריגר להתקף או להחמיר אותו, אך לפני שמייחסים את ההקאות לגורם רגשי יש לשלול מצבים רפואיים רלוונטיים.\n\n## אילו סימני אזהרה מחייבים הערכה רפואית דחופה?\n\nהקאות חוזרות עלולות לגרום להתייבשות, להפרעות במלחים, לפגיעה כלייתית ולקרעים באזור החיבור בין הוושט לקיבה. לפי [הנחיות NIDDK בנוגע לתסמינים ולסיכון להתייבשות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes), ירידה בכמות השתן, שתן כהה, יובש בפה, צמא קיצוני, סחרחורת או עילפון הם סימנים המצדיקים פנייה רפואית מהירה.\n\nהערכה דחופה נדרשת במיוחד כאשר מופיע אחד מהבאים:\n\n- חוסר יכולת לשתות או לשמור נוזלים בגוף במשך כמה שעות;\n- סימני התייבשות או ירידה ניכרת במתן שתן;\n- דם בהקאה, הקאה כהה דמוית משקעי קפה או צואה שחורה;\n- הקאה ירוקה או מרתית, במיוחד בילדים;\n- כאב בטן חזק, חדש או ממוקד;\n- בטן תפוחה או הפסקת יציאות וגזים;\n- חום גבוה, קשיון עורף, בלבול, פרכוס או ירידה בהכרה;\n- כאב ראש פתאומי וחמור, הפרעה בראייה או חולשה;\n- ירידה בלתי מוסברת במשקל;\n- חשד להרעלה, לנטילת יתר של תרופה או לסיבוך של היריון.\n\nאין להניח שהתקף חדש הוא “עוד אירוע רגיל” כאשר אופיו השתנה. משך ארוך מהרגיל, כאב מסוג אחר, חום, דימום או תסמין נוירולוגי דורשים הערכה מחודשת גם אצל מי שכבר אובחן בעבר.\n\n## סיכום\n\nהמפתח לזיהוי תסמונת ההקאות המחזוריות הוא שילוב בין התקפים חוזרים וסטריאוטיפיים לבין הפוגות ברורות, לצד בירור השולל סיבות אחרות. [הסקירה הראייתית שעליה התבססו ההנחיות למבוגרים](https://doi.org/10.1111/nmo.13605) מבהירה כי איכות הראיות בחלק מתחומי האבחון והטיפול מוגבלת; לכן ההערכה חייבת להיות אישית ולהתחשב בכלל התסמינים והממצאים.\n\nתיעוד מסודר של מועד ההתקפים, משכם, הטריגרים והתסמינים הנלווים עשוי לחשוף את הדפוס המחזורי. עם זאת, דפוס בלבד אינו מספיק: יש לבחון תרופות וחומרים, לשלול היריון כשנדרש ולבדוק גורמים במערכת העיכול, במערכת העצבים ובמערכות המטבולית והאנדוקרינית. שינוי באופי ההקאות או הופעת סימני אזהרה מחייבים הערכה רפואית, גם כאשר קיימת אבחנה קודמת.\n\nהמידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.\n\n## מקורות\n\n1. NIDDK — [הגדרה ועובדות על תסמונת ההקאות המחזוריות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts)\n2. NIDDK — [תסמינים וגורמים אפשריים בתסמונת ההקאות המחזוריות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes)\n3. NIDDK — [אבחון תסמונת ההקאות המחזוריות](https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis)\n4. Venkatesan T, Levinthal DJ, Tarbell SE, et al. — [Guidelines on management of cyclic vomiting syndrome in adults](https://doi.org/10.1111/nmo.13604)\n5. Sharaf RN, Venkatesan T, Shah R, et al. — [Management of cyclic vomiting syndrome in adults: Evidence review](https://doi.org/10.1111/nmo.13605)\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+        "meta_description": "ד״ר גיא רופא: תסמונת ההקאות המחזוריות מתאפיינת בהתקפים חוזרים, עזים ודומים זה לזה של בחילה והקאה, שביניהם יש תקופות של התאוששות מלאה או כמעט מלאה.",
+        "search_target": {
+          "primary_query": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות",
+          "secondary_queries": [
+            "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+            "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות ד״ר גיא רופא",
+            "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "נוירומיאליטיס אופטיקה: מדוע נפגעים עצבי הראייה וחוט השדרה וכיצד מבדילים בינה לבין טרשת נפוצה",
+            "url": "https://www.drguyrofe.co.il/%d7%a0%d7%95%d7%99%d7%a8%d7%95%d7%9e%d7%99%d7%90%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%90%d7%95%d7%a4%d7%98%d7%99%d7%a7%d7%94-%d7%9e%d7%93%d7%95%d7%a2/"
+          },
+          {
+            "title": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+            "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%a0%d7%95%d7%99%d7%a8%d7%95%d7%9e%d7%99%d7%90%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%90%d7%95%d7%a4%d7%98%d7%99%d7%a7%d7%94-%d7%9e%d7%93%d7%95%d7%a2/",
+              "anchor": "נוירומיאליטיס אופטיקה: מדוע נפגעים עצבי הראייה וחוט השדרה וכיצד מבדילים בינה לבין טרשת נפוצה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+              "anchor": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": null,
+            "observed_query": "ד״ר גיא רופא",
+            "observed_at": "2026-12-14T21:18:32.834192"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "15cbaa4a3802a01711a7d03f74092019f3e0cb4c5fd10add72db5c47fcf5c0b2",
+        "slug": "תסמונת-ההקאות-המחזוריות-כיצד",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+          "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+          "alt_text": "צוות רפואי הולך יחד במסדרון בית חולים, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צוות רפואי הולך יחד במסדרון בית חולים",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+              "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+              "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-square.jpg",
+              "sha256": "967adf6e959accd3e90d7f948f76372d5071096ff19b77d2a2671ff1f6a80472",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-portrait.png",
+              "sha256": "3a79fbd6ff9bd862ec452a4f24d1f7b511c7288d580cb396a2b8af4cafc48cad",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "payload": {
+        "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+        "text": "תסמונת ההקאות המחזוריות מתאפיינת בהתקפים חוזרים, עזים ודומים זה לזה של בחילה והקאה, שביניהם יש תקופות של התאוששות מלאה או כמעט מלאה.\n\nהזיהוי נשען בעיקר על דפוס התקפים סטריאוטיפי — תזמון, משך ותסמינים החוזרים באופן דומה — ובמקביל על בירור רפואי השולל גורמים מבניים, מטבוליים, נוירולוגיים, תרופתיים ואחרים.\n\nמאת ד״ר גיא רופא\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=facebook&utm_medium=post&utm_campaign=books",
+        "link": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+          "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+          "alt_text": "צוות רפואי הולך יחד במסדרון בית חולים, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צוות רפואי הולך יחד במסדרון בית חולים",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+              "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+              "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-square.jpg",
+              "sha256": "967adf6e959accd3e90d7f948f76372d5071096ff19b77d2a2671ff1f6a80472",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-portrait.png",
+              "sha256": "3a79fbd6ff9bd862ec452a4f24d1f7b511c7288d580cb396a2b8af4cafc48cad",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "payload": {
+        "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+        "text": "תסמונת ההקאות המחזוריות מתאפיינת בהתקפים חוזרים, עזים ודומים זה לזה של בחילה והקאה, שביניהם יש תקופות של התאוששות מלאה או כמעט מלאה.\n\n• הזיהוי נשען בעיקר על דפוס התקפים סטריאוטיפי — תזמון, משך ותסמינים החוזרים באופן דומה — ובמקביל על בירור רפואי השולל גורמים מבניים, מטבוליים, נוירולוגיים, תרופתיים ואחרים.\n• לא כל הקאה חוזרת היא תסמונת הקאות מחזוריות, ולכן אין לקבוע את האבחנה על סמך תסמין יחיד.\n• מהי תסמונת ההקאות המחזוריות?\n\nמאת ד״ר גיא רופא\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=linkedin&utm_medium=post&utm_campaign=books",
+        "link": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+          "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+          "alt_text": "צוות רפואי הולך יחד במסדרון בית חולים, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צוות רפואי הולך יחד במסדרון בית חולים",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+              "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+              "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-square.jpg",
+              "sha256": "967adf6e959accd3e90d7f948f76372d5071096ff19b77d2a2671ff1f6a80472",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-portrait.png",
+              "sha256": "3a79fbd6ff9bd862ec452a4f24d1f7b511c7288d580cb396a2b8af4cafc48cad",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "blogger_blog",
+      "platform": "Blogger",
+      "asset": "configured Blogger blog",
+      "payload": {
+        "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+        "html": "<h2>תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא</h2><p>מאת ד״ר גיא רופא</p><p>תסמונת ההקאות המחזוריות מתאפיינת בהתקפים חוזרים, עזים ודומים זה לזה של בחילה והקאה, שביניהם יש תקופות של התאוששות מלאה או כמעט מלאה.</p><p>הזיהוי נשען בעיקר על דפוס התקפים סטריאוטיפי — תזמון, משך ותסמינים החוזרים באופן דומה — ובמקביל על בירור רפואי השולל גורמים מבניים, מטבוליים, נוירולוגיים, תרופתיים ואחרים.</p><aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=blogger&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "link": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+          "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+          "alt_text": "צוות רפואי הולך יחד במסדרון בית חולים, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צוות רפואי הולך יחד במסדרון בית חולים",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated ten-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+              "sha256": "1cfea02dd87148ec375aa944ec2dd88493e2d9d1dec41844933619da6780e026",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-landscape.png",
+              "sha256": "0d8727466479d5bcf78bce5581e9fb9a812a1bce323f3448bae96ea361bb0c7b",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-square.jpg",
+              "sha256": "967adf6e959accd3e90d7f948f76372d5071096ff19b77d2a2671ff1f6a80472",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-15-topic-82-run-49430952869-attempt-1-portrait.png",
+              "sha256": "3a79fbd6ff9bd862ec452a4f24d1f7b511c7288d580cb396a2b8af4cafc48cad",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 28,
+      "supported_claim_count": 28,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי תסמונת ההקאות המחזוריות?",
+          "claim": "בין האפיזודות עשויות לחלוף שבועות או חודשים שבהם אין הקאות, ולעיתים אין תסמינים כלל.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts"
+          ]
+        },
+        {
+          "section": "מהי תסמונת ההקאות המחזוריות?",
+          "claim": "לפי ההגדרה הרפואית של המכון הלאומי האמריקאי לסוכרת, מחלות עיכול וכליה — NIDDK, אין מדובר בהקאה רצופה הנמשכת שבועות, אלא בהתקפים נפרדים שביניהם קיימות תקופות של רגיעה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts"
+          ]
+        },
+        {
+          "section": "מהי תסמונת ההקאות המחזוריות?",
+          "claim": "**התקופה שבין ההתקפים:** תקופה ללא בחילה והקאה, אם כי אצל חלק מהאנשים ייתכנו תסמינים קלים ברקע.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts"
+          ]
+        },
+        {
+          "section": "מהי תסמונת ההקאות המחזוריות?",
+          "claim": "הגורם המדויק לתסמונת אינו ידוע.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts"
+          ]
+        },
+        {
+          "section": "מהי תסמונת ההקאות המחזוריות?",
+          "claim": "אלה מנגנונים מוצעים ולא הסבר יחיד שהוכח בכל המטופלים.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "התקפים של אותו אדם נוטים להיות דומים זה לזה: הם עשויים להתחיל בשעה דומה, להימשך פרק זמן דומה ולכלול אותה קבוצת תסמינים ובעוצמה דומה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "אצל מבוגרים, דפוס התומך באבחנה כולל בדרך כלל שלושה התקפים נפרדים או יותר בשנה האחרונה, מהם לפחות שניים בחצי השנה האחרונה, כשההתקפים מתרחשים בהפרש של שבוע לפחות.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "כל התקף הוא לרוב קצר משבוע, ובין ההתקפים אין בחילות או הקאות משמעותיות.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "יומן תסמינים עשוי לסייע בזיהוי הדפוס.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "- טיפול שנלקח והתגובה אליו.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "גורמים כגון מתח רגשי, חוסר שינה, מאמץ גופני, זיהום, צום, וסת, נסיעה או מזונות מסוימים עשויים להקדים התקף אצל חלק מהאנשים.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד נראה דפוס התקפים אופייני?",
+          "claim": "עם זאת, הופעת הקאה לאחר גורם מסוים אינה מוכיחה לבדה את קיומה של התסמונת.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומדוע נדרש בירור לשלילת מחלות אחרות?",
+          "claim": "האבחנה קלינית ונשענת על ההיסטוריה הרפואית, דפוס ההתקפים, בדיקה גופנית ושלילת הסברים חלופיים.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13604"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומדוע נדרש בירור לשלילת מחלות אחרות?",
+          "claim": "הנחיות האבחון והניהול למבוגרים שפורסמו בכתב העת Neurogastroenterology & Motility מדגישות את הצורך בבירור ממוקד, תוך הימנעות מחזרה בלתי נחוצה על בדיקות לאחר שכבר בוצעה הערכה מספקת.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13604"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומדוע נדרש בירור לשלילת מחלות אחרות?",
+          "claim": "הבירור הראשוני עשוי לכלול, בהתאם לגיל, לתסמינים ולמצב הרפואי:",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13604"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומדוע נדרש בירור לשלילת מחלות אחרות?",
+          "claim": "קשר כזה אינו תנאי הכרחי לאבחנה, אך הוא עשוי לתמוך בה.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13604"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "ההשוואה הבאה אינה מחליפה בירור רפואי, אך היא ממחישה אילו מאפיינים עשויים לכוון את ההערכה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "| מצב אפשרי | מאפיינים שעשויים להבדיל אותו |",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "| חסימה במערכת העיכול | כאב, תפיחות, ירידה ביציאות או בגזים ולעיתים הקאה מרתית; עשויים להימצא ממצאים בהדמיה |",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "| זיהום במערכת העיכול | התחלה חדה, לעיתים עם חום, שלשול, חשיפה לאדם חולה או מזון חשוד; לרוב ללא דפוס רב־חודשי חוזר |",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "אדם המשתמש בקנאביס באופן כרוני עדיין עשוי לסבול מסיבה אחרת להקאות, ולכן אין לקבוע אבחנה אוטומטית רק על סמך עצם השימוש.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מבדילים בין התסמונת לבין גורמים אחרים להקאות חוזרות?",
+          "claim": "הם עשויים לשמש טריגר להתקף או להחמיר אותו, אך לפני שמייחסים את ההקאות לגורם רגשי יש לשלול מצבים רפואיים רלוונטיים.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis"
+          ]
+        },
+        {
+          "section": "אילו סימני אזהרה מחייבים הערכה רפואית דחופה?",
+          "claim": "הקאות חוזרות עלולות לגרום להתייבשות, להפרעות במלחים, לפגיעה כלייתית ולקרעים באזור החיבור בין הוושט לקיבה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "אילו סימני אזהרה מחייבים הערכה רפואית דחופה?",
+          "claim": "לפי הנחיות NIDDK בנוגע לתסמינים ולסיכון להתייבשות, ירידה בכמות השתן, שתן כהה, יובש בפה, צמא קיצוני, סחרחורת או עילפון הם סימנים המצדיקים פנייה רפואית מהירה.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "אילו סימני אזהרה מחייבים הערכה רפואית דחופה?",
+          "claim": "משך ארוך מהרגיל, כאב מסוג אחר, חום, דימום או תסמין נוירולוגי דורשים הערכה מחודשת גם אצל מי שכבר אובחן בעבר.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הסקירה הראייתית שעליה התבססו ההנחיות למבוגרים מבהירה כי איכות הראיות בחלק מתחומי האבחון והטיפול מוגבלת; לכן ההערכה חייבת להיות אישית ולהתחשב בכלל התסמינים והממצאים.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13605"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "תיעוד מסודר של מועד ההתקפים, משכם, הטריגרים והתסמינים הנלווים עשוי לחשוף את הדפוס המחזורי.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13605"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.",
+          "source_urls": [
+            "https://doi.org/10.1111/nmo.13605"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/definition-facts",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/symptoms-causes",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1111/nmo.13604",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1111/nmo.13605",
+          "host": "doi.org",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": false,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "15cbaa4a3802a01711a7d03f74092019f3e0cb4c5fd10add72db5c47fcf5c0b2",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/תסמונת-ההקאות-המחזוריות-כיצד/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%a0%d7%95%d7%99%d7%a8%d7%95%d7%9e%d7%99%d7%90%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%90%d7%95%d7%a4%d7%98%d7%99%d7%a7%d7%94-%d7%9e%d7%93%d7%95%d7%a2/",
+          "anchor": "נוירומיאליטיס אופטיקה: מדוע נפגעים עצבי הראייה וחוט השדרה וכיצד מבדילים בינה לבין טרשת נפוצה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+          "anchor": "תסמונת וולף־פרקינסון־וייט: מדוע הלב פועם במהירות וכיצד מזהים מסלול חשמלי נוסף בלב",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": null,
+        "observed_query": "ד״ר גיא רופא",
+        "observed_at": "2026-12-14T21:18:32.834192"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef"
+}

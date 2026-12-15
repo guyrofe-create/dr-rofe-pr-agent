@@ -2,6 +2,34 @@
   "version": 7,
   "bundles": [
     {
+      "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef",
+      "status": "awaiting_explicit_approval",
+      "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+      "bundle_path": "approval_bundles/apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef.json",
+      "preview_path": "approval_bundles/apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef.html",
+      "created_at": "2026-12-15T00:44:08Z",
+      "required_approval_scopes": [
+        "medical_content",
+        "public_publication"
+      ],
+      "image_status": "ready",
+      "image_selection_error": "PhotoSelectionError: No suitably licensed, topic-relevant real photograph was found. The draft was preserved and queued for a replacement image instead of using a generic or AI image. Diagnostics: queries=4; unique_candidates=5; downloaded=5; undersized=0; reviewed=5; rejected=5; search=[medical research equipment: commons=0, openverse=1, pexels=0, pixabay=0 | clinical research laboratory: commons=0, openverse=1, pexels=0, pixabay=0 | medical education equipment: commons=0, openverse=0, pexels=0, pixabay=0 | laboratory microscope: commons=0, openverse=18, pexels=0, pixabay=0]; review_notes=[איורים מיקרוסקופיים של תאי דם אנושיים וצפרדע אינם קשורים לתסמונת ההקאות המחזוריות. | בתמונה מופיעים אנשי מעבדה מזוהים, והיא אינה ממחישה ישירות תסמונת הקאות מחזוריות. | מיקרוסקופ מעבדתי אינו ממחיש ישירות תסמונת הקאות מחזוריות או את דפוס התקפיה. | מופיעה בתמונה אישה מזוהה המביטה במיקרוסקופ. | מיקרוסקופ מעבדתי אינו ממחיש ישירות תסמונת הקאות מחזוריות או את דפוס התקפיה.]"
+    },
+    {
+      "approval_id": "apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24",
+      "status": "awaiting_explicit_approval",
+      "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
+      "bundle_path": "approval_bundles/apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24.json",
+      "preview_path": "approval_bundles/apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24.html",
+      "created_at": "2026-12-15T00:43:41Z",
+      "required_approval_scopes": [
+        "medical_content",
+        "public_publication"
+      ],
+      "image_status": "ready",
+      "image_selection_error": "PhotoSelectionError: No suitably licensed, topic-relevant real photograph was found. The draft was preserved and queued for a replacement image instead of using a generic or AI image. Diagnostics: queries=5; unique_candidates=0; downloaded=0; undersized=0; reviewed=0; rejected=0; search=[endometrial hyperplasia histology: commons=0, openverse=0, pexels=0, pixabay=0 | endometrial biopsy specimen: commons=0, openverse=0, pexels=0, pixabay=0 | uterus anatomical model: commons=0, openverse=0, pexels=0, pixabay=0 | transvaginal ultrasound probe: commons=0, openverse=0, pexels=0, pixabay=0 | endometrial glands microscopy: commons=0, openverse=0, pexels=0, pixabay=0]"
+    },
+    {
       "approval_id": "apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e",
       "status": "awaiting_explicit_approval",
       "draft_path": "content_drafts/2026-12-10-topic-82-run-48657388658-attempt-1.md",
