@@ -11,7 +11,11 @@ from drguyrofe_about_update import auth, get
 a = auth()
 targets = {"/": "דף הבית"}
 for cid in (3, 24):
-    c = get(f"/wp/v2/categories/{cid}", a).json()
+    r = get("/wp/v2/categories", a, include=str(cid))
+    try:
+        c = r.json()[0]
+    except Exception:
+        print("CAT ERR", cid, r.status_code, r.text[:200]); continue
     path = unquote(c["link"]).split("drguyrofe.co.il", 1)[1]
     targets[path] = f"קטגוריה {cid}: {c['name']}"
     print("CAT", cid, c["name"], path)
