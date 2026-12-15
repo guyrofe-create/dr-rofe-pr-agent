@@ -1,0 +1,27 @@
+name: One-time drguyrofe.co.il About update
+
+on:
+  push:
+    branches:
+      - one-time/drguyrofe-about-update
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Run
+        working-directory: scripts/one_time
+        run: python drguyrofe_about_update.py
+        env:
+          MODE: inspect
+          WORDPRESS_DRGUYROFE_CO_IL_USER: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_USER }}
+          WORDPRESS_DRGUYROFE_CO_IL_API: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_API }}
