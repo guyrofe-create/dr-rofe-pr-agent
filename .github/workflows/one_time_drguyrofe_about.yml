@@ -20,9 +20,9 @@ jobs:
       - run: pip install requests
       - name: Run
         working-directory: scripts/one_time
-        run: if [ "$MODE" = gsc ]; then python drguyrofe_gsc.py; elif [ "$MODE" = gsc2 ]; then python drguyrofe_gsc2.py; elif [ "$MODE" = check2 ]; then python check2.py; elif [ "$MODE" = famcard ]; then python famcard.py; else python drguyrofe_about_update.py; fi
+        run: if [ "$MODE" = gsc ]; then python drguyrofe_gsc.py; elif [ "$MODE" = gsc2 ]; then python drguyrofe_gsc2.py; elif [ "$MODE" = check2 ]; then python check2.py; elif [ "$MODE" = famcard ]; then python famcard.py; elif [ "$MODE" = wixabout ]; then python wixabout.py; else python drguyrofe_about_update.py; fi
         env:
-          MODE: famcard
+          MODE: wixabout
           GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
           GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
           GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
@@ -30,6 +30,10 @@ jobs:
           WORDPRESS_DRGUYROFE_CO_IL_API: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_API }}
           WORDPRESS_GUYROFE_COM_USER: ${{ secrets.WORDPRESS_GUYROFE_COM_USER }}
           WORDPRESS_GUYROFE_COM_API: ${{ secrets.WORDPRESS_GUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_API: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_SITE_ID }}
+          WIX_DRGUYROFE_COM_API: ${{ secrets.WIX_DRGUYROFE_COM_API }}
+          WIX_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_DRGUYROFE_COM_SITE_ID }}
       - name: Keep before and after copies
         if: always()
         uses: actions/upload-artifact@v7
