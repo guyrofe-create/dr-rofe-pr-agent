@@ -2,7 +2,7 @@
 import json, re
 from drguyrofe_about_update import get
 
-NEEDLES = ["חדשות בריאות מבוססות ראיות", "/about/", "קישורים מהירים", "drgr-footer", "<h1"]
+NEEDLES = ["חדשות בריאות מבוססות ראיות", "/about/", "קישורים מהירים", "<h1", "\\\"ר גיא"]
 
 
 def show(label, text):
@@ -49,5 +49,19 @@ def apply(a):
     print("SLUG about", r.status_code, json.dumps([(p.get("id"), p.get("status"), p.get("link")) for p in r.json()] if r.ok else r.text[:200], ensure_ascii=False))
     r = get("/wp/v2/pages", a, slug="%d7%90%d7%95%d7%93%d7%95%d7%aa")
     print("SLUG אודות", r.status_code, json.dumps([(p.get("id"), p.get("status"), p.get("link")) for p in r.json()] if r.ok else r.text[:200], ensure_ascii=False))
+    types = get("/wp/v2/types", a).json()
+    if isinstance(types, dict):
+        for k, t in types.items():
+            rb = t.get("rest_base"); print("TYPE", k, rb)
+            if k in ("post", "attachment", "nav_menu_item", "wp_global_styles", "wp_font_family", "wp_font_face"):
+                continue
+            rr = get(f"/wp/v2/{rb}", a, per_page=100, context="edit")
+            try:
+                d = rr.json()
+            except ValueError:
+                print("  non-json", rr.status_code); continue
+            print("  ", rr.status_code, len(d) if isinstance(d, list) else str(d)[:150])
+            if isinstance(d, list):
+                show(f"type {k}", d)
     th = get("/wp/v2/themes", a, status="active").json()
     print("THEME", json.dumps([(t.get("stylesheet"), t.get("template")) for t in th] if isinstance(th, list) else th, ensure_ascii=False)[:300])
