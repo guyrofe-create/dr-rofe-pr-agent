@@ -61,6 +61,27 @@ class ApprovalEmailNotificationTests(unittest.TestCase):
         self.assertIn("כותרת שנייה", plain)
         self.assertIn("נדרשת תמונה חלופית", plain)
 
+    def test_ready_default_image_is_not_reported_as_a_problem(self):
+        item = {
+            "approval_id": "apr_ready",
+            "title": "כותרת",
+            "asset": "example.com",
+            "approval_url": "https://approval.example?approval_id=apr_ready",
+            "image_status": "ready",
+            "uses_default_image": True,
+            "image_selection_error": "PhotoSelectionError: no licensed photo",
+        }
+        headers = {"recipient": "owner@example.com", "sender": "sender@example.com"}
+        single = build_message(item, **headers)
+        digest = build_digest_message(
+            [item, {**item, "approval_id": "apr_other"}], **headers
+        )
+        for message in (single, digest):
+            for subtype in ("plain", "html"):
+                body = message.get_body(preferencelist=(subtype,)).get_content()
+                self.assertIn("צורפה תמונת ברירת מחדל מהמאגר", body)
+                self.assertNotIn("PhotoSelectionError", body)
+
     def test_owner_decision_email_contains_problem_and_direct_link(self):
         message = build_message(
             {

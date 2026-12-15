@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = ROOT / "config" / "approval_notifications.json"
 DEFAULT_INDEX = ROOT / "approval_bundles" / "index.json"
 DEFAULT_LEDGER = ROOT / "data" / "approval_email_notifications.json"
+DEFAULT_IMAGE_NOTICE = "צורפה תמונת ברירת מחדל מהמאגר."
 
 
 def _load_json(path: Path, default: dict) -> dict:
@@ -57,6 +58,10 @@ def _bundle_details(entry: dict, *, root: Path) -> dict:
         "title": payload.get("title") or bundle.get("objective") or "תוכן חדש",
         "asset": canonical.get("asset") or "יעד פרסום",
         "bundle_path": entry.get("bundle_path"),
+        "uses_default_image": (
+            (bundle.get("media") or {}).get("source_type")
+            == "openai_generated_text_free_visual"
+        ),
     }
 
 
@@ -113,7 +118,7 @@ def build_message(item: dict, *, recipient: str, sender: str) -> EmailMessage:
     if image_ready:
         lead = "נוצר תוכן חדש שממתין לאישור פרסום."
         action = "פתיחת מסך האישור"
-        problem_line = ""
+        problem_line = DEFAULT_IMAGE_NOTICE if item.get("uses_default_image") else ""
     else:
         lead = (
             "התוכן הוכן ונשמר, אך הסוכן לא הצליח לבחור לבדו צילום "
@@ -144,7 +149,7 @@ def build_message(item: dict, *, recipient: str, sender: str) -> EmailMessage:
     )
     heading = "תוכן חדש ממתין לאישור" if image_ready else "נדרשת החלטה על תמונה"
     problem_html = (
-        ""
+        (f"<p>{DEFAULT_IMAGE_NOTICE}</p>" if item.get("uses_default_image") else "")
         if image_ready
         else (
             "<p>התוכן הוכן ונשמר, אך הסוכן לא הצליח לבחור לבדו צילום "
@@ -204,12 +209,19 @@ def build_digest_message(
     for position, item in enumerate(items, 1):
         image_ready = item.get("image_status") == "ready"
         action = "אישור פרסום" if image_ready else "החלטה על תמונה"
-        problem = str(item.get("image_selection_error") or "").strip()
+        problem = (
+            "" if image_ready else str(item.get("image_selection_error") or "").strip()
+        )
+        image_notice = (
+            DEFAULT_IMAGE_NOTICE if image_ready and item.get("uses_default_image") else ""
+        )
         plain.extend([
             f"{position}. {item['title']}",
             f"   נדרש: {action}",
             f"   יעד: {item['asset']}",
         ])
+        if image_notice:
+            plain.append(f"   {image_notice}")
         if problem:
             plain.append(f"   בעיה: {problem}")
         plain.extend([
@@ -219,7 +231,7 @@ def build_digest_message(
         ])
         problem_html = (
             f"<p><strong>בעיה:</strong> {html.escape(problem)}</p>"
-            if problem else ""
+            if problem else (f"<p>{image_notice}</p>" if image_notice else "")
         )
         html_items.append(
             f"<li style='margin-bottom:24px'><strong>{html.escape(str(item['title']))}</strong>"
