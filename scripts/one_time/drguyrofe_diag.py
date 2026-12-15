@@ -20,9 +20,8 @@ def live(path):
 
 
 def apply(auth):
-    for p in ["/%D7%90%D7%95%D7%93%D7%95%D7%AA/", "/profile/", "/author/dr-guy-rofe/"]:
-        live(p)
-    pg = get("/wp/v2/pages/476", auth, context="edit").json()
+    from drguyrofe_about_update import ABOUT_SLUG
+    pg = get("/wp/v2/pages", auth, slug=ABOUT_SLUG, context="edit").json()[0]
     raw = pg["content"]["raw"]
     print("RAW drguyrofe.com in saved content:", raw.count("www.drguyrofe.com"), "h1:", raw.count("<h1"))
     print("PAGE meta keys:", list((pg.get("meta") or {}).keys())[:30])
@@ -32,7 +31,7 @@ def apply(auth):
         sn = r.json()
     except Exception:
         sn = []
-    needles = ["about", "גינקולוגיה", "document_title", "wp_title", "drguyrofe.com", "rank_math/frontend/title", "footer", "pre_get_document_title", "the_content"]
+    needles = ["/about/", "אודות", "גינקולוגיה", "document_title", "wp_title", "drguyrofe.com", "rank_math/frontend/title", "footer", "pre_get_document_title", "the_content"]
     for s in sn if isinstance(sn, list) else []:
         code = s.get("code") or ""
         hits = [n for n in needles if n in code]
@@ -41,3 +40,12 @@ def apply(auth):
             for ln in code.splitlines():
                 if any(n in ln for n in needles) and not re.search(r"(?i)key|token|secret|password|pass", ln):
                     print("   |", ln.strip()[:220])
+
+    for s in sn if isinstance(sn, list) else []:
+        code = s.get("code") or ""
+        if s.get("active") and ("מומחה בגינקולוגיה" in code or "/about/" in code or "drguyrofe.com" in code):
+            print("CTX", s.get("id"), s.get("name"))
+            for m in re.finditer(r"מומחה בגינקולוגיה|/about/|drguyrofe\\.com|drguyrofe.com", code):
+                seg = code[max(0, m.start() - 160):m.end() + 120].replace("\n", " ")
+                if not re.search(r"(?i)token|secret|password", seg):
+                    print("   ~", seg)
