@@ -131,6 +131,9 @@ if __name__ == "__main__":
     mode = os.environ.get("MODE", "inspect")
     if mode == "inspect":
         inspect(a)
+    elif mode == "fix3":
+        from drguyrofe_fix3 import apply as fx3  # noqa
+        fx3(a)
     elif mode == "find":
         from drguyrofe_find import apply as fnd  # noqa
         fnd(a)
