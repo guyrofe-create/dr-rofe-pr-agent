@@ -22,7 +22,7 @@ jobs:
         working-directory: scripts/one_time
         run: python drguyrofe_about_update.py
         env:
-          MODE: apply
+          MODE: diag
           WORDPRESS_DRGUYROFE_CO_IL_USER: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_USER }}
           WORDPRESS_DRGUYROFE_CO_IL_API: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_API }}
       - name: Keep before and after copies
