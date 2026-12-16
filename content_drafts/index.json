@@ -1,6 +1,19 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",
+      "title": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא",
+      "topic": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+      "excerpt": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: בניסוי קליני אקראי, ניתוח לפי כוונה לטפל — IntentiontoTreat או ITT — משאיר בדרך כלל",
+      "generated_at": "2026-12-16T01:56:22.758661+00:00",
+      "content_stream": "evergreen_knowledge",
+      "destination_site_key": "DRGUYROFE_COM",
+      "scheduled_channels": [],
+      "cadence_week": "week-of-2026-12-13",
+      "cadence_local_date": "2026-12-15",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
       "title": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם | ד״ר גיא רופא",
       "topic": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
@@ -484,23 +497,6 @@
       "cadence_week": "week-of-2026-10-25",
       "cadence_local_date": "2026-10-25",
       "public_execution_allowed": false
-    },
-    {
-      "path": "content_drafts/2026-10-22-topic-81-run-39768898592-attempt-1.md",
-      "title": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה | ד״ר גיא רופא",
-      "topic": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
-      "excerpt": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) דלקת מוח אוטואימונית עלולה להיראות כהפרעה פסיכיאטרית מפני שהתגובה החיסונית משבשת רשתות מוחיות ",
-      "generated_at": "2026-10-22T11:13:18.467452+00:00",
-      "content_stream": "health_news",
-      "destination_site_key": "DRGUYROFE_CO_IL",
-      "scheduled_channels": [
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-10-18",
-      "cadence_local_date": "2026-10-22",
-      "public_execution_allowed": false,
-      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
-      "topic_seed_usage": "discovery_only"
     }
   ]
 }

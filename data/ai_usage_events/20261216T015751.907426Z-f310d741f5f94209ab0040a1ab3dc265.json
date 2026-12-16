@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "occurred_at": "2026-12-16T01:57:51.907426Z",
+  "operation": "article_generation",
+  "model": "gpt-5.6",
+  "input_tokens": 5731,
+  "cached_input_tokens": 1375,
+  "cache_write_tokens": 4353,
+  "output_tokens": 4282,
+  "reasoning_tokens": 129,
+  "web_search_calls": 0,
+  "estimated_cost_usd": 0.15636875
+}

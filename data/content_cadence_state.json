@@ -2,6 +2,23 @@
   "version": 1,
   "generated": [
     {
+      "stream": "evergreen_knowledge",
+      "site_key": "DRGUYROFE_COM",
+      "channels": [],
+      "week": "week-of-2026-12-13",
+      "local_date": "2026-12-15",
+      "weekday": "tuesday",
+      "topic_source": "approved_stream_policy",
+      "is_backfill": true,
+      "recovery_run_date": "2026-12-16",
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+      "title": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",
+      "created_at": "2026-12-16T01:56:22.758661+00:00"
+    },
+    {
       "stream": "canonical_depth",
       "site_key": "GUYROFE_COM",
       "channels": [
@@ -1017,22 +1034,6 @@
       "source_brief": null,
       "draft_path": "content_drafts/2026-09-06-topic-00-run-34027109221-attempt-1.md",
       "created_at": "2026-09-06T10:20:04.556274+00:00"
-    },
-    {
-      "stream": "health_news",
-      "site_key": "DRGUYROFE_CO_IL",
-      "channels": [
-        "facebook",
-        "linkedin",
-        "google_business"
-      ],
-      "week": "week-of-2026-08-30",
-      "local_date": "2026-09-03",
-      "weekday": "thursday",
-      "public_execution_allowed": false,
-      "source_brief": "opportunity_drafts/health-news-56fcbfcc27ad5b8e.json",
-      "draft_path": "content_drafts/2026-09-03-topic-90-run-33745856763-attempt-1.md",
-      "created_at": "2026-09-03T10:43:59.970226+00:00"
     }
   ]
 }

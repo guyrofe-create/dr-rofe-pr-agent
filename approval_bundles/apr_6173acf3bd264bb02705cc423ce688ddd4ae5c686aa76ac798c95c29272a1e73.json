@@ -1,0 +1,653 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-16T01:58:32Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",
+  "source_draft_sha256": "94cb2084f840efb736eb850a0bf55c3a9c7247119d7834888f26cc204a0afbf2",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1136/bmj.c332",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.fda.gov/media/148473/download",
+      "type": "citation"
+    },
+    {
+      "url": "https://guyrofe.com",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-landscape.png",
+    "sha256": "6856ad50de2ab43bcb30e586c474dfe98793f36f6d8efea141d26eee651fda42",
+    "alt_text": "צורות מדעיות מופשטות באור רך, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "צורות מדעיות מופשטות באור רך",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-hero.png",
+        "sha256": "ac4339fb34fd69746216337090f3058a5c95fa9af1fb8d7e739ca92eb9dfc68d",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-landscape.png",
+        "sha256": "6856ad50de2ab43bcb30e586c474dfe98793f36f6d8efea141d26eee651fda42",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-square.jpg",
+        "sha256": "0420663a99ffbceb8430231a4274c1364e449c6bb895960dbb6dbbda750ddb53",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-portrait.png",
+        "sha256": "9b1f3d59c6ceac4cf25ab525d191b2bc159dff37b048634d4524e0204013b5f0",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "payload": {
+        "title": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא",
+        "cms_title": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+        "markdown": "# ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\n**התשובה הקצרה:** בניסוי קליני אקראי, ניתוח לפי כוונה לטפל — Intention-to-Treat או ITT — משאיר בדרך כלל את המשתתפים בקבוצות שאליהן הוקצו באקראי, גם אם לא השלימו את הטיפול, לא נצמדו אליו או עברו לטיפול אחר. ניתוח לפי פרוטוקול — Per-Protocol או PP — מתמקד במשתתפים שעמדו במידה מספקת בתוכנית המחקר. ITT משמר טוב יותר את יתרון ההקצאה האקראית ומעריך לרוב את השפעת ההקצאה לאסטרטגיית הטיפול; PP עשוי להוסיף מידע על התוצאה בקרב מי שנצמדו לפרוטוקול, אך הוא חשוף יותר להטיית בחירה. לכן יש לפרש את שתי השיטות בהתאם לשאלת המחקר, למידע החסר ולניתוחים המשלימים.\n\n## מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?\n\nניסוי קליני אקראי נועד ליצור קבוצות דומות בתחילת המחקר באמצעות הקצאה מקרית. האקראיות מפחיתה את הסיכון לכך שהקבוצות יהיו שונות מראש בגורמים העשויים להשפיע על התוצאה, לרבות גורמים שלא נמדדו. אולם יתרון זה עלול להיחלש אם לאחר ההקצאה מוציאים מן הניתוח משתתפים שלא התמידו בטיפול, הפסיקו אותו בעקבות תופעות לוואי, עברו לטיפול אחר או אבדו למעקב.\n\nהסיבה לכך פשוטה: התמדה בטיפול אינה בהכרח מקרית. משתתפים שמתמידים עשויים להיות שונים ממשתתפים שמפסיקים מבחינת חומרת המחלה, תגובה מוקדמת לטיפול, תופעות לוואי, מצב כללי, נגישות לשירותי בריאות או גורמים התנהגותיים. אם מנתחים רק את המתמידים, ההבדל שנמצא בין הקבוצות עלול לנבוע בחלקו מן ההבדלים בין המשתתפים ולא רק מן ההתערבות.\n\nבהתאם ל[הנחיית ICH E9 של סוכנות התרופות האירופית לעקרונות סטטיסטיים בניסויים קליניים](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf), בחירת קבוצת הניתוח צריכה להתאים למטרת הניסוי ולהגן ככל האפשר על תוקף ההשוואה. לכן השאלה אינה רק אם המאמר מציין “ITT” או “PP”, אלא מי נכלל בפועל, כיצד טופלו חריגות מן הפרוטוקול ומהו האפקט שהחוקרים ניסו לאמוד.\n\n## מהו ניתוח לפי כוונה לטפל?\n\nלפי העיקרון המקובל של ITT, כל משתתף מנותח בהתאם לקבוצה שאליה הוקצה באקראי, ללא תלות בטיפול שקיבל בפועל. משתתף שהוקצה לתרופה ניסיונית אך הפסיק לקחת אותה אמור להישאר בקבוצת התרופה לצורך הניתוח. גם משתתף שעבר מן ההתערבות לטיפול הביקורת אינו מועבר אוטומטית לקבוצה אחרת בניתוח.\n\nגישה זו שומרת ככל האפשר על ההשוואה שנוצרה באמצעות ההקצאה האקראית. היא גם מונעת מצב שבו אירועים שהתרחשו לאחר האקראיות — למשל תגובה מוקדמת, תופעות לוואי או החמרה — קובעים בדיעבד לאיזו קבוצה ישויך המשתתף. [הצהרת CONSORT לדיווח על ניסויים אקראיים](https://doi.org/10.1136/bmj.c332) דורשת לדווח כמה משתתפים הוקצו לכל זרוע, כמה קיבלו את ההתערבות, כמה נכללו בניתוח ומה היו הסיבות להוצאות ולאובדן מעקב.\n\nעם זאת, ITT אינו פותר אוטומטית את בעיית המידע החסר. אם תוצאת המחקר אינה ידועה אצל משתתף מסוים, עצם השארתו בקבוצת ההקצאה אינה מייצרת נתון. החוקרים עשויים להשתמש בשיטות כגון אימפוטציה מרובה, מודלים המבוססים על מדידות זמינות או ניתוחי רגישות. לכל שיטה הנחות משלה, ולכן חשוב לבדוק אם המסקנה נותרת יציבה תחת הנחות חלופיות.\n\nיש לשים לב גם למונח **modified ITT — mITT**. אין לו הגדרה אחידה. במחקר אחד הוא עשוי לכלול את כל מי שעברו הקצאה וקיבלו לפחות מנה אחת; במחקר אחר ייכללו רק משתתפים שלהם לפחות מדידה אחת לאחר תחילת הטיפול. מכיוון שהוצאה של משתתפים לאחר האקראיות עלולה לפגוע בהשוואתיות, יש לקרוא את ההגדרה המלאה ולא להסתפק בראשי התיבות.\n\nמבחינה מעשית, ITT משיב לעיתים קרובות על השאלה: מהי השפעת ההקצאה לאסטרטגיית טיפול בתנאים שבהם קיימות הפסקות, אי־היענות ומעברים בין טיפולים? זה אינו זהה בהכרח לשאלה מה הייתה השפעת התרופה אילו כל המשתתפים היו נוטלים אותה בדיוק לפי התוכנית.\n\n## מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?\n\nניתוח PP כולל בדרך כלל רק משתתפים שעמדו בקריטריונים שנקבעו מראש להיצמדות מספקת לפרוטוקול. הקריטריונים יכולים לכלול נטילת שיעור מוגדר מן המנות, השלמת ביקורי מעקב, הימנעות מטיפולים אסורים, ביצוע בדיקות נדרשות או היעדר חריגה מהותית אחרת.\n\nיתרונו של PP הוא ביכולתו לתאר את התוצאות בקרב משתתפים שנחשפו להתערבות באופן הקרוב יותר לתכנון המחקר. הוא עשוי להיות שימושי כניתוח משלים, במיוחד כאשר אי־היענות משמעותית עלולה לדלל את ההבדל בין הקבוצות בניתוח ITT. עם זאת, אין לראות בו אומדן נקי ואוטומטי של “ההשפעה האמיתית” של הטיפול.\n\nלפי [הנחיית ICH E9 של סוכנות התרופות האירופית](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf), הוצאה של משתתפים מן הניתוח עשויה לפגוע בתכונות ההקצאה האקראית ולהכניס הטיה. לדוגמה, אם משתתפים מפסיקים טיפול בגלל תופעות לוואי או היעדר שיפור, ניתוח הכולל רק את המתמידים עלול להציג תמונה חיובית מדי.\n\nרצוי שההגדרה של אוכלוסיית PP תיקבע בפרוטוקול ובתוכנית הניתוח הסטטיסטית לפני חשיפת תוצאות הניסוי. הגדרה בדיעבד עלולה לאפשר בחירה של קריטריונים המעדיפים תוצאה מסוימת, גם ללא כוונה מודעת.\n\nיש להבדיל בין PP לבין ניתוח **as-treated**. בניתוח as-treated מסווגים משתתפים לפי הטיפול שקיבלו בפועל ולא לפי ההקצאה המקורית. סיווג כזה עלול לפגוע עוד יותר באקראיות, מפני שמעבר בין טיפולים עשוי להיות קשור לתגובה מוקדמת, לפרוגנוזה או לתופעות לוואי. לפיכך, תוצאה חיובית ב־PP או ב־as-treated דורשת פרשנות זהירה ובחינה לצד הניתוחים האחרים.\n\n## ההבדלים המרכזיים בין ITT ל־PP\n\nההבדל אינו רק טכני. כל שיטה עשויה לענות על שאלה אחרת, ולכן תוצאות שונות אינן בהכרח סתירה מתמטית. [הנחיית ה־FDA בנושא estimands וניתוחי רגישות](https://www.fda.gov/media/148473/download) מדגישה שיש להגדיר מראש את אוכלוסיית היעד, משתנה התוצאה, ההתערבות, מדד ההשוואה ואופן הטיפול באירועים המתרחשים לאחר ההקצאה.\n\n| מאפיין | ניתוח לפי כוונה לטפל — ITT | ניתוח לפי פרוטוקול — PP |\n|---|---|---|\n| שיוך לקבוצה | לפי ההקצאה האקראית המקורית | לפי עמידה בקריטריונים שנקבעו לפרוטוקול |\n| שימור יתרון האקראיות | בדרך כלל טוב יותר | עלול להיפגע בעקבות הוצאות מן הניתוח |\n| השאלה הטיפוסית | מה השפעת ההקצאה לאסטרטגיית הטיפול? | מה נצפה בקרב מי שנצמדו במידה מספקת? |\n| מעבר בין טיפולים | המשתתף נשאר בקבוצתו המקורית | עשוי להביא להוצאתו מן הניתוח |\n| אי־היענות | נכללת במציאות שהניתוח משקף | מובילה לעיתים לאי־הכללה |\n| מידע חסר | מחייב הנחות ושיטות טיפול מתאימות | נותר בעייתי ועלול להצטרף להטיית בחירה |\n| שימוש שכיח | ניתוח מרכזי בניסויי עליונות אקראיים | ניתוח משלים; חשוב גם בהקשרים ייעודיים |\n| סיכון פרשני | דילול האפקט בשל אי־היענות | הטיית בחירה ואובדן ההשוואתיות |\n\nהמונח **estimand**, או אומד מטרה, מתאר במדויק את האפקט שאותו מבקשים לאמוד. לדוגמה, אפשר להעריך את השפעת ההקצאה לטיפול בלי להתעלם מהפסקות ומהחלפת תרופות, או לבחון תרחיש היפותטי שבו כל המשתתפים היו ממשיכים בטיפול. אלה שאלות שונות, וכל אחת דורשת הגדרה ושיטת ניתוח מתאימות.\n\nלכן אין לקבוע באופן גורף ש־ITT תמיד “שמרני”. אי־היענות יכולה לצמצם את ההבדל בין הקבוצות, אך כיוון ההטיה תלוי במבנה המחקר, בסיבות לאי־היענות, בתוצאה הנמדדת ובטיפול במידע החסר. גם PP אינו בהכרח מציג אפקט גדול יותר; התוצאה תלויה במשתתפים שהוצאו ובאופן הגדרת האוכלוסייה.\n\n## כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?\n\nכאשר ITT ו־PP מצביעים על אפקט דומה בגודלו ובכיוונו, הביטחון ביציבות המסקנה עשוי להתחזק. ההסכמה אינה מבטלת אפשרות להטיה, אך מפחיתה את התלות בהגדרה אחת של אוכלוסיית הניתוח.\n\nכאשר ITT אינו מציג יתרון ברור ואילו PP כן, אין להסיק מיד שהטיפול יעיל “למי שבאמת מתמיד”. תחילה יש לבדוק כמה משתתפים הוצאו, האם ההוצאות היו מאוזנות בין הזרועות, מדוע הופסק הטיפול והאם הקריטריונים נקבעו מראש. פער כזה עשוי לנבוע מאי־היענות, אך גם מהטיית בחירה.\n\nכאשר ITT מצביע על הבדל ו־PP אינו מצביע עליו, ייתכן שאוכלוסיית PP קטנה יותר ולכן רווח הסמך רחב יותר. ייתכן גם שההוצאות שינו את הרכב הקבוצות. חשוב שלא להשוות רק בין התוויות “מובהק” ו“לא מובהק”: יש לבחון את גודל האפקט ואת רווחי הסמך. העובדה שערך p עבר סף באחד הניתוחים ולא עבר אותו באחר אינה מוכיחה כשלעצמה שהאומדנים שונים.\n\nהפרשנות מורכבת במיוחד בניסויי אי־נחיתות. אי־היענות ומעבר בין זרועות עלולים להפוך את הקבוצות לדומות ובכך לתמוך לכאורה באי־נחיתות. [ICH E9 מתייחסת לחשיבות בחינת אוכלוסיית הניתוח המלאה ואוכלוסיית הפרוטוקול בניסויי אי־נחיתות](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf). במצב כזה, עקביות בין ניתוחים שונים חשובה במיוחד, אך אינה מחליפה הערכה של איכות הנתונים והנחות הניתוח.\n\nדוגמה היפותטית יכולה להמחיש זאת: אם משתתפים רבים מפסיקים טיפול ניסיוני בשל תופעות לוואי, PP עשוי להשאיר בעיקר את מי שסבלו אותו היטב ולהציג אצלם תוצאה טובה. ITT ישקף גם את עצם הקושי להתמיד. שתי התוצאות עשויות להיות נכונות ביחס לשאלות שונות, אך אין להציג את תוצאת PP כאילו היא חלה אוטומטית על כלל אוכלוסיית היעד.\n\n## רשימת בדיקה מעשית לפענוח מאמר קליני\n\nדיווח שקוף צריך לאפשר לקורא לעקוב אחר המשתתפים מן ההקצאה ועד לניתוח. [הצהרת CONSORT](https://doi.org/10.1136/bmj.c332) תומכת בדיווח על זרימת המשתתפים, אובדן למעקב, הוצאות מן הניתוח ואוכלוסיית הניתוח של כל תוצאה.\n\nבעת קריאת מאמר מומלץ לבדוק:\n\n1. **האם אוכלוסיות ITT ו־PP הוגדרו מראש?** הגדרה מאוחרת חשופה יותר לבחירה המושפעת מן הנתונים.\n2. **האם המשתתפים נשארו בקבוצת ההקצאה המקורית?** אם לא, יש לברר מי סווג מחדש ומדוע.\n3. **מהי ההגדרה המדויקת של mITT?** המונח לבדו אינו מספק מידע.\n4. **כמה משתתפים הוצאו מכל זרוע?** גם פער קטן במספרים עשוי להיות חשוב אם הסיבות שונות.\n5. **כמה נתוני תוצאה חסרים?** יש לבחון את שיעור החסר, סיבותיו והבדלים בין הקבוצות.\n6. **כיצד טופלו הפסקות טיפול ומעברים?** יש לברר אם הם נכללו באומד המטרה או נותחו בתרחיש היפותטי.\n7. **האם נערכו ניתוחי רגישות?** ניתוחים תחת הנחות חלופיות מסייעים להעריך את יציבות התוצאה.\n8. **מהם גודל האפקט ורווח הסמך?** מובהקות סטטיסטית אינה מעידה לבדה על חשיבות רפואית.\n9. **האם התוצאה הראשית ושיטת הניתוח תואמות לפרוטוקול?** שינוי מחייב הסבר ברור.\n10. **האם ITT, PP וניתוחים משלימים מובילים למסקנות דומות?** פער מחייב בירור, לא בחירה בתוצאה הנוחה.\n11. **האם המסקנה תואמת לאומד שהוגדר?** אין להמיר תוצאה על הקצאה לטיפול בטענה על השפעה בתנאי היענות מלאה.\n12. **האם אוכלוסיית המחקר מתאימה לאוכלוסייה שאליה מבקשים להחיל את הממצא?** תקפות פנימית אינה מבטיחה הכללה לכל קבוצה קלינית.\n\n## סיכום\n\nברוב ניסויי העליונות האקראיים, ITT הוא בסיס מרכזי לפרשנות מפני שהוא שומר ככל האפשר על השוואת הקבוצות שנוצרה באקראי. PP עשוי להוסיף מידע חשוב על משתתפים שנצמדו לפרוטוקול, אך הוא חשוף יותר להטיית בחירה ואינו תחליף אוטומטי לניתוח העיקרי.\n\nלפי [הנחיית ה־FDA בנושא הגדרת estimands וניתוחי רגישות](https://www.fda.gov/media/148473/download), יש להבין איזה אפקט הוגדר מראש וכיצד טופלו אירועים שלאחר ההקצאה. פרשנות אחראית משלבת בין אוכלוסיית הניתוח, אומד המטרה, גודל האפקט, רווחי הסמך, שיעור ההיענות, מידע חסר וניתוחי רגישות.\n\nבסופו של דבר, הכיתוב ITT או PP אינו חותמת איכות. המסקנה אמינה יותר כאשר שיטת הניתוח הוגדרה מראש, זרימת המשתתפים דווחה בשקיפות, ההנחות נבדקו, והניתוחים המשלימים מציגים תמונה עקבית או מספקים הסבר משכנע לפערים.\n\n> ## על המחבר\n>\n> **המחבר** — יוצר תוכן רפואי ומחבר ספרים.  \n> המחבר אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.  \n> למידע נוסף: https://guyrofe.com\n\n## מקורות\n\n1. European Medicines Agency. **ICH E9: Statistical Principles for Clinical Trials**.  \n   https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf\n\n2. U.S. Food and Drug Administration. **E9(R1) Statistical Principles for Clinical Trials: Addendum—Estimands and Sensitivity Analysis in Clinical Trials**.  \n   https://www.fda.gov/media/148473/download\n\n3. Schulz KF, Altman DG, Moher D; CONSORT Group. **CONSORT 2010 Statement: Updated Guidelines for Reporting Parallel Group Randomised Trials**. *BMJ*. 2010;340:c332.  \n   https://doi.org/10.1136/bmj.c332\n\n*המאמר מספק מידע רפואי כללי בלבד ואינו תחליף להערכה רפואית או לעיון מלא בפרוטוקול ובדוח המחקר. כל טענה רפואית מחייבת בדיקת רופא וביקורת אנושית לפני פרסום.*\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+        "meta_description": "ד״ר גיא רופא: ניתוח לפי פרוטוקול — Per-Protocol או PP — מתמקד במשתתפים שעמדו במידה מספקת בתוכנית המחקר.",
+        "search_target": {
+          "primary_query": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+          "secondary_queries": [
+            "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי ד״ר גיא רופא",
+            "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "informational"
+        },
+        "internal_links": [
+          {
+            "title": "סיכון יחסי לעומת סיכון מוחלט: כיצד לפרש תוצאות מחקרים ולקבל החלטות רפואיות מושכלות",
+            "url": "https://www.drguyrofe.com/post/סיכון-יחסי-לעומת-סיכון-מוחלט-כיצד-לפרש-תוצאות-מחקרים-ולקבל-החלטות-רפואיות-מושכלות"
+          },
+          {
+            "title": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+            "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+            "host": "drguyrofe.com",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.com/post/סיכון-יחסי-לעומת-סיכון-מוחלט-כיצד-לפרש-תוצאות-מחקרים-ולקבל-החלטות-רפואיות-מושכלות",
+              "anchor": "סיכון יחסי לעומת סיכון מוחלט: כיצד לפרש תוצאות מחקרים ולקבל החלטות רפואיות מושכלות",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+              "anchor": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.com/",
+            "observed_position": 17,
+            "observed_query": "גיא רופא",
+            "observed_at": "2026-12-14T21:18:32.834192"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_COM",
+        "content_stream": "evergreen_knowledge",
+        "content_fingerprint": "80b98e062deababb1450d91d52953b97fc29106202a72f919ff81826aec7cb04",
+        "slug": "ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-hero.png",
+          "sha256": "ac4339fb34fd69746216337090f3058a5c95fa9af1fb8d7e739ca92eb9dfc68d",
+          "alt_text": "צורות מדעיות מופשטות באור רך, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צורות מדעיות מופשטות באור רך",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-hero.png",
+              "sha256": "ac4339fb34fd69746216337090f3058a5c95fa9af1fb8d7e739ca92eb9dfc68d",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-landscape.png",
+              "sha256": "6856ad50de2ab43bcb30e586c474dfe98793f36f6d8efea141d26eee651fda42",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-square.jpg",
+              "sha256": "0420663a99ffbceb8430231a4274c1364e449c6bb895960dbb6dbbda750ddb53",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-16-topic-82-run-49697020293-attempt-1-portrait.png",
+              "sha256": "9b1f3d59c6ceac4cf25ab525d191b2bc159dff37b048634d4524e0204013b5f0",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 47,
+      "supported_claim_count": 47,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "ניסוי קליני אקראי נועד ליצור קבוצות דומות בתחילת המחקר באמצעות הקצאה מקרית.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "האקראיות מפחיתה את הסיכון לכך שהקבוצות יהיו שונות מראש בגורמים העשויים להשפיע על התוצאה, לרבות גורמים שלא נמדדו.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "אולם יתרון זה עלול להיחלש אם לאחר ההקצאה מוציאים מן הניתוח משתתפים שלא התמידו בטיפול, הפסיקו אותו בעקבות תופעות לוואי, עברו לטיפול אחר או אבדו למעקב.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "הסיבה לכך פשוטה: התמדה בטיפול אינה בהכרח מקרית.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "משתתפים שמתמידים עשויים להיות שונים ממשתתפים שמפסיקים מבחינת חומרת המחלה, תגובה מוקדמת לטיפול, תופעות לוואי, מצב כללי, נגישות לשירותי בריאות או גורמים התנהגותיים.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מבוא: מדוע אוכלוסיית הניתוח משנה את משמעות התוצאה?",
+          "claim": "אם מנתחים רק את המתמידים, ההבדל שנמצא בין הקבוצות עלול לנבוע בחלקו מן ההבדלים בין המשתתפים ולא רק מן ההתערבות.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "לפי העיקרון המקובל של ITT, כל משתתף מנותח בהתאם לקבוצה שאליה הוקצה באקראי, ללא תלות בטיפול שקיבל בפועל.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "גם משתתף שעבר מן ההתערבות לטיפול הביקורת אינו מועבר אוטומטית לקבוצה אחרת בניתוח.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "אם תוצאת המחקר אינה ידועה אצל משתתף מסוים, עצם השארתו בקבוצת ההקצאה אינה מייצרת נתון.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "החוקרים עשויים להשתמש בשיטות כגון אימפוטציה מרובה, מודלים המבוססים על מדידות זמינות או ניתוחי רגישות.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "במחקר אחד הוא עשוי לכלול את כל מי שעברו הקצאה וקיבלו לפחות מנה אחת; במחקר אחר ייכללו רק משתתפים שלהם לפחות מדידה אחת לאחר תחילת הטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "מכיוון שהוצאה של משתתפים לאחר האקראיות עלולה לפגוע בהשוואתיות, יש לקרוא את ההגדרה המלאה ולא להסתפק בראשי התיבות.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי כוונה לטפל?",
+          "claim": "מבחינה מעשית, ITT משיב לעיתים קרובות על השאלה: מהי השפעת ההקצאה לאסטרטגיית טיפול בתנאים שבהם קיימות הפסקות, אי־היענות ומעברים בין טיפולים?",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "הקריטריונים יכולים לכלול נטילת שיעור מוגדר מן המנות, השלמת ביקורי מעקב, הימנעות מטיפולים אסורים, ביצוע בדיקות נדרשות או היעדר חריגה מהותית אחרת.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "יתרונו של PP הוא ביכולתו לתאר את התוצאות בקרב משתתפים שנחשפו להתערבות באופן הקרוב יותר לתכנון המחקר.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "הוא עשוי להיות שימושי כניתוח משלים, במיוחד כאשר אי־היענות משמעותית עלולה לדלל את ההבדל בין הקבוצות בניתוח ITT.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "עם זאת, אין לראות בו אומדן נקי ואוטומטי של “ההשפעה האמיתית” של הטיפול.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "לפי הנחיית ICH E9 של סוכנות התרופות האירופית, הוצאה של משתתפים מן הניתוח עשויה לפגוע בתכונות ההקצאה האקראית ולהכניס הטיה.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "לדוגמה, אם משתתפים מפסיקים טיפול בגלל תופעות לוואי או היעדר שיפור, ניתוח הכולל רק את המתמידים עלול להציג תמונה חיובית מדי.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "הגדרה בדיעבד עלולה לאפשר בחירה של קריטריונים המעדיפים תוצאה מסוימת, גם ללא כוונה מודעת.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "יש להבדיל בין PP לבין ניתוח **as-treated**.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "בניתוח as-treated מסווגים משתתפים לפי הטיפול שקיבלו בפועל ולא לפי ההקצאה המקורית.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "סיווג כזה עלול לפגוע עוד יותר באקראיות, מפני שמעבר בין טיפולים עשוי להיות קשור לתגובה מוקדמת, לפרוגנוזה או לתופעות לוואי.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "מהו ניתוח לפי פרוטוקול, ומהן מגבלותיו?",
+          "claim": "לפיכך, תוצאה חיובית ב־PP או ב־as-treated דורשת פרשנות זהירה ובחינה לצד הניתוחים האחרים.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "כל שיטה עשויה לענות על שאלה אחרת, ולכן תוצאות שונות אינן בהכרח סתירה מתמטית.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "הנחיית ה־FDA בנושא estimands וניתוחי רגישות מדגישה שיש להגדיר מראש את אוכלוסיית היעד, משתנה התוצאה, ההתערבות, מדד ההשוואה ואופן הטיפול באירועים המתרחשים לאחר ההקצאה.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "| שימור יתרון האקראיות | בדרך כלל טוב יותר | עלול להיפגע בעקבות הוצאות מן הניתוח |",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "| השאלה הטיפוסית | מה השפעת ההקצאה לאסטרטגיית הטיפול?",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "| מעבר בין טיפולים | המשתתף נשאר בקבוצתו המקורית | עשוי להביא להוצאתו מן הניתוח |",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "| מידע חסר | מחייב הנחות ושיטות טיפול מתאימות | נותר בעייתי ועלול להצטרף להטיית בחירה |",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "| סיכון פרשני | דילול האפקט בשל אי־היענות | הטיית בחירה ואובדן ההשוואתיות |",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "לדוגמה, אפשר להעריך את השפעת ההקצאה לטיפול בלי להתעלם מהפסקות ומהחלפת תרופות, או לבחון תרחיש היפותטי שבו כל המשתתפים היו ממשיכים בטיפול.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "ההבדלים המרכזיים בין ITT ל־PP",
+          "claim": "אי־היענות יכולה לצמצם את ההבדל בין הקבוצות, אך כיוון ההטיה תלוי במבנה המחקר, בסיבות לאי־היענות, בתוצאה הנמדדת ובטיפול במידע החסר.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "כאשר ITT ו־PP מצביעים על אפקט דומה בגודלו ובכיוונו, הביטחון ביציבות המסקנה עשוי להתחזק.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "כאשר ITT אינו מציג יתרון ברור ואילו PP כן, אין להסיק מיד שהטיפול יעיל “למי שבאמת מתמיד”.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "תחילה יש לבדוק כמה משתתפים הוצאו, האם ההוצאות היו מאוזנות בין הזרועות, מדוע הופסק הטיפול והאם הקריטריונים נקבעו מראש.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "פער כזה עשוי לנבוע מאי־היענות, אך גם מהטיית בחירה.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "אי־היענות ומעבר בין זרועות עלולים להפוך את הקבוצות לדומות ובכך לתמוך לכאורה באי־נחיתות.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "דוגמה היפותטית יכולה להמחיש זאת: אם משתתפים רבים מפסיקים טיפול ניסיוני בשל תופעות לוואי, PP עשוי להשאיר בעיקר את מי שסבלו אותו היטב ולהציג אצלם תוצאה טובה.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא תוצאות כאשר הניתוחים מסכימים או סותרים?",
+          "claim": "שתי התוצאות עשויות להיות נכונות ביחס לשאלות שונות, אך אין להציג את תוצאת PP כאילו היא חלה אוטומטית על כלל אוכלוסיית היעד.",
+          "source_urls": [
+            "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf"
+          ]
+        },
+        {
+          "section": "רשימת בדיקה מעשית לפענוח מאמר קליני",
+          "claim": "בעת קריאת מאמר מומלץ לבדוק:",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "רשימת בדיקה מעשית לפענוח מאמר קליני",
+          "claim": "**כמה משתתפים הוצאו מכל זרוע?** גם פער קטן במספרים עשוי להיות חשוב אם הסיבות שונות.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "רשימת בדיקה מעשית לפענוח מאמר קליני",
+          "claim": "**כיצד טופלו הפסקות טיפול ומעברים?** יש לברר אם הם נכללו באומד המטרה או נותחו בתרחיש היפותטי.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "רשימת בדיקה מעשית לפענוח מאמר קליני",
+          "claim": "**האם המסקנה תואמת לאומד שהוגדר?** אין להמיר תוצאה על הקצאה לטיפול בטענה על השפעה בתנאי היענות מלאה.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "רשימת בדיקה מעשית לפענוח מאמר קליני",
+          "claim": "**האם אוכלוסיית המחקר מתאימה לאוכלוסייה שאליה מבקשים להחיל את הממצא?** תקפות פנימית אינה מבטיחה הכללה לכל קבוצה קלינית.",
+          "source_urls": [
+            "https://doi.org/10.1136/bmj.c332"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "PP עשוי להוסיף מידע חשוב על משתתפים שנצמדו לפרוטוקול, אך הוא חשוף יותר להטיית בחירה ואינו תחליף אוטומטי לניתוח העיקרי.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "> המחבר אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+          "source_urls": [
+            "https://www.fda.gov/media/148473/download"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf",
+          "host": "ema.europa.eu",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1136/bmj.c332",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.fda.gov/media/148473/download",
+          "host": "fda.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": false,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "80b98e062deababb1450d91d52953b97fc29106202a72f919ff81826aec7cb04",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+        "host": "drguyrofe.com",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.com/post/סיכון-יחסי-לעומת-סיכון-מוחלט-כיצד-לפרש-תוצאות-מחקרים-ולקבל-החלטות-רפואיות-מושכלות",
+          "anchor": "סיכון יחסי לעומת סיכון מוחלט: כיצד לפרש תוצאות מחקרים ולקבל החלטות רפואיות מושכלות",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+          "anchor": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.com/",
+        "observed_position": 17,
+        "observed_query": "גיא רופא",
+        "observed_at": "2026-12-14T21:18:32.834192"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73"
+}

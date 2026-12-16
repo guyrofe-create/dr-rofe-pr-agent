@@ -4322,6 +4322,34 @@
           "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef"
         }
       ]
+    },
+    {
+      "topic_id": "topic_01e6217a7dcb4c100af8ea14",
+      "topic": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+      "normalized_topic": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול כיצד לפרש תוצאות של ניסוי קליני אקראי",
+      "first_seen_at": "2026-12-16T01:56:22.758661+00:00",
+      "last_seen_at": "2026-12-16T01:56:22.758661+00:00",
+      "titles": [
+        "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "evergreen_knowledge"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-16T01:56:22.758661+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-16T01:56:22.758661+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md"
+        }
+      ]
     }
   ]
 }
