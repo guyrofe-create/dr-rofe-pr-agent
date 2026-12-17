@@ -4242,7 +4242,7 @@
       "topic": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
       "normalized_topic": "היפרפלזיה של רירית הרחם תסמינים גורמי סיכון אבחון והסיכון להתפתחות סרטן הרחם",
       "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
-      "last_seen_at": "2026-12-15T00:43:41Z",
+      "last_seen_at": "2026-12-17T18:42:43.343922+00:00",
       "titles": [
         "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם | ד״ר גיא רופא"
       ],
@@ -4277,6 +4277,20 @@
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
           "approval_id": "apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-17T18:42:43.343922+00:00",
+          "source": "campaign",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
+          "approval_id": "apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24",
+          "campaign_status": "completed_with_errors",
+          "urls": [
+            "https://guyrofe.com/%d7%94%d7%99%d7%a4%d7%a8%d7%a4%d7%9c%d7%96%d7%99%d7%94-%d7%a9%d7%9c-%d7%a8%d7%99%d7%a8%d7%99%d7%aa-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+            "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDo4dW1EYm9INF9yZE0yM0tqaDJzaTFB",
+            "https://www.facebook.com/122220729560942441"
+          ]
         }
       ]
     },
