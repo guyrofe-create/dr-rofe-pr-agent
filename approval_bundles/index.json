@@ -2,6 +2,20 @@
   "version": 7,
   "bundles": [
     {
+      "approval_id": "apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc",
+      "status": "awaiting_explicit_approval",
+      "draft_path": "content_drafts/2026-12-17-topic-82-run-50052485844-attempt-1.md",
+      "bundle_path": "approval_bundles/apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc.json",
+      "preview_path": "approval_bundles/apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc.html",
+      "created_at": "2026-12-17T12:27:50Z",
+      "required_approval_scopes": [
+        "medical_content",
+        "public_publication"
+      ],
+      "image_status": "ready",
+      "image_selection_error": "PhotoSelectionError: Selected licensed photograph is too small"
+    },
+    {
       "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
       "status": "awaiting_explicit_approval",
       "draft_path": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",

@@ -4365,6 +4365,34 @@
           "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73"
         }
       ]
+    },
+    {
+      "topic_id": "topic_5632625edcfec2539eba45f7",
+      "topic": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+      "normalized_topic": "מחלת וילסון כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+      "first_seen_at": "2026-12-17T12:26:47.511477+00:00",
+      "last_seen_at": "2026-12-17T12:26:47.511477+00:00",
+      "titles": [
+        "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-17T12:26:47.511477+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-17T12:26:47.511477+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-17-topic-82-run-50052485844-attempt-1.md"
+        }
+      ]
     }
   ]
 }

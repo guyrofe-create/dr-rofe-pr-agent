@@ -1,0 +1,696 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-17T12:27:50Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-17-topic-82-run-50052485844-attempt-1.md",
+  "source_draft_sha256": "c059238b42cab967b9bceb37b275e707f43c63e6ae8604c1eda2e2cae2f1fabd",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1512/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1002/hep.32801",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-landscape.png",
+    "sha256": "f59445d7422b64a5c2d82fd3b52295817fc794777baf2a5fc1e9b24cb61c4dc3",
+    "alt_text": "אישה בהיריון נשענת ליד חלון באור טבעי, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "אישה בהיריון נשענת ליד חלון באור טבעי",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-hero.png",
+        "sha256": "f38131eaa30884ab045cd077161906c11fa127892b30edd90631e737026a2e12",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-landscape.png",
+        "sha256": "f59445d7422b64a5c2d82fd3b52295817fc794777baf2a5fc1e9b24cb61c4dc3",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-square.jpg",
+        "sha256": "022b744836b1a6a4e2b98f529f784ac65da135ee5874485da8f0eb269a69be0d",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-portrait.png",
+        "sha256": "06e82ad06ce1d11a297cc5fd2780f0a619d5473d00ce5b02048306c6a474683f",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא",
+        "cms_title": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+        "markdown": "# מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nמחלת וילסון היא מחלה תורשתית שבה הגוף אינו מצליח לפנות נחושת ביעילות דרך הכבד. כתוצאה מכך הנחושת מצטברת תחילה בכבד, ובהמשך עלולה להגיע למוח, לעיניים ולאיברים נוספים. הצטברות זו עשויה לגרום למחלת כבד, להפרעות תנועה, לשינויים נפשיים ואף לאי־ספיקת כבד חריפה. האבחון אינו מבוסס בדרך כלל על בדיקה יחידה, אלא על שילוב בין תסמינים, בדיקות דם ושתן, בדיקת עיניים, בדיקות גנטיות ולעיתים ביופסיית כבד או הדמיית מוח.\n\n## מהי מחלת וילסון ומדוע נחושת מצטברת בגוף?\n\nנחושת היא יסוד קורט חיוני. הגוף זקוק לכמויות קטנות ממנה לצורך פעילותם של אנזימים, ייצור אנרגיה, תפקוד מערכת העצבים, יצירת רקמות חיבור ותהליכים נוספים. עם זאת, עודף נחושת עלול להזיק לתאים. לכן הגוף מווסת את ספיגתה, את שילובה בחלבונים ואת הפרשת העודפים דרך המרה.\n\nמחלת וילסון נגרמת משינויים פתוגניים בשני העותקים של הגן **ATP7B**. גן זה אחראי ליצירת חלבון המשתתף בהעברת נחושת בתוך תאי הכבד ובהפרשת עודפי נחושת למרה. כאשר פעילות החלבון נפגעת, הכבד מתקשה לפנות את עודפי הנחושת. במקביל עלולה להיפגע קשירת הנחושת לחלבון צרולופלזמין, הנושא נחושת בדם.\n\nזוהי מחלה בתורשה אוטוזומלית רצסיבית: בדרך כלל אדם חולה קיבל עותק לא תקין של הגן מכל אחד מהוריו. הורים הנושאים עותק אחד בלבד לרוב אינם מפתחים את המחלה, אך יכולים להעביר את השינוי הגנטי לילדיהם. תיאור מפורט של מנגנון התורשה, הגן המעורב ודרכי האבחון מופיע בסקירת [GeneReviews על מחלת וילסון במאגר NCBI](https://www.ncbi.nlm.nih.gov/books/NBK1512/).\n\nהמחלה קיימת מלידה, אך סימניה אינם חייבים להופיע בילדות המוקדמת. לעיתים נדרשות שנים עד שכמות הנחושת המצטברת גורמת לנזק שניתן לזהות. הביטוי הקליני משתנה מאוד: אצל אדם אחד תופיע בעיקר פגיעה בכבד, ואצל אחר יבלטו תסמינים נוירולוגיים או פסיכיאטריים. גם בתוך אותה משפחה עשויים להתקיים הבדלים בגיל הופעת המחלה ובחומרתה.\n\n## כיצד הצטברות נחושת פוגעת בכבד?\n\nהכבד הוא האתר המרכזי שבו מתחילה הצטברות הנחושת. בשלבים הראשונים ייתכן שאין תסמינים כלל, ולעיתים החשד עולה בעקבות בדיקות דם שבהן נמצאה עלייה באנזימי כבד. ככל שהנחושת מצטברת, היא עלולה לקדם עקה חמצונית, לפגוע במבנים תאיים ולעורר דלקת ומוות של תאי כבד.\n\nהפגיעה הכבדית עשויה להתבטא בכמה צורות:\n\n- עלייה בלתי מוסברת באנזימי הכבד.\n- דלקת כבד חריפה או כרונית.\n- הצטברות שומן בכבד, העלולה להידמות למחלת כבד שומני מסיבות אחרות.\n- הצטלקות הדרגתית של רקמת הכבד עד פיברוזיס ושחמת.\n- צהבת, שתן כהה, ירידה בתיאבון, עייפות, בחילות וכאב בבטן העליונה.\n- הגדלת כבד או טחול, הצטברות נוזלים בבטן ובצקות בשלבים מתקדמים.\n- אי־ספיקת כבד חריפה, שהיא מצב חירום רפואי.\n\nלפי [המידע הרשמי של המכון הלאומי האמריקאי לסוכרת ולמחלות עיכול וכליה על תסמיני מחלת וילסון](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes), המחלה יכולה לגרום לתסמינים של דלקת כבד ולעיתים להופיע לראשונה כאי־ספיקת כבד חריפה. במצב החריף עלול להתרחש גם פירוק מוגבר של תאי דם אדומים, המכונה המוליזה, עקב שחרור פתאומי של נחושת למחזור הדם.\n\nאחד הקשיים הוא שהממצאים אינם ייחודיים למחלת וילסון. עלייה באנזימי כבד, כבד שומני, צהבת ודלקת כבד יכולים להיגרם ממחלות רבות. לכן חשוב לשקול את האפשרות למחלת וילסון במיוחד אצל ילדים, מתבגרים ומבוגרים צעירים עם מחלת כבד שאינה מוסברת היטב, אך אין לשלול אותה באופן אוטומטי רק בשל גיל מאוחר יותר.\n\n## כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?\n\nכאשר יכולת האחסון של הכבד מוצפת או שתאי כבד נפגעים, נחושת שאינה קשורה באופן תקין עלולה להשתחרר לדם ולשקוע ברקמות נוספות. במוח נוטה הפגיעה לערב בין השאר אזורים הקשורים לבקרת תנועה, ובהם גרעיני הבסיס. בשל כך המחלה עשויה להתבטא בשילוב של הפרעות תנועה, דיבור, בליעה, קואורדינציה והתנהגות.\n\nתסמינים נוירולוגיים אפשריים כוללים:\n\n- רעד בידיים או בחלקי גוף אחרים.\n- נוקשות שרירים ותנועות איטיות.\n- תנועות לא רצוניות או עוויתות.\n- קושי בשיווי משקל ובהליכה.\n- פגיעה בקואורדינציה ובמוטוריקה עדינה.\n- דיבור לא ברור.\n- קושי בבליעה או ריור מוגבר.\n- שינוי בכתב היד.\n- במקרים מסוימים, תסמינים הדומים לפרקינסוניזם או לדיסטוניה.\n\nלצד הפגיעה הנוירולוגית עלולים להופיע שינויים נפשיים והתנהגותיים, כגון ירידה בתפקוד בלימודים או בעבודה, תנודות במצב הרוח, עצבנות, דיכאון, חרדה, אימפולסיביות ושינויים באישיות. לעיתים הביטוי הפסיכיאטרי מופיע לפני האבחנה, ולכן נדרש להעריך אותו כחלק מהתמונה הכוללת ולא כהוכחה בפני עצמה למחלה.\n\n[הנחיית AASLD הרב־תחומית למחלת וילסון](https://doi.org/10.1002/hep.32801) מדגישה כי המחלה עשויה לערב מערכות שונות וכי ההערכה צריכה להתייחס לביטויים כבדיים, נוירולוגיים ופסיכיאטריים גם יחד. חומרת התסמינים אינה משקפת תמיד באופן ישיר את חומרת מחלת הכבד: אדם עשוי לסבול מתסמינים נוירולוגיים ניכרים גם כאשר ביטויי המחלה הכבדית פחות בולטים.\n\nממצא מוכר נוסף הוא טבעת קייזר–פליישר — משקע נחושת בקרנית העין. הטבעת אינה בהכרח פוגעת בראייה, אך נוכחותה יכולה לתמוך באבחנה, במיוחד אצל אנשים עם תסמינים נוירולוגיים. עם זאת, היעדרה אינו שולל את המחלה, בעיקר כאשר הביטוי העיקרי הוא כבדי.\n\n## אילו סימנים צריכים לעורר חשד למחלת וילסון?\n\nאין תסמין יחיד שמזהה את מחלת וילסון בוודאות. החשד נבנה כאשר מופיעים שילובים שאינם מוסברים היטב באמצעות אבחנה שכיחה יותר. דוגמאות לכך הן מחלת כבד בגיל צעיר ללא גורם ברור, הפרעת תנועה חדשה לצד ממצאי כבד, או שינוי התנהגותי המלווה ברעד, נוקשות או ירידה בקואורדינציה.\n\nמצבים שעשויים להצדיק בירור כוללים:\n\n- עלייה ממושכת באנזימי כבד ללא סיבה ברורה.\n- דלקת כבד, שחמת או אי־ספיקת כבד בגיל צעיר.\n- אנמיה המוליטית שאינה מוסברת, במיוחד בצירוף צהבת או פגיעה כבדית.\n- רעד, דיסטוניה, הפרעת דיבור או הפרעת הליכה אצל ילד, מתבגר או מבוגר צעיר.\n- תסמינים פסיכיאטריים המופיעים יחד עם סימנים נוירולוגיים או כבדיים.\n- קרוב משפחה מדרגה ראשונה שאובחן במחלה.\n\nלמחלה טווח ביטויים רחב, ולכן גיל ההופעה או העדר סיפור משפחתי ידוע אינם מספיקים כדי לשלול אותה. לפי [הסקירה הקלינית של NCBI על מחלת וילסון](https://www.ncbi.nlm.nih.gov/books/NBK1512/), איתור שני שינויים פתוגניים ב־ATP7B יכול לבסס את האבחנה בהקשר המתאים, ובדיקת בני משפחה של אדם מאובחן חשובה משום שחלקם עשויים להיות בשלב שעדיין אינו מלווה בתסמינים.\n\n## כיצד מאבחנים את המחלה?\n\nאבחון מחלת וילסון הוא תהליך משולב. תוצאה חריגה בבדיקה אחת יכולה לתמוך בחשד, אך בדרך כלל אינה מספיקה לבדה. מנגד, תוצאה תקינה או גבולית בבדיקה יחידה אינה שוללת בהכרח את המחלה. [הנחיית AASLD לאבחון ולניהול מחלת וילסון](https://doi.org/10.1002/hep.32801) ממליצה לפרש את הממצאים הביוכימיים, הקליניים, הגנטיים וההדמייתיים יחד.\n\n**בדיקת צרולופלזמין בדם:** אצל חולים רבים הרמה נמוכה, משום שהחלבון אינו מקבל נחושת באופן תקין ומתפרק מהר יותר. עם זאת, רמה נמוכה יכולה להופיע גם במצבים אחרים, ורמה תקינה אינה שוללת לחלוטין את המחלה.\n\n**בדיקות נחושת בדם:** מדידת הנחושת הכוללת עלולה להיות מבלבלת. מאחר שחלק גדול מהנחושת בדם קשור לצרולופלזמין, רמת הנחושת הכוללת יכולה להיות נמוכה אף על פי שקיימת הצטברות מסוכנת ברקמות. באי־ספיקת כבד חריפה הקשורה למחלה היא עשויה דווקא להיות גבוהה.\n\n**איסוף שתן במשך 24 שעות:** מדידת הפרשת הנחושת בשתן מסייעת להעריך את כמות הנחושת שאינה מטופלת כראוי בגוף. הפרשה מוגברת תומכת באבחנה, אך יש לוודא איסוף מלא ולפרש את התוצאה לפי הגיל, התסמינים והבדיקות הנוספות.\n\n**בדיקת עיניים במנורת סדק:** רופא עיניים יכול לחפש טבעות קייזר–פליישר. הבדיקה משמעותית במיוחד כאשר קיימים ביטויים נוירולוגיים, אך אינה יכולה לשמש לבדה לאישור או לשלילה.\n\n**בדיקות גנטיות:** זיהוי שינויים פתוגניים בשני העותקים של ATP7B יכול לאשר את האבחנה ולסייע בבדיקת קרובי משפחה. עם זאת, בדיקה גנטית שאינה מזהה שני שינויים חד־משמעיים אינה תמיד סוף הבירור, משום שלא כל שינוי גנטי מוכר או ניתן לזיהוי בכל שיטה.\n\n**ביופסיית כבד:** כאשר התמונה אינה ברורה, ניתן לעיתים למדוד את ריכוז הנחושת ברקמת הכבד ולהעריך את מידת הדלקת, השומן וההצטלקות. גם בדיקה זו דורשת פרשנות זהירה, בין היתר משום שפיזור הנחושת בכבד אינו תמיד אחיד.\n\n**הדמיית מוח:** אצל מטופלים עם תסמינים נוירולוגיים ניתן לבצע MRI כדי לחפש שינויים באזורים אופייניים ולשלול גורמים אחרים. פירוט הבדיקות המקובלות מופיע גם בעמוד [NIDDK העוסק באבחון מחלת וילסון](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis).\n\n## מדוע אבחון מוקדם חשוב?\n\nללא טיפול, הצטברות הנחושת נמשכת ועלולה לגרום לנזק מתקדם ולעיתים בלתי הפיך. לעומת זאת, אבחון לפני התפתחות נזק נרחב מאפשר להתחיל טיפול שמטרתו להפחית את עומס הנחושת, למנוע הצטברות נוספת ולשמר את תפקוד הכבד ומערכת העצבים.\n\nהטיפול יכול לכלול תרופות הקושרות נחושת ומגבירות את הפרשתה, או אבץ המפחית את ספיגת הנחושת במעי, בהתאם למצב הקליני. הוא דורש מעקב רפואי קבוע ונמשך בדרך כלל לאורך החיים. אין להפסיק טיפול על דעת עצמם, גם כאשר אין תסמינים, משום שהצטברות הנחושת עלולה להתחדש. [GeneReviews במאגר NCBI](https://www.ncbi.nlm.nih.gov/books/NBK1512/) מציין כי התערבות רפואית למניעת הצטברות נחושת נדרשת גם אצל אנשים שאובחנו לפני הופעת תסמינים.\n\nלאחר אבחנה מאומתת חשוב להציע בירור לקרובי משפחה מדרגה ראשונה. איתור אח או אחות הנושאים שני שינויים פתוגניים עשוי לאפשר התחלת טיפול עוד לפני שנגרם נזק קליני. זהו אחד המצבים שבהם אבחון גנטי ומשפחתי עשוי לשנות באופן משמעותי את מהלך המחלה.\n\n## סיכום\n\nמחלת וילסון היא הפרעה גנטית בפינוי נחושת, הנובעת מפגיעה בתפקוד ATP7B. הנחושת מצטברת תחילה בכבד ועלולה בהמשך לפגוע במוח, בעיניים ובמערכות נוספות. הביטוי יכול לכלול דלקת כבד, שחמת או אי־ספיקת כבד, לצד רעד, נוקשות, הפרעות קואורדינציה ושינויים נפשיים.\n\nהאבחון דורש שילוב בין ההיסטוריה הרפואית והמשפחתית, בדיקת צרולופלזמין, מדידות נחושת בדם ובשתן, בדיקת עיניים, בדיקה גנטית ולעיתים ביופסיית כבד או MRI מוח. מאחר שאין בדרך כלל בדיקה יחידה שמכריעה בכל מצב, יש לפרש את הממצאים כמכלול ובהתאם ל[הנחיות המקצועיות הרב־תחומיות למחלת וילסון](https://doi.org/10.1002/hep.32801). זיהוי מוקדם חשוב במיוחד משום שטיפול מתאים עשוי לעצור את המשך הצטברות הנחושת ולהפחית את הסיכון לנזק מתקדם.\n\n## מקורות\n\n1. Schilsky ML, Roberts EA, Bronstein JM, et al. [A Multidisciplinary Approach to the Diagnosis and Management of Wilson Disease: 2022 Practice Guidance from the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.32801). *Hepatology*.\n\n2. National Institute of Diabetes and Digestive and Kidney Diseases. [Diagnosis of Wilson Disease](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis).\n\n3. National Institute of Diabetes and Digestive and Kidney Diseases. [Symptoms and Causes of Wilson Disease](https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes).\n\n4. GeneReviews, National Center for Biotechnology Information. [Wilson Disease](https://www.ncbi.nlm.nih.gov/books/NBK1512/).\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.co.il/מחלת-וילסון-כיצד-הצטברות-נחושת/",
+        "meta_description": "ד״ר גיא רופא: מחלת וילסון היא מחלה תורשתית שבה הגוף אינו מצליח לפנות נחושת ביעילות דרך הכבד.",
+        "search_target": {
+          "primary_query": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+          "secondary_queries": [
+            "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה ד״ר גיא רופא",
+            "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "מחלת מויאמויה: כיצד היצרות עורקי המוח גורמת לשבץ בצעירים וכיצד מאבחנים אותה",
+            "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%9e%d7%95%d7%99%d7%90%d7%9e%d7%95%d7%99%d7%94-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%99%d7%a6%d7%a8%d7%95%d7%aa-%d7%a2%d7%95%d7%a8%d7%a7%d7%99/"
+          },
+          {
+            "title": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+            "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/מחלת-וילסון-כיצד-הצטברות-נחושת/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%9e%d7%95%d7%99%d7%90%d7%9e%d7%95%d7%99%d7%94-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%99%d7%a6%d7%a8%d7%95%d7%aa-%d7%a2%d7%95%d7%a8%d7%a7%d7%99/",
+              "anchor": "מחלת מויאמויה: כיצד היצרות עורקי המוח גורמת לשבץ בצעירים וכיצד מאבחנים אותה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/",
+              "anchor": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": null,
+            "observed_query": "ד״ר גיא רופא",
+            "observed_at": "2026-12-17T11:07:38.465190"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "e9cbf1726b48d42177a9cd687a488c874ef9056805076ec655cdf3f9e55271c1",
+        "slug": "מחלת-וילסון-כיצד-הצטברות-נחושת",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-hero.png",
+          "sha256": "f38131eaa30884ab045cd077161906c11fa127892b30edd90631e737026a2e12",
+          "alt_text": "אישה בהיריון נשענת ליד חלון באור טבעי, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אישה בהיריון נשענת ליד חלון באור טבעי",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-hero.png",
+              "sha256": "f38131eaa30884ab045cd077161906c11fa127892b30edd90631e737026a2e12",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-landscape.png",
+              "sha256": "f59445d7422b64a5c2d82fd3b52295817fc794777baf2a5fc1e9b24cb61c4dc3",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-square.jpg",
+              "sha256": "022b744836b1a6a4e2b98f529f784ac65da135ee5874485da8f0eb269a69be0d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-portrait.png",
+              "sha256": "06e82ad06ce1d11a297cc5fd2780f0a619d5473d00ce5b02048306c6a474683f",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא.\n\nמחלת וילסון היא מחלה תורשתית שבה הגוף אינו מצליח לפנות נחושת ביעילות דרך הכבד.\n\nכתוצאה מכך הנחושת מצטברת תחילה בכבד, ובהמשך עלולה להגיע למוח, לעיניים ולאיברים נוספים.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=google_business&utm_medium=post&utm_campaign=books\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://www.drguyrofe.co.il/מחלת-וילסון-כיצד-הצטברות-נחושת/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-landscape.png",
+          "sha256": "f59445d7422b64a5c2d82fd3b52295817fc794777baf2a5fc1e9b24cb61c4dc3",
+          "alt_text": "אישה בהיריון נשענת ליד חלון באור טבעי, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "אישה בהיריון נשענת ליד חלון באור טבעי",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-hero.png",
+              "sha256": "f38131eaa30884ab045cd077161906c11fa127892b30edd90631e737026a2e12",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-landscape.png",
+              "sha256": "f59445d7422b64a5c2d82fd3b52295817fc794777baf2a5fc1e9b24cb61c4dc3",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-square.jpg",
+              "sha256": "022b744836b1a6a4e2b98f529f784ac65da135ee5874485da8f0eb269a69be0d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-17-topic-82-run-50052485844-attempt-1-portrait.png",
+              "sha256": "06e82ad06ce1d11a297cc5fd2780f0a619d5473d00ce5b02048306c6a474683f",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 41,
+      "supported_claim_count": 41,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי מחלת וילסון ומדוע נחושת מצטברת בגוף?",
+          "claim": "עם זאת, עודף נחושת עלול להזיק לתאים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מהי מחלת וילסון ומדוע נחושת מצטברת בגוף?",
+          "claim": "במקביל עלולה להיפגע קשירת הנחושת לחלבון צרולופלזמין, הנושא נחושת בדם.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מהי מחלת וילסון ומדוע נחושת מצטברת בגוף?",
+          "claim": "תיאור מפורט של מנגנון התורשה, הגן המעורב ודרכי האבחון מופיע בסקירת GeneReviews על מחלת וילסון במאגר NCBI.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מהי מחלת וילסון ומדוע נחושת מצטברת בגוף?",
+          "claim": "גם בתוך אותה משפחה עשויים להתקיים הבדלים בגיל הופעת המחלה ובחומרתה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "כיצד הצטברות נחושת פוגעת בכבד?",
+          "claim": "ככל שהנחושת מצטברת, היא עלולה לקדם עקה חמצונית, לפגוע במבנים תאיים ולעורר דלקת ומוות של תאי כבד.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד הצטברות נחושת פוגעת בכבד?",
+          "claim": "הפגיעה הכבדית עשויה להתבטא בכמה צורות:",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד הצטברות נחושת פוגעת בכבד?",
+          "claim": "- הצטברות שומן בכבד, העלולה להידמות למחלת כבד שומני מסיבות אחרות.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד הצטברות נחושת פוגעת בכבד?",
+          "claim": "במצב החריף עלול להתרחש גם פירוק מוגבר של תאי דם אדומים, המכונה המוליזה, עקב שחרור פתאומי של נחושת למחזור הדם.",
+          "source_urls": [
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "כאשר יכולת האחסון של הכבד מוצפת או שתאי כבד נפגעים, נחושת שאינה קשורה באופן תקין עלולה להשתחרר לדם ולשקוע ברקמות נוספות.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "בשל כך המחלה עשויה להתבטא בשילוב של הפרעות תנועה, דיבור, בליעה, קואורדינציה והתנהגות.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "לצד הפגיעה הנוירולוגית עלולים להופיע שינויים נפשיים והתנהגותיים, כגון ירידה בתפקוד בלימודים או בעבודה, תנודות במצב הרוח, עצבנות, דיכאון, חרדה, אימפולסיביות ושינויים באישיות.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "הנחיית AASLD הרב־תחומית למחלת וילסון מדגישה כי המחלה עשויה לערב מערכות שונות וכי ההערכה צריכה להתייחס לביטויים כבדיים, נוירולוגיים ופסיכיאטריים גם יחד.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "חומרת התסמינים אינה משקפת תמיד באופן ישיר את חומרת מחלת הכבד: אדם עשוי לסבול מתסמינים נוירולוגיים ניכרים גם כאשר ביטויי המחלה הכבדית פחות בולטים.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "כיצד הנחושת משפיעה על המוח ועל בריאות הנפש?",
+          "claim": "הטבעת אינה בהכרח פוגעת בראייה, אך נוכחותה יכולה לתמוך באבחנה, במיוחד אצל אנשים עם תסמינים נוירולוגיים.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת וילסון?",
+          "claim": "אין תסמין יחיד שמזהה את מחלת וילסון בוודאות.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת וילסון?",
+          "claim": "דוגמאות לכך הן מחלת כבד בגיל צעיר ללא גורם ברור, הפרעת תנועה חדשה לצד ממצאי כבד, או שינוי התנהגותי המלווה ברעד, נוקשות או ירידה בקואורדינציה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת וילסון?",
+          "claim": "מצבים שעשויים להצדיק בירור כוללים:",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "אילו סימנים צריכים לעורר חשד למחלת וילסון?",
+          "claim": "לפי הסקירה הקלינית של NCBI על מחלת וילסון, איתור שני שינויים פתוגניים ב־ATP7B יכול לבסס את האבחנה בהקשר המתאים, ובדיקת בני משפחה של אדם מאובחן חשובה משום שחלקם עשויים להיות בשלב שעדיין אינו מלווה בתסמינים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "אבחון מחלת וילסון הוא תהליך משולב.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "תוצאה חריגה בבדיקה אחת יכולה לתמוך בחשד, אך בדרך כלל אינה מספיקה לבדה.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "מנגד, תוצאה תקינה או גבולית בבדיקה יחידה אינה שוללת בהכרח את המחלה.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "הנחיית AASLD לאבחון ולניהול מחלת וילסון ממליצה לפרש את הממצאים הביוכימיים, הקליניים, הגנטיים וההדמייתיים יחד.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "**בדיקות נחושת בדם:** מדידת הנחושת הכוללת עלולה להיות מבלבלת.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "באי־ספיקת כבד חריפה הקשורה למחלה היא עשויה דווקא להיות גבוהה.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "**איסוף שתן במשך 24 שעות:** מדידת הפרשת הנחושת בשתן מסייעת להעריך את כמות הנחושת שאינה מטופלת כראוי בגוף.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "הבדיקה משמעותית במיוחד כאשר קיימים ביטויים נוירולוגיים, אך אינה יכולה לשמש לבדה לאישור או לשלילה.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "עם זאת, בדיקה גנטית שאינה מזהה שני שינויים חד־משמעיים אינה תמיד סוף הבירור, משום שלא כל שינוי גנטי מוכר או ניתן לזיהוי בכל שיטה.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "גם בדיקה זו דורשת פרשנות זהירה, בין היתר משום שפיזור הנחושת בכבד אינו תמיד אחיד.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "**הדמיית מוח:** אצל מטופלים עם תסמינים נוירולוגיים ניתן לבצע MRI כדי לחפש שינויים באזורים אופייניים ולשלול גורמים אחרים.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים את המחלה?",
+          "claim": "פירוט הבדיקות המקובלות מופיע גם בעמוד NIDDK העוסק באבחון מחלת וילסון.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801",
+            "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "ללא טיפול, הצטברות הנחושת נמשכת ועלולה לגרום לנזק מתקדם ולעיתים בלתי הפיך.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "לעומת זאת, אבחון לפני התפתחות נזק נרחב מאפשר להתחיל טיפול שמטרתו להפחית את עומס הנחושת, למנוע הצטברות נוספת ולשמר את תפקוד הכבד ומערכת העצבים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "הטיפול יכול לכלול תרופות הקושרות נחושת ומגבירות את הפרשתה, או אבץ המפחית את ספיגת הנחושת במעי, בהתאם למצב הקליני.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "אין להפסיק טיפול על דעת עצמם, גם כאשר אין תסמינים, משום שהצטברות הנחושת עלולה להתחדש.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "GeneReviews במאגר NCBI מציין כי התערבות רפואית למניעת הצטברות נחושת נדרשת גם אצל אנשים שאובחנו לפני הופעת תסמינים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "איתור אח או אחות הנושאים שני שינויים פתוגניים עשוי לאפשר התחלת טיפול עוד לפני שנגרם נזק קליני.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "מדוע אבחון מוקדם חשוב?",
+          "claim": "זהו אחד המצבים שבהם אבחון גנטי ומשפחתי עשוי לשנות באופן משמעותי את מהלך המחלה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1512/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הנחושת מצטברת תחילה בכבד ועלולה בהמשך לפגוע במוח, בעיניים ובמערכות נוספות.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "האבחון דורש שילוב בין ההיסטוריה הרפואית והמשפחתית, בדיקת צרולופלזמין, מדידות נחושת בדם ובשתן, בדיקת עיניים, בדיקה גנטית ולעיתים ביופסיית כבד או MRI מוח.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "מאחר שאין בדרך כלל בדיקה יחידה שמכריעה בכל מצב, יש לפרש את הממצאים כמכלול ובהתאם להנחיות המקצועיות הרב־תחומיות למחלת וילסון.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "זיהוי מוקדם חשוב במיוחד משום שטיפול מתאים עשוי לעצור את המשך הצטברות הנחושת ולהפחית את הסיכון לנזק מתקדם.",
+          "source_urls": [
+            "https://doi.org/10.1002/hep.32801"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK1512/",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1002/hep.32801",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis",
+          "host": "niddk.nih.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "e9cbf1726b48d42177a9cd687a488c874ef9056805076ec655cdf3f9e55271c1",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/מחלת-וילסון-כיצד-הצטברות-נחושת/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%9e%d7%95%d7%99%d7%90%d7%9e%d7%95%d7%99%d7%94-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%99%d7%a6%d7%a8%d7%95%d7%aa-%d7%a2%d7%95%d7%a8%d7%a7%d7%99/",
+          "anchor": "מחלת מויאמויה: כיצד היצרות עורקי המוח גורמת לשבץ בצעירים וכיצד מאבחנים אותה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/",
+          "anchor": "דלקת מוח אוטואימונית: מדוע היא עלולה להיראות כהפרעה פסיכיאטרית וכיצד מאבחנים אותה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": null,
+        "observed_query": "ד״ר גיא רופא",
+        "observed_at": "2026-12-17T11:07:38.465190"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc"
+}
