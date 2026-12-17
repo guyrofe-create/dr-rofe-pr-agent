@@ -1,0 +1,107 @@
+{
+  "draft": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",
+  "title": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא",
+  "status": "completed",
+  "published_at": "2026-12-17T13:44:35.977552+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.com",
+      "status": "published",
+      "target_id": "canonical_wix",
+      "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+      "detail": "idempotency_key=pub_c82e95608aa0e966043f94e34283e874814b5ae83b7f1cfcf3a6ea409212eaf2"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "verification_unavailable",
+      "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+      "detail": "HTTPError: 404 Client Error: Not Found for url: https://www.drguyrofe.com/post/%D7%A0%D7%99%D7%AA%D7%95%D7%97-%D7%9C%D7%A4%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%94-%D7%9C%D7%98%D7%A4%D7%9C-%D7%9C%D7%A2%D7%95%D7%9E%D7%AA-%D7%9C%D7%A4%D7%99-%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C-%D7%9B%D7%99%D7%"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-16-topic-82-run-49697020293-attempt-1-hero.png",
+      "detail": "openai_generated_text_free_visual"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.co.il",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
+  "search_target": {
+    "primary_query": "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי",
+    "secondary_queries": [
+      "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי ד״ר גיא רופא",
+      "ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "informational"
+  },
+  "canonical_url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}

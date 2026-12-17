@@ -4976,6 +4976,38 @@
       "published_at": "2026-12-07T23:44:53Z",
       "url": "https://guyrofe.blogspot.com/2026/12/blog-post.html",
       "provider_receipt": null
+    },
+    "pub_ec0f2376e9d2fac94328e9486a7e5c9c0236c999d9ced8bdb78b37b5648d6c0c": {
+      "version": 7,
+      "idempotency_key": "pub_ec0f2376e9d2fac94328e9486a7e5c9c0236c999d9ced8bdb78b37b5648d6c0c",
+      "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
+      "target_id": "canonical_wix__media__hero",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "da8be721d89dbab506a45c30e5987918b24aab58adb1d25b0179dec9afa0cd54",
+      "status": "published",
+      "started_at": "2026-12-17T13:44:30Z",
+      "published_at": "2026-12-17T13:44:33Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-16-topic-82-run-49697020293-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-16-topic-82-run-49697020293-attempt-1-hero",
+        "sha256": "ac4339fb34fd69746216337090f3058a5c95fa9af1fb8d7e739ca92eb9dfc68d",
+        "metadata_verified": true
+      }
+    },
+    "pub_c82e95608aa0e966043f94e34283e874814b5ae83b7f1cfcf3a6ea409212eaf2": {
+      "version": 7,
+      "idempotency_key": "pub_c82e95608aa0e966043f94e34283e874814b5ae83b7f1cfcf3a6ea409212eaf2",
+      "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "request_sha256": "a9fc98c90e36011227bb5426dd79f56aec3a844e3aa4c4fd3955728a52c141ae",
+      "status": "published",
+      "started_at": "2026-12-17T13:44:33Z",
+      "published_at": "2026-12-17T13:44:35Z",
+      "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+      "provider_receipt": null
     }
   }
 }

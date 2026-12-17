@@ -2005,6 +2005,16 @@
       "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
       "state": "expired",
       "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 3"
+    },
+    "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73:740f7545f1c0ccedeb3d8a104e177ef94b8be863c720e0b72ba3e52439b71b41": {
+      "sent_at": "2026-12-17T13:44:37.088519+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
+      "state": "success",
+      "subject": "אישור פרסום: ניתוח לפי כוונה לטפל לעומת לפי פרוטוקול: כיצד לפרש תוצאות של ניסוי קליני אקראי | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי"
+      ]
     }
   }
 }
