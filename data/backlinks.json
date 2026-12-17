@@ -1,17 +1,17 @@
 {
   "version": 2,
   "provider_status": "active_public_brand_serp_discovery",
-  "checked_at": "2026-12-14T21:18:46.299360",
+  "checked_at": "2026-12-17T11:07:53.366671",
   "previous": [],
   "current": [],
   "mentions": [
     {
-      "title": "הגניקולוג גיא רופא, הנאשם בעבירות מין במטופלת, תובע פעילה ...",
-      "source_url": "https://www.kan.org.il/content/kan-news/local/1112749/",
+      "title": "ההסתבכות החדשה של גיא רופא, הגניקולוג שנאשם בעבירות מין",
+      "source_url": "https://www.kan.org.il/content/kan-news/local/975391/",
       "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:41.657016",
+      "discovered_at": "2026-12-17T11:07:45.916861",
       "owned_links_found": []
     },
     {
@@ -20,8 +20,17 @@
       "source_host": "facebook.com",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:42.075399",
+      "discovered_at": "2026-12-17T11:07:46.665907",
       "owned_links_found": []
+    },
+    {
+      "title": "תבנית החלטה - גיא רופא (רופא) - בד\"מ 3/3/25",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rofe-16122025/he/files_disciplinary-action_other_rofe-16122025-d.pdf",
+      "source_host": "gov.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-17T11:07:47.162276",
+      "owned_link_check": "unavailable"
     },
     {
       "title": "ד״ר גיא רופא | תוכן רפואי, ספרים ופודקאסט",
@@ -29,16 +38,7 @@
       "source_host": "guyrofe.com",
       "registered_asset": true,
       "independent_source": false,
-      "discovered_at": "2026-12-14T21:18:42.377008"
-    },
-    {
-      "title": "בית המשפט דחה את ערעורו של גיא רופא והותיר על כנה את החלטת ...",
-      "source_url": "https://www.gov.il/he/pages/13102026-01",
-      "source_host": "gov.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:42.377026",
-      "owned_link_check": "unavailable"
+      "discovered_at": "2026-12-17T11:07:49.383745"
     },
     {
       "title": "ד\"ר גיא רופא",
@@ -46,34 +46,16 @@
       "source_host": "bgu.ac.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:42.447323",
+      "discovered_at": "2026-12-17T11:07:49.383767",
       "owned_links_found": []
     },
     {
-      "title": "גיא רופא, רופא נשים, נחקר בביצוע עבירות מין כלפי מטופלות שלו ...",
-      "source_url": "https://www.facebook.com/praklitut.gov.il/posts/%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A0%D7%A9%D7%99%D7%9D-%D7%A0%D7%97%D7%A7%D7%A8-%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9F-%D7%9B%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%95%D7%A4%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C%D7%95-%D7%95%D7%91%D7%94%D7%9E%D7%A9%D7%9A-%D7%A0%D7%90%D7%A9%D7%9D-%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%90/1151999710437194/",
-      "source_host": "facebook.com",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:43.035456",
-      "owned_links_found": []
-    },
-    {
-      "title": "ההסתבכות החדשה של גיא רופא, הגניקולוג שנאשם בעבירות מין",
-      "source_url": "https://www.kan.org.il/content/kan-news/local/975391/",
+      "title": "הגניקולוג גיא רופא, הנאשם בעבירות מין במטופלת, תובע פעילה ...",
+      "source_url": "https://www.kan.org.il/content/kan-news/local/1112749/",
       "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:43.421025",
-      "owned_links_found": []
-    },
-    {
-      "title": "ד\"ר גיא רופא - כל מה שמעניין וחשוב לדעת",
-      "source_url": "https://www.mako.co.il/Tagit/%D7%93%22%D7%A8+%D7%92%D7%99%D7%90+%D7%A8%D7%95%D7%A4%D7%90",
-      "source_host": "mako.co.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:43.805870",
+      "discovered_at": "2026-12-17T11:07:49.922596",
       "owned_links_found": []
     },
     {
@@ -82,7 +64,34 @@
       "source_host": "ynet.co.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-14T21:18:45.057103",
+      "discovered_at": "2026-12-17T11:07:50.284005",
+      "owned_links_found": []
+    },
+    {
+      "title": "גיא רופא, רופא נשים, נחקר בביצוע עבירות מין כלפי מטופלות שלו ...",
+      "source_url": "https://www.facebook.com/praklitut.gov.il/posts/%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A0%D7%A9%D7%99%D7%9D-%D7%A0%D7%97%D7%A7%D7%A8-%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9F-%D7%9B%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%95%D7%A4%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C%D7%95-%D7%95%D7%91%D7%94%D7%9E%D7%A9%D7%9A-%D7%A0%D7%90%D7%A9%D7%9D-%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%90/1151999710437194/",
+      "source_host": "facebook.com",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-17T11:07:51.711531",
+      "owned_links_found": []
+    },
+    {
+      "title": "בית המשפט דחה את ערעורו של גיא רופא והותיר על כנה את החלטת ...",
+      "source_url": "https://www.gov.il/he/pages/13102026-01",
+      "source_host": "gov.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-17T11:07:52.452398",
+      "owned_link_check": "unavailable"
+    },
+    {
+      "title": "התוכנית הבין-אוניברסיטאית ללימודי אפריקה | ד\"ר גיא רופא",
+      "source_url": "https://www.africanstudies.co.il/staff/%D7%93%D7%A8-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90/",
+      "source_host": "africanstudies.co.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-17T11:07:52.487946",
       "owned_links_found": []
     }
   ],
