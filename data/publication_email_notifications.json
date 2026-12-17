@@ -1984,6 +1984,27 @@
       "approval_id": "apr_88c43a3ad8e2e75376f267664bf7915faafcdb60a97ffb9d502ee8c738844a4e",
       "state": "expired",
       "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 1"
+    },
+    "expired:apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24:2026-12-15T04:06:54Z": {
+      "sent_at": "2026-12-17T06:32:52.182929+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_426befdc911edd0702c2f43a8f468505da024fe38cd781ef888660c102745d24",
+      "state": "expired",
+      "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 3"
+    },
+    "expired:apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef:2026-12-15T04:07:08Z": {
+      "sent_at": "2026-12-17T06:32:52.182929+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef",
+      "state": "expired",
+      "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 3"
+    },
+    "expired:apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73:2026-12-16T03:59:16Z": {
+      "sent_at": "2026-12-17T06:32:52.182929+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_6173acf3bd264bb02705cc423ce688ddd4ae5c686aa76ac798c95c29272a1e73",
+      "state": "expired",
+      "subject": "אישורי פרסום שפגו, מצב הפרסום טעון בדיקה: 3"
     }
   }
 }
