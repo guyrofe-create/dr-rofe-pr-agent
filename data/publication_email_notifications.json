@@ -2038,6 +2038,29 @@
         "https://www.facebook.com/122220729560942441",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDo4dW1EYm9INF9yZE0yM0tqaDJzaTFB"
       ]
+    },
+    "expired:apr_af65d37aca60ea5f510fcf51a85748ff737a8433cac947ca990737bb77634044:2026-08-11T07:27:03Z": {
+      "recorded_at": "2026-12-17T22:32:35.911148+00:00",
+      "approval_id": "apr_af65d37aca60ea5f510fcf51a85748ff737a8433cac947ca990737bb77634044",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-11-topic-04-run-31467572739-attempt-1.md",
+      "published_approval_id": "apr_af65d37aca60ea5f510fcf51a85748ff737a8433cac947ca990737bb77634044",
+      "campaign_result": "content_drafts/campaigns/2026-08-11-topic-04-run-31467572739-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-11-topic-04-run-31467572739-attempt-1"
+      ]
+    },
+    "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef:5da231c3945d9162b17fa49aa7a440ffc320c1f6df06816174862cdbd2b010a7": {
+      "sent_at": "2026-12-17T22:33:33.258407+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef",
+      "state": "partial",
+      "subject": "הפרסום הושלם עם תקלות: תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+        "https://www.facebook.com/122220766352942441",
+        "https://guyrofe.blogspot.com/2026/12/blog-post_17.html"
+      ]
     }
   }
 }

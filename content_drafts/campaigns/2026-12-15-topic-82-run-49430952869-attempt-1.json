@@ -1,0 +1,116 @@
+{
+  "draft": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+  "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא",
+  "status": "completed_with_errors",
+  "published_at": "2026-12-17T22:33:31.085839+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.co.il",
+      "status": "published",
+      "target_id": "canonical_wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+      "detail": "idempotency_key=pub_a5ff2724dfd7f3d490b523d347c23dc0eb5d71784216f143703112fbb29b0c85"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "verified",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+      "detail": "title, canonical, description, entity schema and internal links verified"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-15-topic-82-run-49430952869-attempt-1-hero.png",
+      "detail": "openai_generated_text_free_visual"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "published",
+      "target_id": "facebook_page",
+      "url": "https://www.facebook.com/122220766352942441",
+      "detail": "idempotency_key=pub_37ef42a4458643d0a2e42dc0d3699dc409e3592e96e19bcb56d2aa8c209f3d18"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "failed",
+      "target_id": "linkedin_member",
+      "detail": "HTTPError: 401 Client Error: Unauthorized for url: https://api.linkedin.com/v2/userinfo"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "published",
+      "target_id": "blogger_blog",
+      "url": "https://guyrofe.blogspot.com/2026/12/blog-post_17.html",
+      "detail": "idempotency_key=pub_1f220dbaf1a4a70a906255e4d424cf12267e77a9313b69e0ea21bfd68c055827"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef",
+  "search_target": {
+    "primary_query": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות",
+    "secondary_queries": [
+      "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+      "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות ד״ר גיא רופא",
+      "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "news_analysis"
+  },
+  "canonical_url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}

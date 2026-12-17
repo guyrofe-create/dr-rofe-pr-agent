@@ -4299,7 +4299,7 @@
       "topic": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
       "normalized_topic": "תסמונת ההקאות המחזוריות כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
       "first_seen_at": "2026-12-15T00:39:12.571759+00:00",
-      "last_seen_at": "2026-12-15T00:44:08Z",
+      "last_seen_at": "2026-12-17T22:33:31.085839+00:00",
       "titles": [
         "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות | ד״ר גיא רופא"
       ],
@@ -4334,6 +4334,20 @@
           "stream": "health_news",
           "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
           "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-17T22:33:31.085839+00:00",
+          "source": "campaign",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+          "approval_id": "apr_0846adb9cd6677220f9c7c0953358cf743606bc505cd39b3f55db7815ef5a0ef",
+          "campaign_status": "completed_with_errors",
+          "urls": [
+            "https://guyrofe.blogspot.com/2026/12/blog-post_17.html",
+            "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+            "https://www.facebook.com/122220766352942441"
+          ]
         }
       ]
     },
