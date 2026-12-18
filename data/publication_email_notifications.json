@@ -2061,6 +2061,31 @@
         "https://www.facebook.com/122220766352942441",
         "https://guyrofe.blogspot.com/2026/12/blog-post_17.html"
       ]
+    },
+    "expired:apr_e997cde484c028b7c652c52b61b8bacdc1819cb6ca4f92f7b603ff715540f5b6:2026-08-12T08:02:31Z": {
+      "recorded_at": "2026-12-18T01:43:52.997346+00:00",
+      "approval_id": "apr_e997cde484c028b7c652c52b61b8bacdc1819cb6ca4f92f7b603ff715540f5b6",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-12-topic-07-run-31573715687-attempt-1.md",
+      "published_approval_id": "apr_e997cde484c028b7c652c52b61b8bacdc1819cb6ca4f92f7b603ff715540f5b6",
+      "campaign_result": "content_drafts/campaigns/2026-08-12-topic-07-run-31573715687-attempt-1.json",
+      "urls": [
+        "https://guyrofe.com/guy-rofe-pilot-2026-08-12-topic-07-run-31573715687-attempt-1/",
+        "https://www.facebook.com/122198994536942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7493228918792056832/",
+        "https://guyrofe.blogspot.com/2026/08/blog-post_12.html",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEPGooPKYy5m8dQ"
+      ]
+    },
+    "apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc:349538edbfdd88e9ec70e39b81ce900664ae5a3eb64f16164afa6ec4414256e9": {
+      "sent_at": "2026-12-18T01:44:46.649765+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc",
+      "state": "partial",
+      "subject": "הפרסום הושלם עם תקלות: מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%95%d7%99%d7%9c%d7%a1%d7%95%d7%9f-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%a6%d7%98%d7%91%d7%a8%d7%95%d7%aa-%d7%a0%d7%97%d7%95%d7%a9%d7%aa/"
+      ]
     }
   }
 }

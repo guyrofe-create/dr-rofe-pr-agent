@@ -1,0 +1,109 @@
+{
+  "draft": "content_drafts/2026-12-17-topic-82-run-50052485844-attempt-1.md",
+  "title": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה | ד״ר גיא רופא",
+  "status": "completed_with_errors",
+  "published_at": "2026-12-18T01:44:45.651092+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.co.il",
+      "status": "published",
+      "target_id": "canonical_wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%95%d7%99%d7%9c%d7%a1%d7%95%d7%9f-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%a6%d7%98%d7%91%d7%a8%d7%95%d7%aa-%d7%a0%d7%97%d7%95%d7%a9%d7%aa/",
+      "detail": "idempotency_key=pub_94cef63cc54ccb8392b8ded6797bd280882aa3cb4113114544bac17624b42a14"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "verified",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%95%d7%99%d7%9c%d7%a1%d7%95%d7%9f-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%a6%d7%98%d7%91%d7%a8%d7%95%d7%aa-%d7%a0%d7%97%d7%95%d7%a9%d7%aa/",
+      "detail": "title, canonical, description, entity schema and internal links verified"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-17-topic-82-run-50052485844-attempt-1-hero.png",
+      "detail": "openai_generated_text_free_visual"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "failed",
+      "target_id": "google_business_profile",
+      "detail": "RuntimeError: Google Business post is PROCESSING, not LIVE; publication cannot be claimed and reconciliation is required"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_f0319a1fbd2d99f712e54a75e3138532dffcc513b666dd7cf9472f37c97a1abc",
+  "search_target": {
+    "primary_query": "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה",
+    "secondary_queries": [
+      "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה ד״ר גיא רופא",
+      "מחלת וילסון: כיצד הצטברות נחושת פוגעת בכבד ובמוח וכיצד מאבחנים אותה גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "news_analysis"
+  },
+  "canonical_url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%95%d7%99%d7%9c%d7%a1%d7%95%d7%9f-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%a6%d7%98%d7%91%d7%a8%d7%95%d7%aa-%d7%a0%d7%97%d7%95%d7%a9%d7%aa/",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}
