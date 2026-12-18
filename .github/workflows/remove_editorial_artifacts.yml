@@ -40,7 +40,7 @@ concurrency:
 jobs:
   cleanup:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v7
 
@@ -73,7 +73,7 @@ jobs:
           if [[ "${APPLY}" == "true" ]]; then
             args+=(--apply --confirm "${CONFIRM}")
           fi
-          python scripts/remove_editorial_artifacts.py "${args[@]}"
+          python -u scripts/remove_editorial_artifacts.py "${args[@]}"
 
       - name: Keep the report and the backups
         if: always()

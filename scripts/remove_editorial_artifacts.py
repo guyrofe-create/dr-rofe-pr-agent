@@ -329,6 +329,8 @@ def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
         except Exception as exc:  # report every article, keep going
             entry["error"] = f"{type(exc).__name__}: {exc}"[:500]
         report["articles"].append(entry)
+        state = "error" if entry.get("error") else "applied" if entry.get("applied") else "ready" if entry.get("ready") else "not ready"
+        print(f"[{index + 1}/{len(articles)}] {state}: {article['slug']}", flush=True)
     report["completed_at"] = utc_now()
     report["summary"] = {
         "articles": len(report["articles"]),
