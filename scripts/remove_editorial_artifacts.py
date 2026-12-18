@@ -33,6 +33,13 @@ MANIFEST_PATH = PROJECT_ROOT / "config" / "editorial_artifact_cleanup.json"
 BUSINESS_PROFILE_PATH = PROJECT_ROOT / "data" / "business_profile.json"
 WIX_API_ROOT = "https://www.wixapis.com"
 SITE_KEYS = ("DRGUYROFE_CO_IL", "DRGUYROFE_COM", "GUYROFE_COM")
+# Same headers the publisher uses; the host's firewall rejects the default
+# python-requests client with a non-JSON page.
+WORDPRESS_HEADERS = {
+    "Accept": "application/json",
+    "Cache-Control": "no-cache",
+    "User-Agent": "ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)",
+}
 
 
 def confirmation_phrase(site_key: str) -> str:
@@ -108,26 +115,58 @@ def plan_is_clean(results: list[dict]) -> bool:
 # ----------------------------------------------------------------- WordPress
 
 class WordPressSite:
+    """WordPress REST client.
+
+    The hosts' firewalls sometimes challenge the pretty /wp-json/ route for a
+    runner IP, or throttle bursts, with a non-JSON page. Every call therefore
+    tries the equivalent rest_route entry points too, and waits between tries.
+    """
+
+    ROUTES = ("pretty", "root_rest_route", "index_rest_route")
+
     def __init__(self, site: dict, session=requests):
         user = os.environ.get(site["user_env"], "").strip()
         password = os.environ.get(site["app_password_env"], "").strip()
         if not user or not password:
             raise RuntimeError(f"WordPress credentials for {site['key']} are not configured")
         self.auth = (user, password)
-        self.endpoint = site["base_url"].rstrip("/") + "/wp-json/wp/v2/posts"
+        self.root = site["base_url"].rstrip("/")
+        self.endpoint = self.root + "/wp-json/wp/v2/posts"
         self.session = session
+        self.retry_wait = 10
+
+    def _target(self, route: str, path: str, params: dict) -> tuple[str, dict]:
+        if route == "pretty":
+            return f"{self.root}/wp-json{path}", params
+        base = f"{self.root}/" if route == "root_rest_route" else f"{self.root}/index.php"
+        return base, {"rest_route": path, **params}
+
+    def _call(self, method: str, path: str, *, params: dict | None = None, payload=None, timeout=30):
+        last_error = None
+        for attempt in range(6):
+            route = self.ROUTES[attempt % len(self.ROUTES)]
+            url, query = self._target(route, path, dict(params or {}))
+            kwargs = {"params": query, "auth": self.auth, "headers": WORDPRESS_HEADERS, "timeout": timeout}
+            if payload is not None:
+                kwargs["json"] = payload
+            response = getattr(self.session, method)(url, **kwargs)
+            status = getattr(response, "status_code", 200)
+            if status in (429, 502, 503, 504):
+                last_error = f"HTTP {status} on {route}"
+            else:
+                response.raise_for_status()
+                try:
+                    return response.json()
+                except ValueError:
+                    last_error = f"non-JSON answer on {route}"
+            if attempt < 5:
+                time.sleep(self.retry_wait * (attempt // len(self.ROUTES) + 1))
+        raise RuntimeError(f"WordPress API unavailable after retries ({last_error})")
 
     def get(self, slug: str) -> dict:
-        response = self.session.get(
-            self.endpoint,
-            params={"slug": slug, "context": "edit", "status": "publish"},
-            auth=self.auth,
-            timeout=30,
-        )
-        response.raise_for_status()
-        posts = response.json()
-        if len(posts) != 1:
-            raise RuntimeError(f"Expected one published post for slug, found {len(posts)}")
+        posts = self._call("get", "/wp/v2/posts", params={"slug": slug, "context": "edit", "status": "publish"})
+        if not isinstance(posts, list) or len(posts) != 1:
+            raise RuntimeError(f"Expected one published post for slug, found {len(posts) if isinstance(posts, list) else 0}")
         return posts[0]
 
     @staticmethod
@@ -139,13 +178,9 @@ class WordPressSite:
         return tidy_html(updated), results
 
     def write(self, post: dict, updated: str) -> None:
-        response = self.session.post(
-            f"{self.endpoint}/{post['id']}",
-            json={"content": updated},
-            auth=self.auth,
-            timeout=45,
-        )
-        response.raise_for_status()
+        result = self._call("post", f"/wp/v2/posts/{post['id']}", payload={"content": updated}, timeout=45)
+        if not isinstance(result, dict) or result.get("id") != post["id"]:
+            raise RuntimeError("WordPress did not confirm the update")
 
 
 # ----------------------------------------------------------------------- Wix
@@ -252,7 +287,7 @@ def _plain(body) -> str:
 # ------------------------------------------------------------------- runner
 
 def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
-        manifest: dict | None = None, client=None) -> dict:
+        manifest: dict | None = None, client=None, pause: float = 0) -> dict:
     manifest = manifest or load_manifest()
     articles = [a for a in manifest["articles"] if a["site_key"] == site_key]
     if only_slug:
@@ -264,7 +299,9 @@ def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
         client = WixSite(site) if site.get("platform") == "wix" else WordPressSite(site)
     receipts_dir.mkdir(parents=True, exist_ok=True)
     report = {"site_key": site_key, "mode": "apply" if apply else "check", "started_at": utc_now(), "articles": []}
-    for article in articles:
+    for index, article in enumerate(articles):
+        if index and pause:
+            time.sleep(pause)
         entry = {"url": article["url"], "slug": article["slug"]}
         try:
             post = client.get(article["slug"])
@@ -292,6 +329,8 @@ def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
         except Exception as exc:  # report every article, keep going
             entry["error"] = f"{type(exc).__name__}: {exc}"[:500]
         report["articles"].append(entry)
+        state = "error" if entry.get("error") else "applied" if entry.get("applied") else "ready" if entry.get("ready") else "not ready"
+        print(f"[{index + 1}/{len(articles)}] {state}: {article['slug']}", flush=True)
     report["completed_at"] = utc_now()
     report["summary"] = {
         "articles": len(report["articles"]),
@@ -317,7 +356,7 @@ def main() -> int:
     args = parser.parse_args()
     if args.apply and args.confirm != confirmation_phrase(args.site):
         raise PermissionError(f"Applying needs the exact confirmation {confirmation_phrase(args.site)}")
-    report = run(args.site, apply=args.apply, receipts_dir=args.receipts, only_slug=args.only_slug)
+    report = run(args.site, apply=args.apply, receipts_dir=args.receipts, only_slug=args.only_slug, pause=3)
     print(json.dumps(report["summary"], ensure_ascii=False, indent=2))
     for article in report["articles"]:
         state = "error" if article.get("error") else "applied" if article.get("applied") else (

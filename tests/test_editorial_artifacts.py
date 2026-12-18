@@ -144,3 +144,38 @@ class WixTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WordPressRouteFallbackTests(unittest.TestCase):
+    def test_non_json_answer_falls_back_to_rest_route(self):
+        class Resp:
+            def __init__(self, status, body):
+                self.status_code, self._body = status, body
+
+            def raise_for_status(self):
+                if self.status_code >= 400:
+                    raise RuntimeError(self.status_code)
+
+            def json(self):
+                if self._body is None:
+                    raise ValueError("not json")
+                return self._body
+
+        calls = []
+
+        class Session:
+            def get(self, url, **kwargs):
+                calls.append((url, kwargs["params"]))
+                return Resp(200, None) if len(calls) == 1 else Resp(200, [{"id": 7}])
+
+        import os
+        os.environ["WP_TEST_USER"], os.environ["WP_TEST_PASS"] = "u", "p"
+        site = cleanup.WordPressSite(
+            {"key": "T", "user_env": "WP_TEST_USER", "app_password_env": "WP_TEST_PASS", "base_url": "https://example.org"},
+            session=Session(),
+        )
+        site.retry_wait = 0
+        self.assertEqual(site.get("abc")["id"], 7)
+        self.assertEqual(calls[0][0], "https://example.org/wp-json/wp/v2/posts")
+        self.assertEqual(calls[1][0], "https://example.org/")
+        self.assertEqual(calls[1][1]["rest_route"], "/wp/v2/posts")
