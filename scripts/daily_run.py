@@ -30,6 +30,10 @@ try:
         apply_article_contract,
         audit_article_entity_contract,
     )
+    from scripts.editorial_artifacts import (
+        find_editorial_artifacts,
+        strip_editorial_artifacts,
+    )
     from scripts.publication_policy import (
         CTA_PROMPT,
         REPUTATION_KNOWLEDGE_PROMPT,
@@ -44,6 +48,10 @@ except ModuleNotFoundError:
     from reputation_core.entity_contract import (
         apply_article_contract,
         audit_article_entity_contract,
+    )
+    from editorial_artifacts import (
+        find_editorial_artifacts,
+        strip_editorial_artifacts,
     )
     from publication_policy import (
         CTA_PROMPT,
@@ -575,7 +583,7 @@ def generate_article(
     client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
     content_kind = "מאמר רפואי מקצועי" if CONTENT_PLAN.get("medical_content") else "מאמר מקצועי"
     medical_rules = (
-        "- כל טענה רפואית מחייבת בדיקת רופא לפני פרסום\n"
+        "- כל טענה רפואית חייבת להישען על מקור רפואי סמכותי\n"
         '- הוסף בסוף סעיף "מקורות" ובו לפחות שני קישורים ישירים למקורות '
         "רפואיים מוסדיים רשמיים שעליהם מבוסס המאמר\n"
         "- מקורות מותרים בלבד: WHO, רשויות בריאות ממשלתיות, NIH/NCBI, "
@@ -586,9 +594,9 @@ def generate_article(
         "אתרי מרפאות מסחריות, אתרי תוכן שיווקי או מקור שאינו ברשימה "
         "המאושרת"
         if CONTENT_PLAN.get("medical_content")
-        else "- כל טענה מהותית מחייבת מקור סמכותי וביקורת אנושית לפני פרסום"
+        else "- כל טענה מהותית חייבת להישען על מקור סמכותי"
     )
-    base_prompt = f"""כתוב טיוטת {content_kind} בשפת {CONTENT_PLAN.get('language', 'he')} עבור {CLIENT_FACTS['primary_name']}.
+    base_prompt = f"""כתוב {content_kind} מוגמר ומוכן לפרסום בשפת {CONTENT_PLAN.get('language', 'he')} עבור {CLIENT_FACTS['primary_name']}.
 התפקיד הנוכחי המאושר: {CLIENT_FACTS['current_role']}.
 
 נושא: {topic}
@@ -625,10 +633,13 @@ def generate_article(
 - אין לייחס ל{CLIENT_FACTS['primary_name']} אמירות, הדגשות או המלצות אישיות שלא סופקו
 {medical_rules}
 {editorial_context or ""}
+- המאמר יוצג לקוראים כמו שהוא: אין לכתוב בו הערות עריכה או תהליך, ואין
+  להזכיר טיוטה, ביקורת לפני פרסום, נוסח המיועד לפרסום או בדיקה שעוד נדרשת;
+  הבהרה שהמידע כללי ואינו מחליף ייעוץ רפואי אישי מותרת
 - פורמט: Markdown
 - אין לעטוף את התשובה בבלוק קוד ואין לכתוב את המילה markdown
 
-החזר רק את הטיוטה."""
+החזר רק את המאמר."""
     if required_urls:
         required_links = "\n".join(f"- {url}" for url in sorted(required_urls))
         base_prompt += (
@@ -656,11 +667,18 @@ def generate_article(
             CLIENT_PROFILE,
         )
         content = synchronize_inline_sources(content)
+        content = strip_editorial_artifacts(content)
         if not content:
             last_error = "הוחזרה תשובה ריקה"
             continue
         previous_content = content
         try:
+            leftover = find_editorial_artifacts(content)
+            if leftover:
+                raise ValueError(
+                    "המאמר כולל הערות עריכה שאסור שיופיעו בפרסום: "
+                    + " | ".join(leftover[:3])
+                )
             title, word_count = validate_generated_article(
                 content,
                 allowed_external_urls=allowed_external_urls,

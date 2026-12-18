@@ -1,0 +1,1292 @@
+{
+  "description": "Exact sentence edits that remove editorial and review notes from published articles. Each old sentence must appear exactly once in the live article.",
+  "generated_from": "content_drafts (as published)",
+  "articles": [
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-07-27-topic-05/",
+      "slug": "guy-rofe-pilot-2026-07-27-topic-05",
+      "published": "2026-07-27",
+      "source_draft": "content_drafts/2026-07-27-topic-05.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית וכל נוסח המיועד לפרסום מחייבים ביקורת אנושית ובדיקת רופא לפני הפרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-07-27-topic-06-run-30255219272-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-07-27-topic-06-run-30255219272-attempt-1",
+      "published": "2026-07-27",
+      "source_draft": "content_drafts/2026-07-27-topic-06-run-30255219272-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא מיועד להשכלה כללית, אינו מחליף אבחון פרטני, ומחייב בדיקה מקצועית וביקורת אנושית לפני פרסום או שימוש רפואי.",
+          "new": "הוא מיועד להשכלה כללית, אינו מחליף אבחון פרטני."
+        },
+        {
+          "old": "טיוטה זו נועדה למידע כללי בלבד.",
+          "new": "מאמר זה נועד למידע כללי בלבד."
+        },
+        {
+          "old": "כל טענה רפואית והנחיה מעשית בה מחייבות בדיקת רופא וביקורת אנושית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-07-28-topic-03-run-30347171093-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-07-28-topic-03-run-30347171093-attempt-1",
+      "published": "2026-07-28",
+      "source_draft": "content_drafts/2026-07-28-topic-03-run-30347171093-attempt-1.md",
+      "edits": [
+        {
+          "old": "הטיוטה מחייבת ביקורת אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-04-topic-01-run-30892576802-attempt-1",
+      "slug": "guy-rofe-pilot-2026-08-04-topic-01-run-30892576802-attempt-1",
+      "published": "2026-08-04",
+      "source_draft": "content_drafts/2026-08-04-topic-01-run-30892576802-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנחיה מעשית בטיוטה מחייבות ביקורת אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-03-topic-90-run-30802565966-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-03-topic-90-run-30802565966-attempt-1",
+      "published": "2026-08-04",
+      "source_draft": "content_drafts/2026-08-03-topic-90-run-30802565966-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו תחליף לאבחון, טיפול או ייעוץ רפואי, וכל הטענות הרפואיות בו מחייבות ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "הוא אינו תחליף לאבחון, טיפול או ייעוץ רפואי."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-04-topic-90-run-30892576802-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-04-topic-90-run-30892576802-attempt-1",
+      "published": "2026-08-04",
+      "source_draft": "content_drafts/2026-08-04-topic-90-run-30892576802-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה אבחנה, הנחיה רפואית או המלצה אישית, וכל טענה רפואית בו מחייבת ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה אבחנה, הנחיה רפואית או המלצה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-05-topic-02-run-30989560897-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-05-topic-02-run-30989560897-attempt-1",
+      "published": "2026-08-05",
+      "source_draft": "content_drafts/2026-08-05-topic-02-run-30989560897-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מיועד לאבחון, לטיפול או לקבלת החלטה אישית, וכל טענה רפואית ונוסח סופי מחייבים בדיקה אנושית ורפואית לפני פרסום.",
+          "new": "הוא אינו מיועד לאבחון, לטיפול או לקבלת החלטה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1",
+      "published": "2026-08-05",
+      "source_draft": "content_drafts/2026-08-05-topic-90-run-30989560897-attempt-1.md",
+      "edits": [
+        {
+          "old": "תוכן זה נועד למידע כללי בלבד, אינו מהווה ייעוץ רפואי או תחליף להערכה מקצועית, וכל טענה רפואית בו מחייבת ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "תוכן זה נועד למידע כללי בלבד, אינו מהווה ייעוץ רפואי או תחליף להערכה מקצועית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1",
+      "published": "2026-08-06",
+      "source_draft": "content_drafts/2026-08-06-topic-90-run-31085434851-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני, וכל הטענות הרפואיות בו מחייבות ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-09-topic-06-run-31299936904-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-09-topic-06-run-31299936904-attempt-1",
+      "published": "2026-08-09",
+      "source_draft": "content_drafts/2026-08-09-topic-06-run-31299936904-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנחיה מעשית בטיוטה מחייבות ביקורת של רופא או רופאה לפני פרסום.",
+          "new": ""
+        },
+        {
+          "old": "המאמר מספק מידע כללי בלבד ומחייב ביקורת רפואית אנושית לפני פרסום.",
+          "new": "המאמר מספק מידע כללי בלבד."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-09-topic-90-run-31299936904-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-09-topic-90-run-31299936904-attempt-1",
+      "published": "2026-08-09",
+      "source_draft": "content_drafts/2026-08-09-topic-90-run-31299936904-attempt-1.md",
+      "edits": [
+        {
+          "old": "הטיוטה מספקת מידע רפואי כללי בלבד ומחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1",
+      "published": "2026-08-10",
+      "source_draft": "content_drafts/2026-08-10-topic-90-run-31366723350-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנוסח המלא מחייבים ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-11-topic-04-run-31467572739-attempt-1",
+      "slug": "guy-rofe-pilot-2026-08-11-topic-04-run-31467572739-attempt-1",
+      "published": "2026-08-11",
+      "source_draft": "content_drafts/2026-08-11-topic-04-run-31467572739-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל הטענות הרפואיות וההנחיות הטיפוליות בטיוטה מחייבות ביקורת אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-11-topic-90-run-31467572739-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-11-topic-90-run-31467572739-attempt-1",
+      "published": "2026-08-11",
+      "source_draft": "content_drafts/2026-08-11-topic-90-run-31467572739-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ, אבחון או המלצה טיפולית, ומחייב ביקורת של רופא או רופאת שבץ לפני פרסום.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ, אבחון או המלצה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-12-topic-07-run-31573715687-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-12-topic-07-run-31573715687-attempt-1",
+      "published": "2026-08-12",
+      "source_draft": "content_drafts/2026-08-12-topic-07-run-31573715687-attempt-1.md",
+      "edits": [
+        {
+          "old": "לפני פרסום יש להעביר כל טענה רפואית לביקורת אנושית של רופא או איש מקצוע מוסמך בתחום הרלוונטי.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-12-topic-90-run-31573715687-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-12-topic-90-run-31573715687-attempt-1",
+      "published": "2026-08-12",
+      "source_draft": "content_drafts/2026-08-12-topic-90-run-31573715687-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו תחליף להנחיה רפואית אישית, וכל טענה רפואית בטיוטה מחייבת ביקורת ואישור של רופא או גורם מקצועי מוסמך לפני הפרסום.",
+          "new": "הוא אינו תחליף להנחיה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1",
+      "published": "2026-08-13",
+      "source_draft": "content_drafts/2026-08-13-topic-90-run-31677663608-attempt-1.md",
+      "edits": [
+        {
+          "old": "תוכן זה נועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת של רופא מוסמך לפני פרסום או שימוש רפואי.",
+          "new": "תוכן זה נועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-16-topic-03-run-31931866214-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-16-topic-03-run-31931866214-attempt-1",
+      "published": "2026-08-16",
+      "source_draft": "content_drafts/2026-08-16-topic-03-run-31931866214-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה זו מחייבת בדיקה מקצועית ואנושית לפני פרסום.",
+          "new": ""
+        },
+        {
+          "old": "מאמר זה נועד למסירת מידע רפואי כללי בלבד ומחייב ביקורת אנושית ומקצועית לפני פרסום.",
+          "new": "מאמר זה נועד למסירת מידע רפואי כללי בלבד."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1",
+      "published": "2026-08-16",
+      "source_draft": "content_drafts/2026-08-16-topic-90-run-31931866214-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית ומחייב ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1",
+      "published": "2026-08-17",
+      "source_draft": "content_drafts/2026-08-17-topic-90-run-32003423255-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת ביקורת אנושית ובדיקת רופא מוסמך לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-18-topic-90-run-32107966329-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-18-topic-90-run-32107966329-attempt-1",
+      "published": "2026-08-18",
+      "source_draft": "content_drafts/2026-08-18-topic-90-run-32107966329-attempt-1.md",
+      "edits": [
+        {
+          "old": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-19-topic-05-run-32224474606-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-19-topic-05-run-32224474606-attempt-1",
+      "published": "2026-08-19",
+      "source_draft": "content_drafts/2026-08-19-topic-05-run-32224474606-attempt-1.md",
+      "edits": [
+        {
+          "old": "מאמר זה מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה אישית, ומחייב בדיקה וביקורת של רופא או גורם רפואי מוסמך לפני פרסום או הסתמכות מעשית.",
+          "new": "מאמר זה מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-19-topic-90-run-32224474606-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-19-topic-90-run-32224474606-attempt-1",
+      "published": "2026-08-19",
+      "source_draft": "content_drafts/2026-08-19-topic-90-run-32224474606-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-20-topic-90-run-32340734702-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-20-topic-90-run-32340734702-attempt-1",
+      "published": "2026-08-20",
+      "source_draft": "content_drafts/2026-08-20-topic-90-run-32340734702-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-23-topic-01-run-32623454483-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-23-topic-01-run-32623454483-attempt-1",
+      "published": "2026-08-23",
+      "source_draft": "content_drafts/2026-08-23-topic-01-run-32623454483-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מחליף אבחון, ייעוץ או הנחיה רפואית אישית, וכל טענה רפואית בטיוטה מחייבת בדיקת רופא וביקורת מקצועית לפני פרסום.",
+          "new": "הוא אינו מחליף אבחון, ייעוץ או הנחיה רפואית אישית."
+        },
+        {
+          "old": "הטיוטה נועדה למידע כללי בלבד ומחייבת ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המאמר נועד למידע כללי בלבד."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-23-topic-90-run-32623454483-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-23-topic-90-run-32623454483-attempt-1",
+      "published": "2026-08-23",
+      "source_draft": "content_drafts/2026-08-23-topic-90-run-32623454483-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל הטענות הרפואיות בטיוטה מחייבות ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-24-topic-90-run-32699319798-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-24-topic-90-run-32699319798-attempt-1",
+      "published": "2026-08-24",
+      "source_draft": "content_drafts/2026-08-24-topic-90-run-32699319798-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה ייעוץ רפואי ומחייב ביקורת רפואית אנושית לפני פרסום.",
+          "new": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה ייעוץ רפואי."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-25-topic-02-run-32818216514-attempt-1",
+      "slug": "guy-rofe-pilot-2026-08-25-topic-02-run-32818216514-attempt-1",
+      "published": "2026-08-25",
+      "source_draft": "content_drafts/2026-08-25-topic-02-run-32818216514-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית, ומחייב בדיקה וביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-26-topic-90-run-32939634105-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-26-topic-90-run-32939634105-attempt-1",
+      "published": "2026-08-26",
+      "source_draft": "content_drafts/2026-08-26-topic-90-run-32939634105-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והטיוטה בכללותה מחייבות ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-27-topic-90-run-33097962490-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-27-topic-90-run-33097962490-attempt-1",
+      "published": "2026-08-27",
+      "source_draft": "content_drafts/2026-08-27-topic-90-run-33097962490-attempt-1.md",
+      "edits": [
+        {
+          "old": "נוסף על כך, בעת הכנת הטיוטה לא אותר מאמר ראשוני מלא שעבר ביקורת עמיתים ובו מכלול תוצאות הליבה של הניסוי.",
+          "new": "נוסף על כך, נכון לכתיבת המאמר לא אותר מאמר ראשוני מלא שעבר ביקורת עמיתים ובו מכלול תוצאות הליבה של הניסוי."
+        },
+        {
+          "old": "המאמר מספק מידע רפואי כללי בלבד, אינו תחליף לאבחון או לייעוץ רפואי, ומחייב ביקורת רפואית אנושית לפני פרסום.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד, אינו תחליף לאבחון או לייעוץ רפואי."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%94%d7%a4%d7%95%d7%9c%d7%99%d7%a6%d7%99%d7%a1%d7%98%d7%99%d7%95%d7%aa/",
+      "slug": "תסמונת-השחלות-הפוליציסטיות",
+      "published": "2026-08-30",
+      "source_draft": "content_drafts/2026-08-30-topic-04-run-33308645627-attempt-1.md",
+      "edits": [
+        {
+          "old": "תסמינים המזוהים עם PCOS יכולים להופיע גם במצבים רפואיים אחרים, ולכן כל טענה רפואית וכל גרסה המיועדת לפרסום מחייבות ביקורת אנושית ובדיקת רופא או רופאה.",
+          "new": "תסמינים המזוהים עם PCOS יכולים להופיע גם במצבים רפואיים אחרים."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%94%d7%9e%d7%97%d7%a7%d7%a8-%d7%a9%d7%92%d7%99%d7%9c%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-המחקר-שגילה",
+      "published": "2026-08-30",
+      "source_draft": "content_drafts/2026-08-30-topic-90-run-33308645627-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מספק מידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": "המאמר מספק מידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%97%d7%99%d7%99%d7%93%d7%a7-%d7%9c%d7%99%d7%a1%d7%98%d7%a8%d7%99%d7%94-%d7%91%d7%a7%d7%9e%d7%9e%d7%91%d7%a8-%d7%a9%d7%9c-%d7%92%d7%93-%d7%9e%d7%94-%d7%97%d7%a9%d7%95%d7%91/",
+      "slug": "חיידק-ליסטריה-בקממבר-של-גד-מה-חשוב",
+      "published": "2026-08-31",
+      "source_draft": "content_drafts/2026-08-31-topic-90-run-33393591514-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי, אינו מחליף אבחון או הנחיה רפואית אישית, ומחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי, אינו מחליף אבחון או הנחיה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/איך-להעריך-מידע-רפואי-ברשת-ולזהות-מקור-אמין",
+      "slug": "איך-להעריך-מידע-רפואי-ברשת-ולזהות-מקור-אמין",
+      "published": "2026-09-01",
+      "source_draft": "content_drafts/2026-09-01-topic-07-run-33501045144-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת בדיקה אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%9e%d7%99%d7%95%d7%9e%d7%95%d7%aa-%d7%91%d7%a8%d7%97%d7%9d-%d7%90%d7%a4%d7%a9%d7%a8%d7%95%d7%99%d7%95%d7%aa-%d7%91%d7%99%d7%a8%d7%95%d7%a8-%d7%95%d7%98%d7%99%d7%a4%d7%95%d7%9c/",
+      "slug": "מיומות-ברחם-אפשרויות-בירור-וטיפול",
+      "published": "2026-09-02",
+      "source_draft": "content_drafts/2026-09-02-topic-03-run-33620841392-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מיועד לאבחון עצמי או לבחירת טיפול פרטני, וכל טענה רפואית מחייבת בדיקה מקצועית וביקורת אנושית לפני פרסום או יישום.",
+          "new": "הוא אינו מיועד לאבחון עצמי או לבחירת טיפול פרטני."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%9c-%d7%9c%d7%99%d7%93%d7%94-%d7%a9%d7%95%d7%95%d7%94-%d7%9c%d7%91%d7%99%d7%aa-%d7%94%d7%97%d7%95%d7%9c%d7%99%d7%9d-%d7%9b%d6%be20-%d7%90%d7%9c%d7%a3-%d7%a9%d7%a7%d7%9c/",
+      "slug": "כל-לידה-שווה-לבית-החולים-כ־20-אלף-שקל",
+      "published": "2026-09-02",
+      "source_draft": "content_drafts/2026-09-02-topic-90-run-33620841392-attempt-1.md",
+      "edits": [
+        {
+          "old": "התוכן במאמר הוא מידע כללי בלבד, אינו תחליף לייעוץ רפואי פרטני ומחייב בדיקה רפואית וביקורת אנושית מקצועית לפני פרסום.",
+          "new": "התוכן במאמר הוא מידע כללי בלבד, אינו תחליף לייעוץ רפואי פרטני."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%a9%d7%a0%d7%99%d7%9d-%d7%90%d7%9e%d7%a8%d7%95-%d7%9c%d7%a0%d7%95/",
+      "slug": "מה-עומד-מאחורי-הכותרת-שנים-אמרו-לנו",
+      "published": "2026-09-03",
+      "source_draft": "content_drafts/2026-09-03-topic-90-run-33745856763-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ רפואי אישי ומחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ רפואי אישי."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%a0%d7%97%d7%a9%d7%a3-%d7%94%d7%99%d7%a7%d7%a3/",
+      "slug": "מה-עומד-מאחורי-הכותרת-נחשף-היקף",
+      "published": "2026-09-07",
+      "source_draft": "content_drafts/2026-09-07-topic-90-run-34117806998-attempt-1.md",
+      "edits": [
+        {
+          "old": "המסמך הלא־מוסדי שנכלל בגרסה קודמת של הטיוטה הוסר לחלוטין, והמאמר אינו מסתמך עליו או מייחס לו נתונים.",
+          "new": ""
+        },
+        {
+          "old": "מאחר שלא אותר במסגרת המקורות המותרים פרסום מלא של המחקר הראשוני בכתב עת מדעי באמצעות DOI או באתר מוסדי מאושר, נתוני ההגירה מוצגים להלן כטענות שפורסמו בכתבה — ולא כממצאים רפואיים שעברו אימות עצמאי במסגרת הטיוטה.",
+          "new": "מאחר שלא אותר במסגרת המקורות המותרים פרסום מלא של המחקר הראשוני בכתב עת מדעי באמצעות DOI או באתר מוסדי מאושר, נתוני ההגירה מוצגים להלן כטענות שפורסמו בכתבה — ולא כממצאים רפואיים שאומתו באופן עצמאי."
+        },
+        {
+          "old": "תוכן זה מספק מידע כללי בלבד, אינו ייעוץ רפואי ומחייב ביקורת אנושית מקצועית ובדיקת רופא לפני פרסום.",
+          "new": "תוכן זה מספק מידע כללי בלבד, אינו ייעוץ רפואי."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%9c%d7%a4%d7%a8%d7%95%d7%a1%d7%a7%d7%95%d7%a4%d7%99%d7%94-%d7%92%d7%99%d7%a0%d7%a7%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%aa-%d7%9e%d7%99%d7%93%d7%a2-%d7%9b%d7%9c%d7%9c%d7%99/",
+      "slug": "לפרוסקופיה-גינקולוגית-מידע-כללי",
+      "published": "2026-09-09",
+      "source_draft": "content_drafts/2026-09-09-topic-01-run-34342210317-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנוסח המלא מחייבים בדיקה אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%99%d7%9e%d7%99%d7%a7%d7%9c%d7%99%d7%9d-%d7%91%d7%97%d7%95%d7%9e%d7%a8%d7%99-%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a0%d7%9e%d7%a6%d7%90%d7%95-%d7%91%d7%93%d7%9d/",
+      "slug": "כימיקלים-בחומרי-ניקוי-נמצאו-בדם",
+      "published": "2026-09-10",
+      "source_draft": "content_drafts/2026-09-10-topic-90-run-34467413377-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית ומחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%90%d7%a0%d7%93%d7%95%d7%9e%d7%98%d7%a8%d7%99%d7%95%d7%96%d7%99%d7%a1-%d7%95%d7%a4%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9e%d7%94-%d7%99%d7%93%d7%95%d7%a2-%d7%a2%d7%9c/",
+      "slug": "אנדומטריוזיס-ופוריות-מה-ידוע-על",
+      "published": "2026-09-13",
+      "source_draft": "content_drafts/2026-09-13-topic-02-run-34753686764-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית וכל החלטה אבחונית או טיפולית מחייבות בדיקה פרטנית בידי רופא או רופאה מוסמכים, וכן ביקורת אנושית מקצועית לפני פרסום המאמר.",
+          "new": "כל החלטה אבחונית או טיפולית מחייבת בדיקה פרטנית בידי רופא או רופאה מוסמכים."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%95%d7%95%d7%aa-%d7%9e%d7%97%d7%a6%d7%91%d7%aa-%d7%91%d7%92%d7%99%d7%9c-40-%d7%91%d7%90%d7%a8%d7%94%d7%b4%d7%91-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa/",
+      "slug": "מוות-מחצבת-בגיל-40-בארה״ב-מה-באמת",
+      "published": "2026-09-14",
+      "source_draft": "content_drafts/2026-09-14-topic-90-run-34840576898-attempt-1.md",
+      "edits": [
+        {
+          "old": "לאחר בקרת המקורות, הוסר מהטיוטה הייחוס לעמוד החדשות של ממשלת פנסילבניה, משום שהדומיין אינו נכלל ברשימת המקורות הרפואיים המאושרים.",
+          "new": ""
+        },
+        {
+          "old": "מאמר זה מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה אישית, וכל טענה רפואית בו מחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": "מאמר זה מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/גיל-המעבר-תסמינים-אבחון-ואפשרויות-טיפול",
+      "slug": "גיל-המעבר-תסמינים-אבחון-ואפשרויות-טיפול",
+      "published": "2026-09-15",
+      "source_draft": "content_drafts/2026-09-15-topic-06-run-34961774953-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית וכל החלטה טיפולית מחייבות בדיקת רופא והתאמה פרטנית לפני פרסום או יישום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%94%d7%a4%d7%95%d7%9c%d7%99%d7%a6%d7%99%d7%a1%d7%98%d7%99%d7%95%d7%aa/",
+      "slug": "תסמונת-השחלות-הפוליציסטיות",
+      "published": "2026-09-16",
+      "source_draft": "content_drafts/2026-09-16-topic-04-run-35087466040-attempt-1.md",
+      "edits": [
+        {
+          "old": "טיוטה זו מיועדת למידע כללי בלבד ואינה תחליף לאבחון, לייעוץ או לטיפול רפואי אישי.",
+          "new": "מאמר זה מיועד למידע כללי בלבד ואינו תחליף לאבחון, לייעוץ או לטיפול רפואי אישי."
+        },
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת בדיקה וביקורת אנושית של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%a7%d7%9e%d7%95%d7%9c-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f/",
+      "slug": "מה-עומד-מאחורי-הכותרת-אקמול-בהריון",
+      "published": "2026-09-17",
+      "source_draft": "content_drafts/2026-09-17-topic-90-run-35213563884-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והמלצה מעשית בטיוטה מחייבות בדיקת רופא וביקורת מקצועית אנושית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%90%d7%99%d7%9a-%d7%9c%d7%94%d7%a2%d7%a8%d7%99%d7%9a-%d7%9e%d7%99%d7%93%d7%a2-%d7%a8%d7%a4%d7%95%d7%90%d7%99-%d7%91%d7%a8%d7%a9%d7%aa-%d7%95%d7%9c%d7%96%d7%94%d7%95%d7%aa/",
+      "slug": "איך-להעריך-מידע-רפואי-ברשת-ולזהות",
+      "published": "2026-09-20",
+      "source_draft": "content_drafts/2026-09-20-topic-07-run-35505806969-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנוסח המלא מחייבים ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/מיומות-ברחם-אפשרויות-בירור-וטיפול-באופן-כללי",
+      "slug": "מיומות-ברחם-אפשרויות-בירור-וטיפול-באופן-כללי",
+      "published": "2026-09-22",
+      "source_draft": "content_drafts/2026-09-22-topic-03-run-35719116311-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מחליף הערכה רפואית אישית, וכל טענה או המלצה רפואית בטיוטה מחייבת בדיקת רופא וביקורת מקצועית לפני פרסום.",
+          "new": "הוא אינו מחליף הערכה רפואית אישית."
+        },
+        {
+          "old": "התוכן מחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%9c%d7%aa-%d7%a0%d7%a4%d7%a9-%d7%a7%d7%a9%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחלת-נפש-קשה",
+      "published": "2026-09-23",
+      "source_draft": "content_drafts/2026-09-23-topic-90-run-35851040678-attempt-1.md",
+      "edits": [
+        {
+          "old": "תוכן זה הוא מידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "תוכן זה הוא מידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9c%d7%90-%d7%a8%d7%a7-%d7%9b%d7%90%d7%91%d7%99-%d7%92%d7%91-%d7%94%d7%91%d7%a2%d7%99%d7%95%d7%aa-%d7%94%d7%a8%d7%a4%d7%95%d7%90%d7%99%d7%95%d7%aa-%d7%a9%d7%9c/",
+      "slug": "לא-רק-כאבי-גב-הבעיות-הרפואיות-של",
+      "published": "2026-09-24",
+      "source_draft": "content_drafts/2026-09-24-topic-90-run-35991461182-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מיועד למידע כללי בלבד, אינו מהווה אבחנה או המלצה טיפולית, ומחייב בדיקה וביקורת אנושית של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": "המאמר מיועד למידע כללי בלבד, אינו מהווה אבחנה או המלצה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%9b%d7%90%d7%91%d7%99-%d7%9e%d7%97%d7%96%d7%95%d7%a8-%d7%a7%d7%a9%d7%99%d7%9d-%d7%9b%d7%9e%d7%94-%d7%9b%d7%90%d7%91-%d7%a0%d7%97%d7%a9%d7%91-%d7%a0%d7%95%d7%a8%d7%9e%d7%9c%d7%99/",
+      "slug": "כאבי-מחזור-קשים-כמה-כאב-נחשב-נורמלי",
+      "published": "2026-09-27",
+      "source_draft": "content_drafts/2026-09-27-topic-05-run-36315829970-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנחיית טיפול בטיוטה מחייבות בדיקה ואישור של רופא או רופאה מוסמכים לפני הפרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%92%d7%99%d7%99%d7%90%d7%9f%d6%be%d7%91%d7%90%d7%a8%d7%94-%d7%94%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "slug": "תסמונת-גייאן־בארה-התסמינים",
+      "published": "2026-09-29",
+      "source_draft": "content_drafts/2026-09-29-topic-85-run-36620085387-attempt-1.md",
+      "edits": [
+        {
+          "old": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+      "slug": "דלקת-ושט-אאוזינופילית-מדוע-מזון",
+      "published": "2026-10-01",
+      "source_draft": "content_drafts/2026-10-01-topic-81-run-36862232137-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית אישית, ומחייב ביקורת אנושית מקצועית של רופא מוסמך לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%93%d7%99%d7%9e%d7%95%d7%9d-%d7%a8%d7%97%d7%9e%d7%99-%d7%97%d7%a8%d7%99%d7%92-%d7%a1%d7%99%d7%91%d7%95%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8%d7%99%d7%95%d7%aa-%d7%95%d7%9e%d7%aa%d7%99/",
+      "slug": "דימום-רחמי-חריג-סיבות-אפשריות-ומתי",
+      "published": "2026-10-04",
+      "source_draft": "content_drafts/2026-10-04-topic-07-run-37200043175-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או תחליף לבדיקה, ומחייב ביקורת רפואית אנושית לפני פרסום או הסתמכות מעשית.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או תחליף לבדיקה."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%91%d7%a8-%d7%9c%d7%90-%d7%92%d7%99%d7%a9%d7%94-%d7%90%d7%97%d7%aa-%d7%9c%d7%9b%d7%95%d7%9c%d7%9f-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa-%d7%a2%d7%95%d7%9e%d7%93/",
+      "slug": "כבר-לא-גישה-אחת-לכולן-מה-באמת-עומד",
+      "published": "2026-10-05",
+      "source_draft": "content_drafts/2026-10-05-topic-90-run-37318909033-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו תחליף להנחיה רפואית פרטנית, וכל טענה רפואית מחייבת בדיקת רופא וביקורת מקצועית לפני פרסום.",
+          "new": "הוא אינו תחליף להנחיה רפואית פרטנית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-pots-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%93%d7%95%d7%a4%d7%a7-%d7%9e%d7%96%d7%a0%d7%a7-%d7%91%d7%a2%d7%9e%d7%99%d7%93%d7%94/",
+      "slug": "תסמונת-pots-מדוע-הדופק-מזנק-בעמידה",
+      "published": "2026-10-08",
+      "source_draft": "content_drafts/2026-10-08-topic-82-run-37780011057-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון עצמי או להתאמת טיפול, ומחייב ביקורת אנושית ורפואית מקצועית לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון עצמי או להתאמת טיפול."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/רגישות-וסגוליות-בבדיקות-רפואיות-כיצד-לפרש-תוצאה-חיובית-או-שלילית-ולהבין-את-הסיכוי-לטעות",
+      "slug": "רגישות-וסגוליות-בבדיקות-רפואיות-כיצד-לפרש-תוצאה-חיובית-או-שלילית-ולהבין-את-הסיכוי-לטעות",
+      "published": "2026-10-13",
+      "source_draft": "content_drafts/2026-10-13-topic-87-run-38406525760-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מיועד למידע רפואי כללי בלבד, אינו מהווה אבחנה, המלצה טיפולית או הנחיה רפואית אישית, ומחייב ביקורת ואישור של רופא או גורם רפואי מוסמך לפני פרסום.",
+          "new": "המאמר מיועד למידע רפואי כללי בלבד, אינו מהווה אבחנה, המלצה טיפולית או הנחיה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%99%d7%90%d7%a1%d7%98%d7%a0%d7%99%d7%94-%d7%92%d7%a8%d7%91%d7%99%d7%a1-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%a9%d7%a8%d7%99%d7%a8%d7%99%d7%9d/",
+      "slug": "מיאסטניה-גרביס-מדוע-השרירים",
+      "published": "2026-10-13",
+      "source_draft": "content_drafts/2026-10-13-topic-81-run-38406525760-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית, ומחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%94%d7%a8%d7%99%d7%95%d7%9f-%d7%97%d7%95%d7%a5%d6%be%d7%a8%d7%97%d7%9e%d7%99-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%99%d7%9d/",
+      "slug": "הריון-חוץ־רחמי-תסמינים-מוקדמים",
+      "published": "2026-10-18",
+      "source_draft": "content_drafts/2026-10-18-topic-87-run-39119330161-attempt-1.md",
+      "edits": [
+        {
+          "old": "הטיוטה מספקת מידע רפואי כללי בלבד.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד."
+        },
+        {
+          "old": "כל טענה רפואית, ניסוח קליני והמלצה מחייבים בדיקה ואישור של רופא או גורם רפואי מוסמך לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%99%d7%aa%d7%a8-%d7%9c%d7%97%d7%a5-%d7%93%d7%9d-%d7%aa%d7%95%d7%9a%d6%be%d7%92%d7%95%d7%9c%d7%92%d7%95%d7%9c%d7%aa%d7%99-%d7%90%d7%99%d7%93%d7%99%d7%95%d7%a4%d7%aa%d7%99/",
+      "slug": "יתר-לחץ-דם-תוך־גולגולתי-אידיופתי",
+      "published": "2026-10-20",
+      "source_draft": "content_drafts/2026-10-20-topic-85-run-39411629210-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או המלצה אישית, ומחייב ביקורת אנושית מקצועית ובדיקת רופא מוסמך לפני פרסום או שימוש רפואי.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או המלצה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/סיכון-יחסי-לעומת-סיכון-מוחלט-כיצד-לפרש-תוצאות-מחקרים-ולקבל-החלטות-רפואיות-מושכלות",
+      "slug": "סיכון-יחסי-לעומת-סיכון-מוחלט-כיצד-לפרש-תוצאות-מחקרים-ולקבל-החלטות-רפואיות-מושכלות",
+      "published": "2026-10-21",
+      "source_draft": "content_drafts/2026-10-21-topic-88-run-39590401572-attempt-1.md",
+      "edits": [
+        {
+          "old": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית, ומחייב ביקורת אנושית ורפואית לפני פרסום.",
+          "new": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%9e%d7%95%d7%97-%d7%90%d7%95%d7%98%d7%95%d7%90%d7%99%d7%9e%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%94%d7%99%d7%90/",
+      "slug": "דלקת-מוח-אוטואימונית-מדוע-היא",
+      "published": "2026-10-22",
+      "source_draft": "content_drafts/2026-10-22-topic-81-run-39768898592-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית ותוכן המיועד לפרסום מחייבים ביקורת אנושית ובדיקת רופא לפני הפרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%aa%d7%a1%d7%91%d7%99%d7%91-%d7%a9%d7%97%d7%9c%d7%94-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%92%d7%95%d7%a8%d7%9e%d7%99-%d7%a1%d7%99%d7%9b%d7%95%d7%9f/",
+      "slug": "תסביב-שחלה-תסמינים-גורמי-סיכון",
+      "published": "2026-10-25",
+      "source_draft": "content_drafts/2026-10-25-topic-85-run-40186265795-attempt-1.md",
+      "edits": [
+        {
+          "old": "טיוטה זו מספקת מידע רפואי כללי בלבד, אינה מיועדת לאבחון או לטיפול אישיים ואינה תחליף להערכה רפואית.",
+          "new": "מאמר זה מספק מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול אישיים ואינו תחליף להערכה רפואית."
+        },
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת בדיקה וביקורת של רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a6%d7%9e%d7%97%d7%94-%d7%9c%d7%9b%d7%9f-%d7%a9%d7%a2%d7%a8%d7%94-%d7%a9%d7%97%d7%95%d7%a8%d7%94-%d7%91%d7%a1%d7%a0%d7%98%d7%a8-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa/",
+      "slug": "צמחה-לכן-שערה-שחורה-בסנטר-מה-באמת",
+      "published": "2026-10-26",
+      "source_draft": "content_drafts/2026-10-26-topic-90-run-40321596322-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע בטיוטה זו הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת אנושית מקצועית לפני פרסום.",
+          "new": "המידע במאמר זה הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/ערך-מנבא-חיובי-ושלילי-כיצד-שכיחות-המחלה-משפיעה-על-משמעות-תוצאת-הבדיקה",
+      "slug": "ערך-מנבא-חיובי-ושלילי-כיצד-שכיחות-המחלה-משפיעה-על-משמעות-תוצאת-הבדיקה",
+      "published": "2026-10-27",
+      "source_draft": "content_drafts/2026-10-27-topic-86-run-40497742072-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי וחינוכי בלבד, אינו מהווה אבחנה או המלצה רפואית אישית, וכל טענה רפואית מחייבת ביקורת אנושית ורפואית לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי וחינוכי בלבד, אינו מהווה אבחנה או המלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a7%d7%a8%d7%a2-%d7%a1%d7%a4%d7%95%d7%a0%d7%98%d7%a0%d7%99-%d7%91%d7%a2%d7%95%d7%a8%d7%a7-%d7%9b%d7%9c%d7%99%d7%9c%d7%99-scad-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%95%d7%90/",
+      "slug": "קרע-ספונטני-בעורק-כלילי-scad-כיצד-הוא",
+      "published": "2026-10-29",
+      "source_draft": "content_drafts/2026-10-29-topic-84-run-40872575157-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה זו מחייבת ביקורת ואישור של רופא מוסמך לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%90%d7%99%d6%be%d7%a1%d7%a4%d7%99%d7%a7%d7%94-%d7%a9%d7%97%d7%9c%d7%aa%d7%99%d7%aa-%d7%a8%d7%90%d7%a9%d7%95%d7%a0%d7%99%d7%aa-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "slug": "אי־ספיקה-שחלתית-ראשונית-תסמינים",
+      "published": "2026-11-01",
+      "source_draft": "content_drafts/2026-11-01-topic-81-run-41307863310-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו תחליף לאבחון או להמלצה רפואית אישית, וכל טענה רפואית והחלטת פרסום מחייבות ביקורת אנושית מקצועית.",
+          "new": "הוא אינו תחליף לאבחון או להמלצה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%90%d7%9b%d7%9c%d7%95-%d7%91%d7%95%d7%98%d7%a0%d7%99%d7%9d-%d7%91%d7%9e%d7%a9%d7%9a-%d7%97%d7%a6%d7%99-%d7%a9%d7%a0%d7%94-%d7%95%d7%91%d7%93%d7%9d-%d7%a9%d7%9c%d7%94%d7%9d/",
+      "slug": "אכלו-בוטנים-במשך-חצי-שנה-ובדם-שלהם",
+      "published": "2026-11-02",
+      "source_draft": "content_drafts/2026-11-02-topic-90-run-41465876753-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית, ומחייב ביקורת אנושית ובדיקה של רופא מוסמך לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+      "slug": "מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+      "published": "2026-11-03",
+      "source_draft": "content_drafts/2026-11-03-topic-83-run-41646485391-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והנוסח המלא מחייבים ביקורת אנושית ובדיקת רופא לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%95%d7%9c%d7%a0%d7%92%d7%99%d7%98%d7%99%d7%a1-%d7%9e%d7%a8%d7%aa%d7%99%d7%aa-%d7%a8%d7%90%d7%a9%d7%95%d7%a0%d7%99%d7%aa-%d7%9b%d7%99%d7%a6%d7%93-%d7%9e%d7%97%d7%9c%d7%94/",
+      "slug": "כולנגיטיס-מרתית-ראשונית-כיצד-מחלה",
+      "published": "2026-11-05",
+      "source_draft": "content_drafts/2026-11-05-topic-89-run-42041122517-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית, ומחייב ביקורת של רופא מוסמך לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%90%d7%99%d6%be%d7%a1%d7%a4%d7%99%d7%a7%d7%aa-%d7%a6%d7%95%d7%95%d7%90%d7%a8-%d7%94%d7%a8%d7%97%d7%9d-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f-%d7%92%d7%95%d7%a8%d7%9e%d7%99/",
+      "slug": "אי־ספיקת-צוואר-הרחם-בהריון-גורמי",
+      "published": "2026-11-09",
+      "source_draft": "content_drafts/2026-11-09-topic-86-run-42643288010-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני, ומחייב בדיקה וביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%a2%d7%91%d7%a8-%d7%9c%d7%a7%d7%99%d7%9c%d7%95%d7%92%d7%a8%d7%9e%d7%99%d7%9d-%d7%94%d7%90%d7%9d-%d7%99%d7%a9-%d7%a7%d7%a9%d7%a8-%d7%91%d7%99%d7%9f/",
+      "slug": "מעבר-לקילוגרמים-האם-יש-קשר-בין",
+      "published": "2026-11-09",
+      "source_draft": "content_drafts/2026-11-09-topic-90-run-42643288010-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לשינוי טיפול, וכל טענה רפואית וכל נוסח המיועד לפרסום מחייבים ביקורת אנושית ורפואית לפני הפרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לשינוי טיפול."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/מספר-הנבדקים-ועוצמה-סטטיסטית-כיצד-לדעת-אם-מחקר-רפואי-גדול-מספיק-כדי-לזהות-הבדל-אמיתי",
+      "slug": "מספר-הנבדקים-ועוצמה-סטטיסטית-כיצד-לדעת-אם-מחקר-רפואי-גדול-מספיק-כדי-לזהות-הבדל-אמיתי",
+      "published": "2026-11-11",
+      "source_draft": "content_drafts/2026-11-11-topic-85-run-43030850882-attempt-1.md",
+      "edits": [
+        {
+          "old": "לפני פרסום נדרשות ביקורת אנושית ובדיקת רופא, לרבות אימות ההתאמה בין הטענות, ההקשר הקליני והמקורות המצוטטים.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%a8%d7%a6%d7%95%d7%a2%d7%94-%d7%94%d7%a7%d7%a9%d7%aa%d7%99%d7%aa-%d7%94%d7%90%d7%9e%d7%a6%d7%a2%d7%99%d7%aa-mals/",
+      "slug": "תסמונת-הרצועה-הקשתית-האמצעית-mals",
+      "published": "2026-11-12",
+      "source_draft": "content_drafts/2026-11-12-topic-83-run-43239783886-attempt-1.md",
+      "edits": [
+        {
+          "old": "התוכן וכל הטענות הרפואיות בו מחייבים ביקורת אנושית ורפואית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%a9%d7%9c%d7%99%d7%99%d7%aa-%d7%a4%d7%aa%d7%97-%d7%92%d7%95%d7%a8%d7%9e%d7%99-%d7%a1%d7%99%d7%9b%d7%95%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "slug": "שליית-פתח-גורמי-סיכון-תסמינים",
+      "published": "2026-11-15",
+      "source_draft": "content_drafts/2026-11-15-topic-80-run-43719198788-attempt-2.md",
+      "edits": [
+        {
+          "old": "הוא אינו מחליף אבחון, מעקב או הנחיה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": "הוא אינו מחליף אבחון, מעקב או הנחיה רפואית אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/רווח-סמך-במחקרים-רפואיים-כיצד-לפרש-את-טווח-התוצאות-ולהבין-את-מידת-אי־הוודאות",
+      "slug": "רווח-סמך-במחקרים-רפואיים-כיצד-לפרש-את-טווח-התוצאות-ולהבין-את-מידת-אי־הוודאות",
+      "published": "2026-11-17",
+      "source_draft": "content_drafts/2026-11-17-topic-87-run-44034157116-attempt-1.md",
+      "edits": [
+        {
+          "old": "הנוסח וכל טענה רפואית הכלולה בו מחייבים ביקורת אנושית ובדיקת רופא לפני פרסום או שימוש לצורך קבלת החלטות רפואיות.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%a7%d7%a1%d7%98%d7%9c%d7%9e%d7%9f-%d7%9e%d7%93%d7%95%d7%a2-%d7%91%d7%9c%d7%95%d7%98%d7%95%d7%aa-%d7%94%d7%9c%d7%99%d7%9e%d7%a4%d7%94/",
+      "slug": "מחלת-קסטלמן-מדוע-בלוטות-הלימפה",
+      "published": "2026-11-19",
+      "source_draft": "content_drafts/2026-11-19-topic-88-run-44553231514-attempt-1.md",
+      "edits": [
+        {
+          "old": "לפני פרסום יש להעביר כל טענה רפואית לביקורת אנושית מקצועית.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%90%d7%93%d7%a0%d7%95%d7%9e%d7%99%d7%95%d7%96%d7%99%d7%a1-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f-%d7%95%d7%94%d7%91%d7%93%d7%9c%d7%99%d7%9d/",
+      "slug": "אדנומיוזיס-תסמינים-אבחון-והבדלים",
+      "published": "2026-11-22",
+      "source_draft": "content_drafts/2026-11-22-topic-84-run-45031024803-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מיועד לאבחון עצמי, אינו תחליף לבדיקה או לייעוץ רפואי פרטני, וכל טענה רפואית מחייבת בדיקת רופא וביקורת מקצועית אנושית לפני פרסום.",
+          "new": "הוא אינו מיועד לאבחון עצמי, אינו תחליף לבדיקה או לייעוץ רפואי פרטני."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a0%d7%95%d7%99%d7%a8%d7%95%d7%9e%d7%99%d7%90%d7%9c%d7%99%d7%98%d7%99%d7%a1-%d7%90%d7%95%d7%a4%d7%98%d7%99%d7%a7%d7%94-%d7%9e%d7%93%d7%95%d7%a2/",
+      "slug": "נוירומיאליטיס-אופטיקה-מדוע",
+      "published": "2026-11-23",
+      "source_draft": "content_drafts/2026-11-23-topic-86-run-45228029774-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית בטיוטה מחייבת בדיקת רופא וביקורת אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/ערך-p-במחקרים-רפואיים-מה-הוא-מלמד-מה-אינו-מוכיח-וכיצד-להימנע-מפרשנות-שגויה",
+      "slug": "ערך-p-במחקרים-רפואיים-מה-הוא-מלמד-מה-אינו-מוכיח-וכיצד-להימנע-מפרשנות-שגויה",
+      "published": "2026-11-24",
+      "source_draft": "content_drafts/2026-11-24-topic-82-run-45443554348-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית וכל נוסח המיועד לפרסום מחייבים ביקורת אנושית ובדיקת רופא לפני הפרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%97%d7%9c%d7%aa-%d7%9e%d7%95%d7%99%d7%90%d7%9e%d7%95%d7%99%d7%94-%d7%9b%d7%99%d7%a6%d7%93-%d7%94%d7%99%d7%a6%d7%a8%d7%95%d7%aa-%d7%a2%d7%95%d7%a8%d7%a7%d7%99/",
+      "slug": "מחלת-מויאמויה-כיצד-היצרות-עורקי",
+      "published": "2026-11-26",
+      "source_draft": "content_drafts/2026-11-26-topic-87-run-45858945129-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או הוראה טיפולית, וכל טענה רפואית בו מחייבת ביקורת של רופא מוסמך לפני פרסום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או הוראה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%94-%d7%91%d7%91%d7%9c%d7%95%d7%98%d7%aa-%d7%91%d7%a8%d7%aa%d7%95%d7%9c%d7%99%d7%9f-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "slug": "ציסטה-בבלוטת-ברתולין-תסמינים",
+      "published": "2026-11-29",
+      "source_draft": "content_drafts/2026-11-29-topic-88-run-46276595824-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו מיועד לאבחון עצמי או להחלפת בדיקה רפואית, ויש להעבירו לביקורת מקצועית לפני פרסום.",
+          "new": "הוא אינו מיועד לאבחון עצמי או להחלפת בדיקה רפואית."
+        },
+        {
+          "old": "הטיוטה מבוססת על מקורות רפואיים מוסדיים ונועדה למידע כללי בלבד.",
+          "new": "המאמר מבוסס על מקורות רפואיים מוסדיים ונועד למידע כללי בלבד."
+        },
+        {
+          "old": "כל טענה רפואית והנוסח המלא מחייבים ביקורת של רופא או רופאה מוסמכים לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+      "slug": "מספר-נדרש-לטיפול-ומספר-נדרש-לנזק-כיצד-להשוות-בין-תועלת-לסיכון-בקבלת-החלטה-רפואית",
+      "published": "2026-12-02",
+      "source_draft": "content_drafts/2026-12-02-topic-86-run-46786282006-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית והצגה מספרית מחייבות ביקורת אנושית מקצועית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%a6%d7%99%d7%a1%d7%98%d7%95%d7%aa-%d7%91%d7%a9%d7%97%d7%9c%d7%95%d7%aa-%d7%a1%d7%95%d7%92%d7%99%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+      "slug": "ציסטות-בשחלות-סוגים-תסמינים-אבחון",
+      "published": "2026-12-06",
+      "source_draft": "content_drafts/2026-12-06-topic-89-run-47665966008-attempt-1.md",
+      "edits": [
+        {
+          "old": "הוא אינו תחליף לאבחון או לייעוץ רפואי פרטני, וכל טענה רפואית בו מחייבת בדיקת רופא וביקורת אנושית לפני פרסום.",
+          "new": "הוא אינו תחליף לאבחון או לייעוץ רפואי פרטני."
+        },
+        {
+          "old": "המידע במאמר הוא כללי בלבד, אינו אבחנה או המלצה אישית, וכל הטענות הרפואיות בו מחייבות בדיקת רופא וביקורת אנושית לפני פרסום.",
+          "new": "המידע במאמר הוא כללי בלבד, אינו אבחנה או המלצה אישית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%95%d7%95%d7%9c%d7%a3%d6%be%d7%a4%d7%a8%d7%a7%d7%99%d7%a0%d7%a1%d7%95%d7%9f%d6%be%d7%95%d7%99%d7%99%d7%98-%d7%9e%d7%93%d7%95%d7%a2/",
+      "slug": "תסמונת-וולף־פרקינסון־וייט-מדוע",
+      "published": "2026-12-07",
+      "source_draft": "content_drafts/2026-12-07-topic-82-run-47891905262-attempt-1.md",
+      "edits": [
+        {
+          "old": "נכון למועד כתיבת הטיוטה, הוא אינו עוסק ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+          "new": "הוא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+        },
+        {
+          "old": "הטיוטה מיועדת למידע כללי בלבד, אינה מהווה אבחון או הנחיה לטיפול, ומחייבת ביקורת רפואית אנושית לפני פרסום.",
+          "new": "המאמר מיועד למידע כללי בלבד, אינו מהווה אבחון או הנחיה לטיפול."
+        }
+      ]
+    },
+    {
+      "site_key": "GUYROFE_COM",
+      "platform": "wordpress",
+      "url": "https://guyrofe.com/%d7%94%d7%99%d7%a4%d7%a8%d7%a4%d7%9c%d7%96%d7%99%d7%94-%d7%a9%d7%9c-%d7%a8%d7%99%d7%a8%d7%99%d7%aa-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+      "slug": "היפרפלזיה-של-רירית-הרחם-תסמינים",
+      "published": "2026-12-15",
+      "source_draft": "content_drafts/2026-12-15-topic-89-run-49430952869-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או הוראת טיפול, ומחייב בדיקה וביקורת של רופא או רופאה מוסמכים לפני פרסום או שימוש קליני.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או הוראת טיפול."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+      "slug": "תסמונת-ההקאות-המחזוריות-כיצד",
+      "published": "2026-12-15",
+      "source_draft": "content_drafts/2026-12-15-topic-82-run-49430952869-attempt-1.md",
+      "edits": [
+        {
+          "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.",
+          "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחנה או הוראה טיפולית."
+        }
+      ]
+    },
+    {
+      "site_key": "DRGUYROFE_COM",
+      "platform": "wix",
+      "url": "https://www.drguyrofe.com/post/ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+      "slug": "ניתוח-לפי-כוונה-לטפל-לעומת-לפי-פרוטוקול-כיצד-לפרש-תוצאות-של-ניסוי-קליני-אקראי",
+      "published": "2026-12-16",
+      "source_draft": "content_drafts/2026-12-16-topic-82-run-49697020293-attempt-1.md",
+      "edits": [
+        {
+          "old": "כל טענה רפואית מחייבת בדיקת רופא וביקורת אנושית לפני פרסום.",
+          "new": ""
+        }
+      ]
+    }
+  ]
+}
