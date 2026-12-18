@@ -33,6 +33,13 @@ MANIFEST_PATH = PROJECT_ROOT / "config" / "editorial_artifact_cleanup.json"
 BUSINESS_PROFILE_PATH = PROJECT_ROOT / "data" / "business_profile.json"
 WIX_API_ROOT = "https://www.wixapis.com"
 SITE_KEYS = ("DRGUYROFE_CO_IL", "DRGUYROFE_COM", "GUYROFE_COM")
+# Same headers the publisher uses; the host's firewall rejects the default
+# python-requests client with a non-JSON page.
+WORDPRESS_HEADERS = {
+    "Accept": "application/json",
+    "Cache-Control": "no-cache",
+    "User-Agent": "ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)",
+}
 
 
 def confirmation_phrase(site_key: str) -> str:
@@ -122,6 +129,7 @@ class WordPressSite:
             self.endpoint,
             params={"slug": slug, "context": "edit", "status": "publish"},
             auth=self.auth,
+            headers=WORDPRESS_HEADERS,
             timeout=30,
         )
         response.raise_for_status()
@@ -143,6 +151,7 @@ class WordPressSite:
             f"{self.endpoint}/{post['id']}",
             json={"content": updated},
             auth=self.auth,
+            headers=WORDPRESS_HEADERS,
             timeout=45,
         )
         response.raise_for_status()

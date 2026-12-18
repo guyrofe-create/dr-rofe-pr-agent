@@ -55,8 +55,8 @@
     {
       "site_key": "DRGUYROFE_COM",
       "platform": "wix",
-      "url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-04-topic-01-run-30892576802-attempt-1",
-      "slug": "guy-rofe-pilot-2026-08-04-topic-01-run-30892576802-attempt-1",
+      "url": "https://www.drguyrofe.com/post/לפרוסקופיה-גינקולוגית-מידע-כללי-על-ההליך",
+      "slug": "לפרוסקופיה-גינקולוגית-מידע-כללי-על-ההליך",
       "published": "2026-08-04",
       "source_draft": "content_drafts/2026-08-04-topic-01-run-30892576802-attempt-1.md",
       "edits": [
@@ -64,13 +64,14 @@
           "old": "כל טענה רפואית והנחיה מעשית בטיוטה מחייבות ביקורת אנושית מקצועית לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-04-topic-01-run-30892576802-attempt-1"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-03-topic-90-run-30802565966-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-03-topic-90-run-30802565966-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%a9%d7%9e%d7%a8%d7%95%d7%aa-%d7%9c%d7%99%d7%9c%d7%94-%d7%9e%d7%a9%d7%91%d7%a9%d7%95%d7%aa-%d7%90%d7%aa-%d7%94%d7%92%d7%95%d7%a3-%d7%94%d7%90%d7%9d-%d7%94%d7%9f/",
+      "slug": "משמרות-לילה-משבשות-את-הגוף-האם-הן",
       "published": "2026-08-04",
       "source_draft": "content_drafts/2026-08-03-topic-90-run-30802565966-attempt-1.md",
       "edits": [
@@ -78,13 +79,14 @@
           "old": "הוא אינו תחליף לאבחון, טיפול או ייעוץ רפואי, וכל הטענות הרפואיות בו מחייבות ביקורת אנושית ורפואית לפני פרסום.",
           "new": "הוא אינו תחליף לאבחון, טיפול או ייעוץ רפואי."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-03-topic-90-run-30802565966-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-04-topic-90-run-30892576802-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-04-topic-90-run-30892576802-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%93%d7%9d-%d7%a4%d7%a9%d7%95%d7%98%d7%94-%d7%95%d7%96%d7%95%d7%9c%d7%94-%d7%a9%d7%9e%d7%96%d7%94%d7%94-%d7%a1%d7%a8%d7%98%d7%9f-%d7%9e%d7%94/",
+      "slug": "בדיקת-דם-פשוטה-וזולה-שמזהה-סרטן-מה",
       "published": "2026-08-04",
       "source_draft": "content_drafts/2026-08-04-topic-90-run-30892576802-attempt-1.md",
       "edits": [
@@ -92,7 +94,8 @@
           "old": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה אבחנה, הנחיה רפואית או המלצה אישית, וכל טענה רפואית בו מחייבת ביקורת של רופא מוסמך לפני פרסום.",
           "new": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה אבחנה, הנחיה רפואית או המלצה אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-04-topic-90-run-30892576802-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -125,8 +128,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%91%d7%97%d7%95%d7%9f-%d7%a1%d7%95%d7%9b%d7%a8%d7%aa/",
+      "slug": "מה-עומד-מאחורי-הכותרת-אבחון-סוכרת",
       "published": "2026-08-06",
       "source_draft": "content_drafts/2026-08-06-topic-90-run-31085434851-attempt-1.md",
       "edits": [
@@ -134,7 +137,8 @@
           "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני, וכל הטענות הרפואיות בו מחייבות ביקורת של רופא מוסמך לפני פרסום.",
           "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מיועד לאבחון או לטיפול פרטני."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-06-topic-90-run-31085434851-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -157,8 +161,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-09-topic-90-run-31299936904-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-09-topic-90-run-31299936904-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%99%d7%a9-%d7%9c%d7%9b%d7%9d-%d7%a7%d7%95%d7%a4%d7%a1%d7%90%d7%95%d7%aa-%d7%a4%d7%9c%d7%a1%d7%98%d7%99%d7%a7-%d7%91%d7%9e%d7%98%d7%91%d7%97-%d7%96%d7%94-%d7%9e%d7%94/",
+      "slug": "יש-לכם-קופסאות-פלסטיק-במטבח-זה-מה",
       "published": "2026-08-09",
       "source_draft": "content_drafts/2026-08-09-topic-90-run-31299936904-attempt-1.md",
       "edits": [
@@ -166,13 +170,14 @@
           "old": "הטיוטה מספקת מידע רפואי כללי בלבד ומחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": "המאמר מספק מידע רפואי כללי בלבד."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-09-topic-90-run-31299936904-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%91%d7%9c%d7%99-%d7%9c%d7%a9%d7%99%d7%9d-%d7%9c%d7%91-%d7%94%d7%90%d7%9d-%d7%aa%d7%a0%d7%95%d7%97%d7%aa-%d7%94%d7%92%d7%95%d7%a3-%d7%91%d7%90%d7%9e%d7%aa/",
+      "slug": "בלי-לשים-לב-האם-תנוחת-הגוף-באמת",
       "published": "2026-08-10",
       "source_draft": "content_drafts/2026-08-10-topic-90-run-31366723350-attempt-1.md",
       "edits": [
@@ -180,7 +185,8 @@
           "old": "כל טענה רפואית והנוסח המלא מחייבים ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-10-topic-90-run-31366723350-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_COM",
@@ -199,8 +205,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-11-topic-90-run-31467572739-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-11-topic-90-run-31467572739-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a7%d7%95%d7%a8%d7%94-%d7%9c%d7%9e%d7%99-%d7%a9%d7%9e%d7%aa%d7%a2%d7%95%d7%a8%d7%a8-%d7%a2%d7%9d-%d7%a9%d7%91%d7%a5-%d7%9e%d7%95%d7%97%d7%99/",
+      "slug": "מה-קורה-למי-שמתעורר-עם-שבץ-מוחי",
       "published": "2026-08-11",
       "source_draft": "content_drafts/2026-08-11-topic-90-run-31467572739-attempt-1.md",
       "edits": [
@@ -208,7 +214,8 @@
           "old": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ, אבחון או המלצה טיפולית, ומחייב ביקורת של רופא או רופאת שבץ לפני פרסום.",
           "new": "המאמר מספק מידע רפואי כללי בלבד, אינו מהווה ייעוץ, אבחון או המלצה טיפולית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-11-topic-90-run-31467572739-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -227,8 +234,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-12-topic-90-run-31573715687-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-12-topic-90-run-31573715687-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9c%d7%90-%d7%a8%d7%a7-%d7%9e%d7%94-%d7%a9%d7%90%d7%9e%d7%90-%d7%90%d7%95%d7%9b%d7%9c%d7%aa-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa-%d7%9e%d7%a6%d7%90/",
+      "slug": "לא-רק-מה-שאמא-אוכלת-מה-באמת-מצא",
       "published": "2026-08-12",
       "source_draft": "content_drafts/2026-08-12-topic-90-run-31573715687-attempt-1.md",
       "edits": [
@@ -236,13 +243,14 @@
           "old": "הוא אינו תחליף להנחיה רפואית אישית, וכל טענה רפואית בטיוטה מחייבת ביקורת ואישור של רופא או גורם מקצועי מוסמך לפני הפרסום.",
           "new": "הוא אינו תחליף להנחיה רפואית אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-12-topic-90-run-31573715687-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%a7%d7%a8-%d7%a2%d7%a0%d7%a7-%d7%9e%d7%98%d7%99%d7%9c/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחקר-ענק-מטיל",
       "published": "2026-08-13",
       "source_draft": "content_drafts/2026-08-13-topic-90-run-31677663608-attempt-1.md",
       "edits": [
@@ -250,7 +258,8 @@
           "old": "תוכן זה נועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת של רופא מוסמך לפני פרסום או שימוש רפואי.",
           "new": "תוכן זה נועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -273,8 +282,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9c%d7%95%d7%a7%d7%97%d7%99%d7%9d-%d7%aa%d7%a8%d7%95%d7%a4%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-לוקחים-תרופה",
       "published": "2026-08-16",
       "source_draft": "content_drafts/2026-08-16-topic-90-run-31931866214-attempt-1.md",
       "edits": [
@@ -282,13 +291,14 @@
           "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית ומחייב ביקורת של רופא מוסמך לפני פרסום.",
           "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו תחליף להערכה רפואית פרטנית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%a7%d7%a8-%d7%97%d7%93%d7%a9-%d7%92%d7%99%d7%9c%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחקר-חדש-גילה",
       "published": "2026-08-17",
       "source_draft": "content_drafts/2026-08-17-topic-90-run-32003423255-attempt-1.md",
       "edits": [
@@ -296,13 +306,14 @@
           "old": "כל טענה רפואית בטיוטה מחייבת ביקורת אנושית ובדיקת רופא מוסמך לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-18-topic-90-run-32107966329-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-18-topic-90-run-32107966329-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%94%d7%9e%d7%9e%d7%a6%d7%90-%d7%94%d7%9e%d7%a4%d7%aa%d7%99%d7%a2/",
+      "slug": "מה-עומד-מאחורי-הכותרת-הממצא-המפתיע",
       "published": "2026-08-18",
       "source_draft": "content_drafts/2026-08-18-topic-90-run-32107966329-attempt-1.md",
       "edits": [
@@ -310,7 +321,8 @@
           "old": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, וכל טענה רפואית בו מחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": "תוכן זה מיועד למידע כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-18-topic-90-run-32107966329-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -329,8 +341,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-19-topic-90-run-32224474606-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-19-topic-90-run-32224474606-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%95%d7%95%d7%99%d7%99%d7%aa-%d7%a9%d7%9e%d7%a9-%d7%a7%d7%a9%d7%94-%d7%90%d7%97%d7%aa-%d7%9e%d7%95%d7%aa%d7%99%d7%a8%d7%94-%d7%a0%d7%96%d7%a7-%d7%9c%d7%a9%d7%a0%d7%99%d7%9d/",
+      "slug": "כוויית-שמש-קשה-אחת-מותירה-נזק-לשנים",
       "published": "2026-08-19",
       "source_draft": "content_drafts/2026-08-19-topic-90-run-32224474606-attempt-1.md",
       "edits": [
@@ -338,13 +350,14 @@
           "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית, ומחייב ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה רפואית אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-19-topic-90-run-32224474606-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-20-topic-90-run-32340734702-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-20-topic-90-run-32340734702-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%a4%d7%95%d7%a0%d7%93%d7%a7%d7%90%d7%99%d7%aa-%d7%a1%d7%99%d7%a8%d7%91%d7%94-%d7%9c%d7%94%d7%a4%d7%a1%d7%99%d7%a7-%d7%90%d7%aa-%d7%94%d7%94%d7%99%d7%a8%d7%99%d7%95%d7%9f/",
+      "slug": "פונדקאית-סירבה-להפסיק-את-ההיריון",
       "published": "2026-08-20",
       "source_draft": "content_drafts/2026-08-20-topic-90-run-32340734702-attempt-1.md",
       "edits": [
@@ -352,7 +365,8 @@
           "old": "כל טענה רפואית בטיוטה מחייבת ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-20-topic-90-run-32340734702-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
@@ -375,8 +389,8 @@
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-23-topic-90-run-32623454483-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-23-topic-90-run-32623454483-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%9e%d7%a0%d7%95%d7%a2-%d7%a2%d7%93/",
+      "slug": "מה-עומד-מאחורי-הכותרת-אפשר-למנוע-עד",
       "published": "2026-08-23",
       "source_draft": "content_drafts/2026-08-23-topic-90-run-32623454483-attempt-1.md",
       "edits": [
@@ -384,13 +398,14 @@
           "old": "כל הטענות הרפואיות בטיוטה מחייבות ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-23-topic-90-run-32623454483-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-24-topic-90-run-32699319798-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-24-topic-90-run-32699319798-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%99%d7%a5-%d7%92%d7%96%d7%a8-%d7%a1%d7%9c%d7%a7/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מיץ-גזר-סלק",
       "published": "2026-08-24",
       "source_draft": "content_drafts/2026-08-24-topic-90-run-32699319798-attempt-1.md",
       "edits": [
@@ -398,13 +413,14 @@
           "old": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה ייעוץ רפואי ומחייב ביקורת רפואית אנושית לפני פרסום.",
           "new": "המאמר נועד למסירת מידע כללי בלבד, אינו מהווה ייעוץ רפואי."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-24-topic-90-run-32699319798-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_COM",
       "platform": "wix",
-      "url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-25-topic-02-run-32818216514-attempt-1",
-      "slug": "guy-rofe-pilot-2026-08-25-topic-02-run-32818216514-attempt-1",
+      "url": "https://www.drguyrofe.com/post/אנדומטריוזיס-ופוריות-מה-ידוע-על-הקשר-ומהן-אפשרויות-הבירור-והטיפול",
+      "slug": "אנדומטריוזיס-ופוריות-מה-ידוע-על-הקשר-ומהן-אפשרויות-הבירור-והטיפול",
       "published": "2026-08-25",
       "source_draft": "content_drafts/2026-08-25-topic-02-run-32818216514-attempt-1.md",
       "edits": [
@@ -412,13 +428,14 @@
           "old": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית, ומחייב בדיקה וביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום.",
           "new": "המידע במאמר הוא מידע רפואי כללי בלבד, אינו מהווה אבחון או המלצה טיפולית אישית."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.com/post/guy-rofe-pilot-2026-08-25-topic-02-run-32818216514-attempt-1"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-26-topic-90-run-32939634105-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-26-topic-90-run-32939634105-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%a9%d7%9c%d7%90-%d7%aa%d7%a6%d7%98%d7%a8%d7%9b%d7%95/",
+      "slug": "מה-עומד-מאחורי-הכותרת-שלא-תצטרכו",
       "published": "2026-08-26",
       "source_draft": "content_drafts/2026-08-26-topic-90-run-32939634105-attempt-1.md",
       "edits": [
@@ -426,13 +443,14 @@
           "old": "כל טענה רפואית והטיוטה בכללותה מחייבות ביקורת אנושית ובדיקת רופא לפני פרסום.",
           "new": ""
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-26-topic-90-run-32939634105-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
       "platform": "wordpress",
-      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-27-topic-90-run-33097962490-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-27-topic-90-run-33097962490-attempt-1",
+      "url": "https://www.drguyrofe.co.il/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%93%d7%9d-%d7%94%d7%a2%d7%9c%d7%aa%d7%94-%d7%97%d7%a9%d7%93-%d7%9c%d7%a1%d7%a8%d7%98%d7%9f-%d7%95%d7%91%d7%a6%d7%99%d7%9c%d7%95%d7%9d/",
+      "slug": "בדיקת-דם-העלתה-חשד-לסרטן-ובצילום",
       "published": "2026-08-27",
       "source_draft": "content_drafts/2026-08-27-topic-90-run-33097962490-attempt-1.md",
       "edits": [
@@ -444,7 +462,8 @@
           "old": "המאמר מספק מידע רפואי כללי בלבד, אינו תחליף לאבחון או לייעוץ רפואי, ומחייב ביקורת רפואית אנושית לפני פרסום.",
           "new": "המאמר מספק מידע רפואי כללי בלבד, אינו תחליף לאבחון או לייעוץ רפואי."
         }
-      ]
+      ],
+      "original_url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-27-topic-90-run-33097962490-attempt-1/"
     },
     {
       "site_key": "GUYROFE_COM",
