@@ -2,6 +2,8 @@
 
 import re
 
+from editorial_artifacts import find_editorial_artifacts
+
 from reputation_core.strategy import (
     content_generation_prompt,
     ensure_product_channel_allowed,
@@ -53,6 +55,9 @@ def enforce_publication_policy(text):
         r"(?:קבע|קבעי|קבעו).{0,12}(?:תור|פגישה|ייעוץ)", content
     ):
         violations.append("appointment invitation")
+    violations.extend(
+        f"editorial note: {sentence}" for sentence in find_editorial_artifacts(content)
+    )
     if violations:
         raise ValueError(
             "publication violates owner publication policy: " + ", ".join(violations)

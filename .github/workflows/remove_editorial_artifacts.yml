@@ -1,0 +1,84 @@
+name: Remove Editorial Notes From Published Articles
+run-name: >-
+  ${{ inputs.apply && format('APPLY - remove editorial notes on {0}', inputs.site)
+      || format('CHECK ONLY - editorial notes on {0}', inputs.site) }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: One site per run
+        required: true
+        type: choice
+        options:
+          - DRGUYROFE_CO_IL
+          - DRGUYROFE_COM
+          - GUYROFE_COM
+      apply:
+        description: Change the live articles (leave off for a check-only run)
+        required: true
+        default: false
+        type: boolean
+      confirm:
+        description: Needed only to apply - type REMOVE-EDITORIAL-NOTES- followed by the site name
+        required: false
+        default: ''
+        type: string
+      only_slug:
+        description: Optional - limit the run to one article slug (for a first test)
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: remove-editorial-notes
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - run: pip install -r requirements.txt
+
+      - name: Run focused safeguards
+        run: python -m unittest tests.test_editorial_artifacts
+
+      - name: Check or apply the exact listed edits
+        env:
+          SITE: ${{ inputs.site }}
+          APPLY: ${{ inputs.apply }}
+          CONFIRM: ${{ inputs.confirm }}
+          ONLY_SLUG: ${{ inputs.only_slug }}
+          WORDPRESS_DRGUYROFE_CO_IL_USER: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_USER }}
+          WORDPRESS_DRGUYROFE_CO_IL_API: ${{ secrets.WORDPRESS_DRGUYROFE_CO_IL_API }}
+          WORDPRESS_GUYROFE_COM_USER: ${{ secrets.WORDPRESS_GUYROFE_COM_USER }}
+          WORDPRESS_GUYROFE_COM_API: ${{ secrets.WORDPRESS_GUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_API: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_SITE_ID }}
+        run: |
+          args=(--site "${SITE}" --receipts editorial-cleanup-receipts)
+          if [[ -n "${ONLY_SLUG}" ]]; then
+            args+=(--only-slug "${ONLY_SLUG}")
+          fi
+          if [[ "${APPLY}" == "true" ]]; then
+            args+=(--apply --confirm "${CONFIRM}")
+          fi
+          python scripts/remove_editorial_artifacts.py "${args[@]}"
+
+      - name: Keep the report and the backups
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: editorial-cleanup-${{ inputs.site }}-${{ github.run_id }}
+          path: editorial-cleanup-receipts/
+          retention-days: 90

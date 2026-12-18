@@ -1,0 +1,118 @@
+"""Keep editorial-process language out of published articles.
+
+Generated articles sometimes leak notes meant for the editor, such as
+"כל טענה רפואית מחייבת ביקורת אנושית לפני פרסום" or "הטיוטה נועדה...".
+Readers of a published article should never see draft or review notes.
+
+``find_editorial_artifacts`` reports such sentences, and
+``strip_editorial_artifacts`` removes them conservatively: it drops the review
+clause and keeps the general-information disclaimer when one is present.
+"""
+from __future__ import annotations
+
+import re
+
+# Phrases that only make sense before publication. Kept narrow on purpose so
+# that ordinary medical text (for example "טיוטת הנחיה של FDA") still passes.
+ARTIFACT_PATTERNS = (
+    re.compile(r"לפני\s+(?:ה)?פרסום"),
+    re.compile(r"(?:^|[\s*>(\"'״])(?:ה|ב|מה|שבה|ל)טיוטה(?=$|[\s.,:;!?*)\"'״])"),
+    re.compile(r"טיוטה\s+זו"),
+    re.compile(r"המיועד(?:ת|ים|ות)?\s+לפרסום"),
+    re.compile(r"החלטת\s+פרסום"),
+    re.compile(r"\bbefore\s+publication\b", re.IGNORECASE),
+    re.compile(r"\bthis\s+draft\b", re.IGNORECASE),
+)
+
+# Trailing review clauses, removed from the end of an otherwise useful sentence.
+_REVIEW_CLAUSES = (
+    re.compile(r",?\s+(?:ו|ולכן\s+)?כל\s+(?:ה)?טענ[^.]*$"),
+    re.compile(r",?\s+ו(?:מחייב|מחייבת|מחייבים|מחייבות)\s[^.]*$"),
+    re.compile(r",?\s+ויש\s+להעביר\S*\s[^.]*$"),
+)
+
+# "הטיוטה" is feminine and "המאמר" is masculine, so verbs that follow change too.
+_MASCULINE = {
+    "נועדה": "נועד",
+    "ונועדה": "ונועד",
+    "מיועדת": "מיועד",
+    "מספקת": "מספק",
+    "ומספקת": "ומספק",
+    "מבוססת": "מבוסס",
+    "אינה": "אינו",
+    "ואינה": "ואינו",
+    "מחייבת": "מחייב",
+    "ומחייבת": "ומחייב",
+}
+
+_LINE_PREFIX = re.compile(r"^(\s*(?:>\s*)?(?:\*\*[^*]+:\*\*\s*)?(?:\*\*|\*)?)")
+_LINE_SUFFIX = re.compile(r"((?:\*\*|\*)?\s*)$")
+
+
+def is_editorial_artifact(text: str) -> bool:
+    return any(pattern.search(text or "") for pattern in ARTIFACT_PATTERNS)
+
+
+def _sentences(text: str) -> list[str]:
+    return [part for part in re.split(r"(?<=[.!?])\s+", text) if part]
+
+
+def find_editorial_artifacts(content: str) -> list[str]:
+    """Return every sentence in ``content`` that reads as an editorial note."""
+    found = []
+    for line in (content or "").splitlines():
+        if not is_editorial_artifact(line):
+            continue
+        body = line[len(_LINE_PREFIX.match(line).group(1)):]
+        for sentence in _sentences(body.strip()):
+            if is_editorial_artifact(sentence):
+                found.append(sentence.rstrip("* ").strip())
+    return found
+
+
+def rewrite_sentence(sentence: str) -> str:
+    """Return the sentence without its editorial note, or "" to drop it."""
+    if not is_editorial_artifact(sentence):
+        return sentence
+    match = re.match(r"^(טיוטה זו|הטיוטה|המידע בטיוטה זו)\s", sentence)
+    if match:
+        if match.group(1).startswith("המידע"):
+            sentence = sentence.replace("המידע בטיוטה זו", "המידע במאמר זה", 1)
+        else:
+            subject = "מאמר זה" if match.group(1) == "טיוטה זו" else "המאמר"
+            sentence = sentence.replace(match.group(1), subject, 1)
+            sentence = " ".join(_MASCULINE.get(word, word) for word in sentence.split(" "))
+        if not is_editorial_artifact(sentence):
+            return sentence
+    core = sentence.rstrip(".").rstrip()
+    for clause in _REVIEW_CLAUSES:
+        shorter = clause.sub("", core)
+        if shorter != core:
+            shorter = shorter.strip().rstrip(",")
+            if len(shorter.split()) >= 4 and not is_editorial_artifact(shorter):
+                return shorter + "."
+            break
+    return ""
+
+
+def strip_editorial_artifacts(content: str) -> str:
+    """Remove editorial notes from Markdown, line by line, keeping formatting."""
+    lines_out = []
+    for line in (content or "").splitlines():
+        if not is_editorial_artifact(line):
+            lines_out.append(line)
+            continue
+        prefix = _LINE_PREFIX.match(line).group(1)
+        rest = line[len(prefix):]
+        suffix = _LINE_SUFFIX.search(rest).group(1)
+        body = rest[: len(rest) - len(suffix)] if suffix else rest
+        kept = [new for new in (rewrite_sentence(s) for s in _sentences(body)) if new]
+        if kept:
+            lines_out.append(prefix + " ".join(kept) + suffix)
+        elif suffix.strip() and not prefix.strip("> ").strip() and lines_out:
+            # Keep the closing emphasis marker of a paragraph that began earlier.
+            lines_out[-1] = lines_out[-1].rstrip() + suffix.strip()
+    cleaned = "\n".join(lines_out)
+    if content.endswith("\n"):
+        cleaned += "\n"
+    return cleaned
