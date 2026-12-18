@@ -11,10 +11,11 @@
       "source_draft": "content_drafts/2026-07-27-topic-05.md",
       "edits": [
         {
-          "old": "כל טענה רפואית וכל נוסח המיועד לפרסום מחייבים ביקורת אנושית ובדיקת רופא לפני הפרסום.",
-          "new": ""
+          "old": "אינו מהווה אבחון או הנחיה אישית, ומחייב ביקורת של רופא או רופאה מוסמכים לפני פרסום או יישום רפואי.",
+          "new": "אינו מהווה אבחון או הנחיה אישית."
         }
-      ]
+      ],
+      "note": "Live text differs from the source draft; edit taken from the live page on 2026-12-18."
     },
     {
       "site_key": "GUYROFE_COM",
@@ -143,8 +144,8 @@
     {
       "site_key": "GUYROFE_COM",
       "platform": "wordpress",
-      "url": "https://guyrofe.com/guy-rofe-pilot-2026-08-09-topic-06-run-31299936904-attempt-1/",
-      "slug": "guy-rofe-pilot-2026-08-09-topic-06-run-31299936904-attempt-1",
+      "url": "https://guyrofe.com/%d7%92%d7%99%d7%9c-%d7%94%d7%9e%d7%a2%d7%91%d7%a8-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%90%d7%91%d7%97%d7%95%d7%9f-%d7%95%d7%90%d7%a4%d7%a9%d7%a8%d7%95%d7%99%d7%95%d7%aa/",
+      "slug": "גיל-המעבר-תסמינים-אבחון-ואפשרויות",
       "published": "2026-08-09",
       "source_draft": "content_drafts/2026-08-09-topic-06-run-31299936904-attempt-1.md",
       "edits": [
@@ -156,7 +157,8 @@
           "old": "המאמר מספק מידע כללי בלבד ומחייב ביקורת רפואית אנושית לפני פרסום.",
           "new": "המאמר מספק מידע כללי בלבד."
         }
-      ]
+      ],
+      "original_url": "https://guyrofe.com/guy-rofe-pilot-2026-08-09-topic-06-run-31299936904-attempt-1/"
     },
     {
       "site_key": "DRGUYROFE_CO_IL",
