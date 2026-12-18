@@ -123,15 +123,21 @@ class WordPressSite:
         self.auth = (user, password)
         self.endpoint = site["base_url"].rstrip("/") + "/wp-json/wp/v2/posts"
         self.session = session
+        self.retry_wait = 15
 
     def get(self, slug: str) -> dict:
-        response = self.session.get(
-            self.endpoint,
-            params={"slug": slug, "context": "edit", "status": "publish"},
-            auth=self.auth,
-            headers=WORDPRESS_HEADERS,
-            timeout=30,
-        )
+        # Reads only: the host throttles bursts with 429/503, so wait and retry.
+        for attempt in range(5):
+            response = self.session.get(
+                self.endpoint,
+                params={"slug": slug, "context": "edit", "status": "publish"},
+                auth=self.auth,
+                headers=WORDPRESS_HEADERS,
+                timeout=30,
+            )
+            if getattr(response, "status_code", 200) not in (429, 502, 503, 504) or attempt == 4:
+                break
+            time.sleep(self.retry_wait * (attempt + 1))
         response.raise_for_status()
         posts = response.json()
         if len(posts) != 1:
@@ -261,7 +267,7 @@ def _plain(body) -> str:
 # ------------------------------------------------------------------- runner
 
 def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
-        manifest: dict | None = None, client=None) -> dict:
+        manifest: dict | None = None, client=None, pause: float = 0) -> dict:
     manifest = manifest or load_manifest()
     articles = [a for a in manifest["articles"] if a["site_key"] == site_key]
     if only_slug:
@@ -273,7 +279,9 @@ def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
         client = WixSite(site) if site.get("platform") == "wix" else WordPressSite(site)
     receipts_dir.mkdir(parents=True, exist_ok=True)
     report = {"site_key": site_key, "mode": "apply" if apply else "check", "started_at": utc_now(), "articles": []}
-    for article in articles:
+    for index, article in enumerate(articles):
+        if index and pause:
+            time.sleep(pause)
         entry = {"url": article["url"], "slug": article["slug"]}
         try:
             post = client.get(article["slug"])
@@ -326,7 +334,7 @@ def main() -> int:
     args = parser.parse_args()
     if args.apply and args.confirm != confirmation_phrase(args.site):
         raise PermissionError(f"Applying needs the exact confirmation {confirmation_phrase(args.site)}")
-    report = run(args.site, apply=args.apply, receipts_dir=args.receipts, only_slug=args.only_slug)
+    report = run(args.site, apply=args.apply, receipts_dir=args.receipts, only_slug=args.only_slug, pause=3)
     print(json.dumps(report["summary"], ensure_ascii=False, indent=2))
     for article in report["articles"]:
         state = "error" if article.get("error") else "applied" if article.get("applied") else (
