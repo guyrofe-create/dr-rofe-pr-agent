@@ -16,6 +16,8 @@ from difflib import SequenceMatcher
 from urllib.parse import urlsplit, urlunsplit
 
 import requests
+from reputation_core.book_promotion import ensure_book_line
+
 from . import common
 
 GRAPH_VERSION = os.environ.get("META_GRAPH_VERSION", "v25.0")
@@ -223,6 +225,8 @@ def publish_facebook(
 ):
     page_id = common.env("FACEBOOK_PAGE_ID")
     token = common.env("FACEBOOK_PAGE_TOKEN")
+    # Every post links to the owner's books page, even text approved earlier.
+    body = ensure_book_line(body, "facebook")
     message = common.shorten_for_social(
         title, url, max_len=1800, body=body, footer=disclosure
     )

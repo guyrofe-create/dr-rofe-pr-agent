@@ -1,0 +1,36 @@
+name: Delete LinkedIn Post
+
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'Post URN (urn:li:share:...) or its linkedin.com/feed/update/... link'
+        required: true
+        type: string
+      confirm_delete:
+        description: 'I approve deleting this post'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    if: ${{ inputs.confirm_delete == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install requests
+      - name: Delete the post
+        run: python scripts/linkedin_delete.py
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_POST: ${{ inputs.post }}
+          LINKEDIN_CONFIRM_DELETE: ${{ inputs.confirm_delete }}
