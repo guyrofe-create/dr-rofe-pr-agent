@@ -169,3 +169,20 @@ def render_book_line(platform: str, config: dict | None = None) -> str:
         "כתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי "
         f"וטיפולי פוריות בישראל. לכל הספרים: {link}"
     )
+
+
+def ensure_book_line(text: str, platform: str, config: dict | None = None) -> str:
+    """Return the post text with the books-page line, adding it if missing.
+
+    Posts approved before the book line existed (or written by hand) still
+    end their content with the owner's books page. Text that already links
+    to the books page is returned unchanged.
+    """
+    config = config if config is not None else load_config()
+    line = render_book_line(platform, config)
+    if not line:
+        return text or ""
+    content = (text or "").rstrip()
+    if _books_page(config) in content:
+        return content
+    return f"{content}\n\n{line}" if content else line

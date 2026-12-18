@@ -6,6 +6,7 @@ import hashlib
 import base64
 import random
 import string
+import re
 import urllib.parse
 
 
@@ -68,3 +69,22 @@ def shorten_for_social(title, url, max_len=250, body=None, footer=None):
     text = f"{title}\n\n{body}".strip() if body else title
     text = text if len(text) <= room else text[: room - 1].rstrip() + "…"
     return text + suffix
+
+
+# ─── Links inside post text ──────────────────────────────────────────────────
+
+_URL_IN_TEXT = re.compile(r"https?://[^\s<>\"]+")
+# Characters that may stay as they are in a URL; "%" keeps encoded parts as-is.
+_URL_SAFE = ":/?#[]@!$&'()*+,;=%-._~"
+
+
+def linkable_urls(text):
+    """Percent-encode non-ASCII characters in every URL inside the text.
+
+    Some networks (LinkedIn) turn only the ASCII start of a Hebrew URL into a
+    link, so readers land on the homepage. Encoded URLs open the exact page.
+    """
+    return _URL_IN_TEXT.sub(
+        lambda match: urllib.parse.quote(match.group(0), safe=_URL_SAFE),
+        text or "",
+    )
