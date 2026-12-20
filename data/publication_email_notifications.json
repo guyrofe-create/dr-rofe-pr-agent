@@ -2110,6 +2110,20 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7540490358946750464/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppN3BEVEJOeU93RndtSVlNb2hpM0FR"
       ]
+    },
+    "expired:apr_780890818ef2b2fa33805b11a51c8f2f9729a1c17ad8e0a73ea167a3918d6104:2026-08-13T07:44:03Z": {
+      "recorded_at": "2026-12-20T22:14:14.626936+00:00",
+      "approval_id": "apr_780890818ef2b2fa33805b11a51c8f2f9729a1c17ad8e0a73ea167a3918d6104",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-13-topic-90-run-31677663608-attempt-1.md",
+      "published_approval_id": "apr_780890818ef2b2fa33805b11a51c8f2f9729a1c17ad8e0a73ea167a3918d6104",
+      "campaign_result": "content_drafts/campaigns/2026-08-13-topic-90-run-31677663608-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-13-topic-90-run-31677663608-attempt-1/",
+        "https://www.facebook.com/122199143306942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7493574708882395138/",
+        "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEIqukoDt4tX9Sg"
+      ]
     }
   }
 }
