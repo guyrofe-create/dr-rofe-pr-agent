@@ -5257,6 +5257,105 @@
       "status": "reconciliation_required",
       "started_at": "2026-12-18T01:44:27Z",
       "updated_at": "2026-12-18T01:44:45Z"
+    },
+    "pub_c196f19c5c341f1f7f28bf75a0e7cd3e98d5771e8719cfede7c514ec72582359": {
+      "version": 7,
+      "idempotency_key": "pub_c196f19c5c341f1f7f28bf75a0e7cd3e98d5771e8719cfede7c514ec72582359",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "canonical_wordpress__media__hero",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "36286ff1bfaead635811e9813585611431eebaf883d301f817429f217fa3f5b0",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:15Z",
+      "published_at": "2026-12-20T18:56:19Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-20-topic-87-run-50620400356-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-20-topic-87-run-50620400356-attempt-1-hero",
+        "sha256": "f1475d32e7b4b8fcfd26003fd855ae1f6cb3f22cde67ea707833eb7f759f7c4c",
+        "metadata_verified": true
+      }
+    },
+    "pub_383c208489c0300592d5d85887639120c3bd2732fab509d0984e164927a80597": {
+      "version": 7,
+      "idempotency_key": "pub_383c208489c0300592d5d85887639120c3bd2732fab509d0984e164927a80597",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "guyrofe.com",
+      "request_sha256": "1861485a0443135870d16362912c84bb42d62d0f7ee0b7c17eb19a0587c6e219",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:19Z",
+      "published_at": "2026-12-20T18:56:25Z",
+      "url": "https://guyrofe.com/%d7%a9%d7%9c%d7%99%d7%94-%d7%a0%d7%a2%d7%95%d7%a6%d7%94-%d7%92%d7%95%d7%a8%d7%9e%d7%99-%d7%a1%d7%99%d7%9b%d7%95%d7%9f-%d7%90%d7%91%d7%97%d7%95%d7%9f/",
+      "provider_receipt": null
+    },
+    "pub_459306d8673f4080f22ac09b4068a4f594aa1376123088a73e1c1818169da8e8": {
+      "version": 7,
+      "idempotency_key": "pub_459306d8673f4080f22ac09b4068a4f594aa1376123088a73e1c1818169da8e8",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "facebook_page__media__landscape",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "d120a5406239e6a07fb5548036438dcaeef17439e09e7661cdd21962def8fed3",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:26Z",
+      "published_at": "2026-12-20T18:56:29Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-20-topic-87-run-50620400356-attempt-1-landscape.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-20-topic-87-run-50620400356-attempt-1-landscape",
+        "sha256": "bd9c42533cafff006e5dbe46e575949c750d60e881f47644f5ff909fcfe65ab2",
+        "metadata_verified": true
+      }
+    },
+    "pub_30cf55bc7c8d6984814a043f1bc3c0dac83306cd532dd2dd388f67c13fd8b172": {
+      "version": 7,
+      "idempotency_key": "pub_30cf55bc7c8d6984814a043f1bc3c0dac83306cd532dd2dd388f67c13fd8b172",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "request_sha256": "4c517e72365a17df95d6665cd12651257f9873d116c593044933aca9b576fbaf",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:29Z",
+      "published_at": "2026-12-20T18:56:34Z",
+      "url": "https://www.facebook.com/122221192280942441",
+      "provider_receipt": null
+    },
+    "pub_2184ea526be60f7d9370ed6bb1ca2bee0033f45d78bfe79874ca6c73ae2c3bd9": {
+      "version": 7,
+      "idempotency_key": "pub_2184ea526be60f7d9370ed6bb1ca2bee0033f45d78bfe79874ca6c73ae2c3bd9",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "request_sha256": "ba029ea0eefa5001b7c452461ef404a04ccfb2ea32cc329085eeb44b3b57e8cf",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:34Z",
+      "published_at": "2026-12-20T18:56:37Z",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7540490358946750464/",
+      "provider_receipt": null
+    },
+    "pub_4148d1df1b56380551db0d669f7297263a1752d3d0aacc16babd99b3f0e9096d": {
+      "version": 7,
+      "idempotency_key": "pub_4148d1df1b56380551db0d669f7297263a1752d3d0aacc16babd99b3f0e9096d",
+      "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "request_sha256": "ea74e49f4d3f7b9f69256de61cb04c4c35ad985c609535dd6066e2fdf0377065",
+      "status": "published",
+      "started_at": "2026-12-20T18:56:37Z",
+      "published_at": "2026-12-20T18:56:47Z",
+      "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppN3BEVEJOeU93RndtSVlNb2hpM0FR",
+      "provider_receipt": {
+        "name": "accounts/110345401117888665629/locations/14140768355740435987/localPosts/6114469187877435476",
+        "state": "LIVE",
+        "createTime": "2026-12-20T18:56:40.384270339Z",
+        "searchUrl": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDppN3BEVEJOeU93RndtSVlNb2hpM0FR",
+        "account": "accounts/110345401117888665629",
+        "location": "accounts/110345401117888665629/locations/14140768355740435987"
+      }
     }
   }
 }
