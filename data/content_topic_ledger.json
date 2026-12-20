@@ -4466,7 +4466,7 @@
       "topic": "שליה נעוצה: גורמי סיכון, אבחון בהריון והשלכות על הלידה והסיכון לדימום חמור",
       "normalized_topic": "שליה נעוצה גורמי סיכון אבחון בהריון והשלכות על הלידה והסיכון לדימום חמור",
       "first_seen_at": "2026-12-20T11:41:32.178150+00:00",
-      "last_seen_at": "2026-12-20T11:41:32.178150+00:00",
+      "last_seen_at": "2026-12-20T11:43:29Z",
       "titles": [
         "שליה נעוצה: גורמי סיכון, אבחון בהריון והשלכות על הלידה והסיכון לדימום חמור | ד״ר גיא רופא"
       ],
@@ -4486,6 +4486,21 @@
           "source": "autonomous_content",
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-20-topic-87-run-50620400356-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-20T11:41:32.178150+00:00",
+          "source": "draft",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-20-topic-87-run-50620400356-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-20T11:43:29Z",
+          "source": "approval_bundle",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-20-topic-87-run-50620400356-attempt-1.md",
+          "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd"
         }
       ]
     }
