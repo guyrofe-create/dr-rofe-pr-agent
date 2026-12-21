@@ -4518,6 +4518,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_bc6208574743a24549486677",
+      "topic": "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
+      "normalized_topic": "מה עומד מאחורי הכותרת פחות סימני שאלה יותר ידע כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
+      "first_seen_at": "2026-12-21T14:20:37.715300+00:00",
+      "last_seen_at": "2026-12-21T14:20:37.715300+00:00",
+      "titles": [
+        "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-21T14:20:37.715300+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-21T14:20:37.715300+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md"
+        }
+      ]
     }
   ]
 }

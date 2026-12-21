@@ -1,6 +1,25 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
+      "title": "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא",
+      "topic": "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
+      "excerpt": "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: בדיקת מי שפיר והיסטרוסקופיה אינן חלופות זו לזו. מי שפיר היא פעולה פולשנית המתבצעת בהריו",
+      "generated_at": "2026-12-21T14:20:37.715300+00:00",
+      "content_stream": "health_news",
+      "destination_site_key": "DRGUYROFE_CO_IL",
+      "scheduled_channels": [
+        "facebook",
+        "linkedin",
+        "blogger"
+      ],
+      "cadence_week": "week-of-2026-12-20",
+      "cadence_local_date": "2026-12-21",
+      "public_execution_allowed": false,
+      "source_brief": "opportunity_drafts/health-news-95ba9b1d0f892dd4.json",
+      "analyzed_news_url": "https://www.ynet.co.il/health/article/ryo0wehxmg"
+    },
+    {
       "path": "content_drafts/2026-12-20-topic-87-run-50620400356-attempt-1.md",
       "title": "שליה נעוצה: גורמי סיכון, אבחון בהריון והשלכות על הלידה והסיכון לדימום חמור | ד״ר גיא רופא",
       "topic": "שליה נעוצה: גורמי סיכון, אבחון בהריון והשלכות על הלידה והסיכון לדימום חמור",
@@ -482,19 +501,6 @@
       "public_execution_allowed": false,
       "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
       "topic_seed_usage": "discovery_only"
-    },
-    {
-      "path": "content_drafts/2026-10-27-topic-86-run-40497742072-attempt-1.md",
-      "title": "ערך מנבא חיובי ושלילי: כיצד שכיחות המחלה משפיעה על משמעות תוצאת הבדיקה | ד״ר גיא רופא",
-      "topic": "ערך מנבא חיובי ושלילי: כיצד שכיחות המחלה משפיעה על משמעות תוצאת הבדיקה",
-      "excerpt": "ערך מנבא חיובי ושלילי: כיצד שכיחות המחלה משפיעה על משמעות תוצאת הבדיקה | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה: תוצאה חיובית אינה מוכיחה בהכרח שאדם חולה, ותוצאה שלילית אינה שוללת תמיד מחלה. משמעותה המעשי",
-      "generated_at": "2026-10-27T11:39:30.108826+00:00",
-      "content_stream": "evergreen_knowledge",
-      "destination_site_key": "DRGUYROFE_COM",
-      "scheduled_channels": [],
-      "cadence_week": "week-of-2026-10-25",
-      "cadence_local_date": "2026-10-27",
-      "public_execution_allowed": false
     }
   ]
 }

@@ -2,6 +2,20 @@
   "version": 7,
   "bundles": [
     {
+      "approval_id": "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90",
+      "status": "awaiting_explicit_approval",
+      "draft_path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
+      "bundle_path": "approval_bundles/apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90.json",
+      "preview_path": "approval_bundles/apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90.html",
+      "created_at": "2026-12-21T14:22:21Z",
+      "required_approval_scopes": [
+        "medical_content",
+        "public_publication"
+      ],
+      "image_status": "ready",
+      "image_selection_error": null
+    },
+    {
       "approval_id": "apr_81cf575769f484a11c1c97805583d922d09ad73afdbae7774f6aa71f57dc88dd",
       "status": "awaiting_explicit_approval",
       "draft_path": "content_drafts/2026-12-20-topic-87-run-50620400356-attempt-1.md",
