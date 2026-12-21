@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-17T11:07:37.846091+00:00",
+  "generated_at": "2026-12-21T12:05:44.851824+00:00",
   "objective": "Maximize accurate first-page and discovery visibility with the existing asset portfolio.",
   "policy": "Effort follows authority, measured visibility, audience fit and control; account count alone is not a success metric.",
   "asset_count": 67,
@@ -513,7 +513,7 @@
       "final_url": "https://www.facebook.com/drguyrofe",
       "content_audit": "complete",
       "title": "ד״ר גיא רופא - יוצר תוכן רפואי | Haifa",
-      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 1 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
+      "meta_description": "‎ד״ר גיא רופא - יוצר תוכן רפואי‎, Haifa. 74 followers · 5 talking about this. ‎יוצר תוכן ברפואה - מנגיש מהידע שלו עם שליחות ליצירת תוכן רפואי קל להבנה‎",
       "canonical": "https://www.facebook.com/drguyrofe",
       "noindex": false,
       "entity_in_title": true,
@@ -1823,8 +1823,8 @@
       "effort": "quarantine",
       "reason": "Low-quality mirror/network risk outweighs routine publishing value.",
       "next_action": "no_automation_no_cross_link_network",
-      "reachability": "not_found",
-      "http_status": 410,
+      "reachability": "access_restricted_or_anti_bot",
+      "http_status": 429,
       "final_url": "https://dr-guy-rofe.creator-spring.com/",
       "content_audit": "manual_required",
       "title": null,
@@ -1837,7 +1837,7 @@
       "schema_types": [],
       "seo_issues": [],
       "action_checklist": [
-        "read_only_confirm_public_url_before_future_publication"
+        "manual_browser_audit"
       ],
       "audit_complete": false,
       "public_execution_allowed": false
