@@ -1,0 +1,117 @@
+{
+  "draft": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
+  "title": "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא",
+  "status": "completed",
+  "published_at": "2026-12-21T23:39:12.452299+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.co.il",
+      "status": "published",
+      "target_id": "canonical_wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a4%d7%97%d7%95%d7%aa-%d7%a1%d7%99%d7%9e%d7%a0%d7%99-%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%95%d7%aa%d7%a8-%d7%99%d7%93%d7%a2-%d7%9b%d7%9c-%d7%9e%d7%94/",
+      "detail": "idempotency_key=pub_1bb008510bca15eb8845d23a4d83b13053dd769629958d184e3db0f593437791"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "verified",
+      "url": "https://www.drguyrofe.co.il/%d7%a4%d7%97%d7%95%d7%aa-%d7%a1%d7%99%d7%9e%d7%a0%d7%99-%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%95%d7%aa%d7%a8-%d7%99%d7%93%d7%a2-%d7%9b%d7%9c-%d7%9e%d7%94/",
+      "detail": "title, canonical, description, entity schema and internal links verified"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-21-topic-90-run-50820782167-attempt-1-hero.png",
+      "detail": "wikimedia_commons_licensed_photo"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "published",
+      "target_id": "facebook_page",
+      "url": "https://www.facebook.com/122221350794942441",
+      "detail": "idempotency_key=pub_0077ab77f61c73821362dfb532ee8c97986c59db3e0f7e1138bc0de254d66ee0"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "published",
+      "target_id": "linkedin_member",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7540923856740438017/",
+      "detail": "idempotency_key=pub_9ab1d109fe72530d19f3b0604ed57d591dcee564efe33259382b2fdb8b028898"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "published",
+      "target_id": "blogger_blog",
+      "url": "https://guyrofe.blogspot.com/2026/12/blog-post_21.html",
+      "detail": "idempotency_key=pub_781ff01bf3314bcec1b31615cf906bba6476f34ad7846d0b9322e3d77a90f4c0"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90",
+  "search_target": {
+    "primary_query": "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר",
+    "secondary_queries": [
+      "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
+      "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר ד״ר גיא רופא",
+      "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "news_analysis"
+  },
+  "canonical_url": "https://www.drguyrofe.co.il/%d7%a4%d7%97%d7%95%d7%aa-%d7%a1%d7%99%d7%9e%d7%a0%d7%99-%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%95%d7%aa%d7%a8-%d7%99%d7%93%d7%a2-%d7%9b%d7%9c-%d7%9e%d7%94/",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}

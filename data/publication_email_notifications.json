@@ -2124,6 +2124,19 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7493574708882395138/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEIqukoDt4tX9Sg"
       ]
+    },
+    "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90:cf7a44c9389c7d702d8cad4b735a3d863cc59aa24efce866cf86aefbe4344391": {
+      "sent_at": "2026-12-21T23:39:13.880692+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90",
+      "state": "success",
+      "subject": "אישור פרסום: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.co.il/%d7%a4%d7%97%d7%95%d7%aa-%d7%a1%d7%99%d7%9e%d7%a0%d7%99-%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%95%d7%aa%d7%a8-%d7%99%d7%93%d7%a2-%d7%9b%d7%9c-%d7%9e%d7%94/",
+        "https://www.facebook.com/122221350794942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7540923856740438017/",
+        "https://guyrofe.blogspot.com/2026/12/blog-post_21.html"
+      ]
     }
   }
 }

@@ -4524,7 +4524,7 @@
       "topic": "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
       "normalized_topic": "מה עומד מאחורי הכותרת פחות סימני שאלה יותר ידע כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
       "first_seen_at": "2026-12-21T14:20:37.715300+00:00",
-      "last_seen_at": "2026-12-21T14:22:21Z",
+      "last_seen_at": "2026-12-21T23:39:12.452299+00:00",
       "titles": [
         "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא"
       ],
@@ -4559,6 +4559,21 @@
           "stream": "health_news",
           "draft_path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
           "approval_id": "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-21T23:39:12.452299+00:00",
+          "source": "campaign",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
+          "approval_id": "apr_b0001ab83f520366f621bd55aef932bcd2f236b2a9ae72cd4679c0e17717bc90",
+          "campaign_status": "completed",
+          "urls": [
+            "https://guyrofe.blogspot.com/2026/12/blog-post_21.html",
+            "https://www.drguyrofe.co.il/%d7%a4%d7%97%d7%95%d7%aa-%d7%a1%d7%99%d7%9e%d7%a0%d7%99-%d7%a9%d7%90%d7%9c%d7%94-%d7%99%d7%95%d7%aa%d7%a8-%d7%99%d7%93%d7%a2-%d7%9b%d7%9c-%d7%9e%d7%94/",
+            "https://www.facebook.com/122221350794942441",
+            "https://www.linkedin.com/feed/update/urn:li:share:7540923856740438017/"
+          ]
         }
       ]
     }
