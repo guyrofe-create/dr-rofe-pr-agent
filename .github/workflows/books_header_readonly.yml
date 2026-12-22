@@ -29,7 +29,7 @@ jobs:
               for(const [name,width,height] of [['desktop',1348,926],['mobile',390,844]]){
                 const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:1});
                 const page=await context.newPage();
-                const res=await page.goto('https://guyrofe.com/',{waitUntil:'domcontentloaded',timeout:30000});
+                const target=phase==='after'?'https://guyrofe.com/?books_header_preview=20261222-1639':'https://guyrofe.com/'; const res=await page.goto(target,{waitUntil:'domcontentloaded',timeout:30000});
                 if(!res||res.status()!==200) throw Error('Public homepage not accessible '+name);
                 await page.locator('.elementor-element-8c142b5').waitFor({state:'attached',timeout:12000});
                 await page.screenshot({path:'evidence/'+phase+'-'+name+'.png',animations:'disabled'});
@@ -43,7 +43,7 @@ jobs:
                   await loc.waitFor({state:'visible',timeout:10000});
                   const box=await loc.boundingBox(); const href=await loc.getAttribute('href');
                   if(!box||box.y<0||box.y+box.height>height||box.x<0||box.x+box.width>width||!href||new URL(href,'https://guyrofe.com').pathname!='/https-guyrofe-com-books/') throw Error('Books link not visible or correct '+name);
-                  if(name==='mobile'&&(box.height<44||box.width<100))throw Error('Mobile target too small');
+                  if(name==='mobile'&&(box.height<44||box.width<100))throw Error('Mobile target too small'); if(name==='desktop'&&(box.height<34||!['rgb(8, 120, 168)','rgb(7, 88, 120)'].includes(await loc.evaluate(e=>getComputedStyle(e).backgroundColor))))throw Error('Desktop books link styling not applied');
                   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);
                   if(overflow)throw Error('Horizontal overflow '+name);
                   const hit=await loc.evaluate(el=>{const b=el.getBoundingClientRect();return el.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2))});
@@ -56,6 +56,18 @@ jobs:
               if(phase==='before') fs.writeFileSync('before-seo.json',JSON.stringify(result));
               else if(JSON.stringify(result)!==fs.readFileSync('before-seo.json','utf8'))throw Error('Homepage title/H1/canonical/description/robots changed');
               else console.log('SEO fields unchanged at both widths.');
+              if(phase==='after'){
+                const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1});
+                const page=await context.newPage();
+                try{
+                  const normal=await page.goto('https://guyrofe.com/',{waitUntil:'domcontentloaded',timeout:30000});
+                  const b=page.locator('#dr-rofe-books-header-cta a');
+                  let visible=false;try{await b.waitFor({state:'visible',timeout:6000});visible=true}catch{}
+                  if(visible){await page.screenshot({path:'evidence/live-mobile.png',animations:'disabled'});console.log('NORMAL URL shows new mobile books button.');}
+                  else console.log('NORMAL URL still serves old cached header; fresh URL fully verified.');
+                  console.log('Normal response cache headers',normal?.headers()['x-cache']||'',normal?.headers()['cf-cache-status']||'');
+                }catch(e){console.log('Normal URL additional verification not completed.')}finally{await context.close()}
+              }
             }finally{await browser.close()}
           }
           run().catch(e=>{console.error(e.message);process.exit(1)});
@@ -82,20 +94,6 @@ jobs:
               h=request("GET");assert h.get("id")==38 and h.get("status")=="publish" and h["meta"]["_elementor_template_type"]=="header"
               raw=h["meta"]["_elementor_data"];assert isinstance(raw,str)
               return raw,json.loads(raw)
-          # Elementor's own REST endpoint clears generated CSS and layout caches, not content.
-          def cache_request(method,url):
-              req=urllib.request.Request(url,headers={"Accept":"application/json","Cache-Control":"no-cache","User-Agent":"ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)","Authorization":"Basic "+token},method=method)
-              with opener.open(req,timeout=30) as res:
-                  return res.status,res.read(5_000_000)
-          # Verify the precise documented route rather than depending on an unrelated API index.
-          status,root_blob=cache_request("OPTIONS",origin+"/wp-json/elementor/v1/cache")
-          route=json.loads(root_blob)
-          if "DELETE" not in route.get("methods",[]) and not any("DELETE" in x.get("methods",[]) for x in route.get("endpoints",[])):
-              raise SystemExit("Official Elementor cache invalidation route unavailable; no write")
-          def clear_generated_cache():
-              status,_=cache_request("DELETE",origin+"/wp-json/elementor/v1/cache")
-              if status not in (200,204):raise RuntimeError("Elementor cache refresh not confirmed")
-              print("Elementor generated cache refresh confirmed",status)
           original,old=get()
           EXPECTED="22b5c6ae1bb75d50d829e7a1fe6591c7345ab215e3da5bd1ebd7231af1049c12"
           if fingerprint(old)!=EXPECTED: raise SystemExit("Header has changed since audit; stopped safely")
@@ -134,9 +132,8 @@ jobs:
               if ack.get("id")!=38:raise RuntimeError("Unexpected header update response")
               current=get()[1]
               if fingerprint(current)!=fingerprint(new):raise RuntimeError("Saved layout differs")
-              clear_generated_cache()
               subprocess.run(["node","verify-header.cjs","after"],check=True,env=testenv)
-              print("VERIFIED: exact header-only change persisted; mobile and desktop screenshots; link and SEO fields passed.")
+              print("VERIFIED: exact header-only change persisted; newly rendered page passed mobile, desktop, link and SEO checks. See normal URL result separately.")
           except BaseException as e:
               print("UPDATE NOT VERIFIED:",type(e).__name__,"attempting safe rollback")
               if attempted:
@@ -144,8 +141,7 @@ jobs:
                   if fingerprint(live)==fingerprint(new):
                       request("POST",{"meta":{"_elementor_data":original}})
                       if fingerprint(get()[1])!=EXPECTED:raise RuntimeError("ROLLBACK NOT VERIFIED")
-                      clear_generated_cache()
-                      print("Rollback verified: original header restored and generated cache refreshed.")
+                      print("Rollback verified: original header restored.")
                   elif fingerprint(live)==EXPECTED: print("Original header unchanged.")
                   else:raise RuntimeError("Concurrent or unexpected layout change; no overwrite.")
               raise
