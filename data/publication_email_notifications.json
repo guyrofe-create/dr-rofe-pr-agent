@@ -2161,6 +2161,17 @@
       "urls": [
         "https://www.drguyrofe.com/post/הטיית-פרסום-במחקרים-רפואיים-מדוע-תוצאות-שליליות-נעלמות-וכיצד-הדבר-משפיע-על-המסקנות"
       ]
+    },
+    "expired:apr_09c5edfacf78989bd2c03505dc6c55c1f8e76322b411ddb471cba6d7a7f7d06b:2026-08-16T09:55:25Z": {
+      "recorded_at": "2026-12-22T23:31:58.868617+00:00",
+      "approval_id": "apr_09c5edfacf78989bd2c03505dc6c55c1f8e76322b411ddb471cba6d7a7f7d06b",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-16-topic-90-run-31931866214-attempt-1.md",
+      "published_approval_id": "apr_09c5edfacf78989bd2c03505dc6c55c1f8e76322b411ddb471cba6d7a7f7d06b",
+      "campaign_result": "content_drafts/campaigns/2026-08-16-topic-90-run-31931866214-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-16-topic-90-run-31931866214-attempt-1/"
+      ]
     }
   }
 }
