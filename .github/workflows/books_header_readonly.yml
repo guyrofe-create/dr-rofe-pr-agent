@@ -87,9 +87,10 @@ jobs:
               req=urllib.request.Request(url,headers={"Accept":"application/json","Cache-Control":"no-cache","User-Agent":"ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)","Authorization":"Basic "+token},method=method)
               with opener.open(req,timeout=30) as res:
                   return res.status,res.read(5_000_000)
-          status,root_blob=cache_request("GET",origin+"/wp-json/")
-          root=json.loads(root_blob)
-          if "DELETE" not in root.get("routes",{}).get("/elementor/v1/cache",{}).get("methods",[]):
+          # Verify the precise documented route rather than depending on an unrelated API index.
+          status,root_blob=cache_request("OPTIONS",origin+"/wp-json/elementor/v1/cache")
+          route=json.loads(root_blob)
+          if "DELETE" not in route.get("methods",[]) and not any("DELETE" in x.get("methods",[]) for x in route.get("endpoints",[])):
               raise SystemExit("Official Elementor cache invalidation route unavailable; no write")
           def clear_generated_cache():
               status,_=cache_request("DELETE",origin+"/wp-json/elementor/v1/cache")
