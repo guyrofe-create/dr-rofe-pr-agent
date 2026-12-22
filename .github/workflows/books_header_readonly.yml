@@ -1,4 +1,4 @@
-name: Read-only books header capability check
+name: One-time approved books header enhancement
 on:
   push:
     branches: [books-header-audit-20261222]
@@ -6,68 +6,139 @@ on:
 permissions:
   contents: read
 jobs:
-  audit:
+  approved_header_update:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 9
     steps:
-      - name: Read WordPress API capability and exact book menu configuration
+      - name: Install browser for responsive public-page tests
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium
+      - name: Apply exact approved header-only change, verify and roll back on failure
         env:
           WORDPRESS_GUYROFE_COM_USER: ${{ secrets.WORDPRESS_GUYROFE_COM_USER }}
           WORDPRESS_GUYROFE_COM_API: ${{ secrets.WORDPRESS_GUYROFE_COM_API }}
         run: |
+          cat > verify-header.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs=require('fs');
+          async function run(){
+            const phase=process.argv[2]; const browser=await chromium.launch({headless:true});
+            try {
+              let result={};
+              for(const [name,width,height] of [['desktop',1348,926],['mobile',390,844]]){
+                const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:1});
+                const page=await context.newPage();
+                const res=await page.goto('https://guyrofe.com/',{waitUntil:'domcontentloaded',timeout:30000});
+                if(!res||res.status()!==200) throw Error('Public homepage not accessible '+name);
+                await page.locator('.elementor-element-8c142b5').waitFor({state:'attached',timeout:12000});
+                await page.screenshot({path:'evidence/'+phase+'-'+name+'.png',animations:'disabled'});
+                const seo=await page.evaluate(()=>({
+                    title:document.title, h1:[...document.querySelectorAll('h1')].map(x=>x.innerText.trim()),
+                    canonical:document.querySelector('link[rel=canonical]')?.getAttribute('href')||null,
+                    description:document.querySelector('meta[name=description]')?.getAttribute('content')||null,
+                    robots:document.querySelector('meta[name=robots]')?.getAttribute('content')||null}));
+                if(phase==='after'){
+                  const loc= name==='mobile' ? page.locator('#dr-rofe-books-header-cta a') : page.locator('.elementor-element-8c142b5 .elementor-nav-menu--main .menu-item-1102 > a');
+                  await loc.waitFor({state:'visible',timeout:10000});
+                  const box=await loc.boundingBox(); const href=await loc.getAttribute('href');
+                  if(!box||box.y<0||box.y+box.height>height||box.x<0||box.x+box.width>width||!href||new URL(href,'https://guyrofe.com').pathname!='/https-guyrofe-com-books/') throw Error('Books link not visible or correct '+name);
+                  if(name==='mobile'&&(box.height<44||box.width<100))throw Error('Mobile target too small');
+                  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);
+                  if(overflow)throw Error('Horizontal overflow '+name);
+                  const hit=await loc.evaluate(el=>{const b=el.getBoundingClientRect();return el.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2))});
+                  if(!hit)throw Error('Books button obstructed '+name);
+                  if(name==='mobile'){await loc.click();await page.waitForURL('https://guyrofe.com/https-guyrofe-com-books/',{timeout:15000});}
+                  console.log(name+' books link in first screen and usable',JSON.stringify(box));
+                }
+                result[name]=seo; await context.close();
+              }
+              if(phase==='before') fs.writeFileSync('before-seo.json',JSON.stringify(result));
+              else if(JSON.stringify(result)!==fs.readFileSync('before-seo.json','utf8'))throw Error('Homepage title/H1/canonical/description/robots changed');
+              else console.log('SEO fields unchanged at both widths.');
+            }finally{await browser.close()}
+          }
+          run().catch(e=>{console.error(e.message);process.exit(1)});
+          JS
+          mkdir -p evidence
           python - <<'PY'
-          import os,json,base64,urllib.request,urllib.error,urllib.parse
+          import os,json,hashlib,subprocess,copy,base64,urllib.request,urllib.error,urllib.parse
           origin="https://guyrofe.com"
-          user=os.getenv("WORDPRESS_GUYROFE_COM_USER")
-          password=os.getenv("WORDPRESS_GUYROFE_COM_API")
-          if not user or not password: raise SystemExit("WordPress connection missing")
+          user=os.getenv("WORDPRESS_GUYROFE_COM_USER");password=os.getenv("WORDPRESS_GUYROFE_COM_API")
+          if not user or not password:raise SystemExit("WordPress connection missing")
           token=base64.b64encode((user+":"+password).encode()).decode()
           class NoRedirect(urllib.request.HTTPRedirectHandler):
-              def redirect_request(self,*args,**kwargs): return None
+              def redirect_request(self,*args,**kwargs):return None
           opener=urllib.request.build_opener(NoRedirect)
-          def read(path,params=None):
-              url=origin+"/wp-json"+path+("?" + urllib.parse.urlencode(params) if params else "")
-              req=urllib.request.Request(url,headers={"Accept":"application/json","Cache-Control":"no-cache","User-Agent":"ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)","Authorization":"Basic "+token},method="GET")
-              try:
-                  with opener.open(req,timeout=20) as res:
-                      data=json.loads(res.read(5_000_000)); print(path,"HTTP",res.status);return data
-              except urllib.error.HTTPError as e: print(path,"HTTP",e.code);return None
-              except Exception as e: print(path,type(e).__name__);return None
-          root=read("/")
-          if not isinstance(root,dict): raise SystemExit("API route listing unavailable; no changes")
-          print("Relevant routes",[(k,v.get("methods")) for k,v in root.get("routes",{}).items() if any(t in k.lower() for t in ("menu","custom_css","elementor_library","global-styles","templates")) and not ("(?P" in k)])
-          menus=read("/wp/v2/menus",{"context":"edit","per_page":100,"_fields":"id,name,slug,locations"})
-          if isinstance(menus,list): print("menu metadata",menus)
-          items=read("/wp/v2/menu-items",{"context":"edit","per_page":100,"_fields":"id,title,url,menu_order,parent,menus,classes"})
-          if isinstance(items,list):
-              for item in items:
-                  t=item.get("title",{})
-                  title=t.get("raw") or t.get("rendered") or "" if isinstance(t,dict) else str(t)
-                  if "ספר" in title or "/https-guyrofe-com-books/" in str(item.get("url","")):
-                      print("books menu item:",item)
-          header=read("/wp/v2/elementor_library/38",{"context":"edit","_fields":"id,title,status,meta,modified_gmt"})
-          if not isinstance(header,dict) or header.get("id") != 38: raise SystemExit("Exact header unavailable")
-          meta=header.get("meta",{})
-          if meta.get("_elementor_template_type")!="header": raise SystemExit("Template type mismatch")
-          import hashlib
-          raw=meta.get("_elementor_data")
-          if isinstance(raw,str): data=json.loads(raw)
-          elif isinstance(raw,list): data=raw
-          else: raise SystemExit("Unknown layout format")
-          print("header original hash", hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest(),"modified",header.get("modified_gmt"),"data type",type(raw).__name__)
-          def walk(nodes,depth=0):
-              for n in nodes:
-                  s=n.get("settings",{})
-                  if isinstance(s,list):s={}
-                  wanted={}
-                  for k,v in s.items():
-                      if k in ("menu","menu_name","layout","breakpoint","align_items","justify_content","flex_direction","content_width","width","_column_size","_inline_size","width_mobile","width_tablet","hide_desktop","hide_tablet","hide_mobile","_element_id","css_classes","_css_classes") or k.startswith(("hide_","flex_direction_","justify_content_","align_items_","_column_size_")):
-                          if isinstance(v,(str,int,float,bool,dict,list)):wanted[k]=v
-                      elif "custom_css" in k:
-                          wanted[k]={"present":bool(v),"length":len(v) if isinstance(v,str) else 0}
-                  print("node",depth,n.get("id"),n.get("elType"),n.get("widgetType"),wanted,"setting_keys",list(s.keys()))
-                  walk(n.get("elements",[]),depth+1)
-          walk(data)
-          print("Header page setting keys", list(meta.get("_elementor_page_settings",{})) if isinstance(meta.get("_elementor_page_settings"),dict) else type(meta.get("_elementor_page_settings")).__name__)
-          print("Read-only check completed. No writes.")
+          endpoint=origin+"/wp-json/wp/v2/elementor_library/38"
+          def request(method,body=None):
+              url=endpoint+("?context=edit&_fields=id,title,status,meta,modified_gmt" if method=="GET" else "?_fields=id,status")
+              req=urllib.request.Request(url,data=None if body is None else json.dumps(body,ensure_ascii=False).encode(),headers={"Accept":"application/json","Content-Type":"application/json","Cache-Control":"no-cache","User-Agent":"ReputationAgent/guy-rofe-pilot (+https://guyrofe.com)","Authorization":"Basic "+token},method=method)
+              with opener.open(req,timeout=30) as res:
+                  print("Header API",method,"HTTP",res.status)
+                  return json.loads(res.read(5_000_000))
+          def fingerprint(data):return hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+          def get():
+              h=request("GET");assert h.get("id")==38 and h.get("status")=="publish" and h["meta"]["_elementor_template_type"]=="header"
+              raw=h["meta"]["_elementor_data"];assert isinstance(raw,str)
+              return raw,json.loads(raw)
+          original,old=get()
+          EXPECTED="22b5c6ae1bb75d50d829e7a1fe6591c7345ab215e3da5bd1ebd7231af1049c12"
+          if fingerprint(old)!=EXPECTED: raise SystemExit("Header has changed since audit; stopped safely")
+          if len(old)!=1 or old[0]["id"]!="f18e227" or [x.get("id") for x in old[0]["elements"]]!=["bf0dec9","b4c63ed"]:raise SystemExit("Layout mismatch; stopped")
+          html="""<style>
+          @media (min-width:768px) {
+            .elementor-element-b00c110 {display:none!important;}
+          }
+          @media (min-width:1025px) {
+            .elementor-element-8c142b5 .elementor-nav-menu--main .elementor-nav-menu {flex-wrap:nowrap!important;gap:0!important;}
+            .elementor-element-8c142b5 .elementor-nav-menu--main .elementor-item {padding-inline:8px!important;white-space:nowrap!important;margin-inline:0!important;}
+            .elementor-element-8c142b5 .elementor-nav-menu--main .menu-item-1102 > a {background:#0878a8!important;color:#fff!important;font-weight:700!important;border-radius:22px!important;padding:10px 16px!important;}
+            .elementor-element-8c142b5 .elementor-nav-menu--main .menu-item-1102 > a:hover,
+            .elementor-element-8c142b5 .elementor-nav-menu--main .menu-item-1102 > a:focus-visible {background:#075878!important;color:#fff!important;}
+          }
+          @media (max-width:767px) {
+            .elementor-element-b00c110 {display:block!important;width:100%!important;margin:0!important;}
+            #dr-rofe-books-header-cta {display:flex;justify-content:center;padding:2px 12px 4px;box-sizing:border-box;}
+            #dr-rofe-books-header-cta a {display:inline-flex;justify-content:center;align-items:center;min-height:46px;min-width:180px;max-width:100%;box-sizing:border-box;padding:8px 24px;border-radius:24px;background:#0878a8;color:white!important;font-size:18px;font-weight:700;text-decoration:none;white-space:nowrap;}
+            #dr-rofe-books-header-cta a:hover,#dr-rofe-books-header-cta a:focus-visible {background:#075878;}
+          }
+          </style><div id="dr-rofe-books-header-cta"><a href="https://guyrofe.com/https-guyrofe-com-books/">הספרים שלי</a></div>"""
+          new=copy.deepcopy(old)
+          new[0]["elements"].insert(1,{"id":"b00c110","elType":"widget","widgetType":"html","settings":{"html":html},"elements":[],"isInner":False})
+          # Ensure the exact invasive scope is one new header widget, not any existing element.
+          stripped=copy.deepcopy(new);stripped[0]["elements"].pop(1)
+          assert stripped==old
+          testenv={k:v for k,v in os.environ.items() if k not in ("WORDPRESS_GUYROFE_COM_USER","WORDPRESS_GUYROFE_COM_API")}
+          subprocess.run(["node","verify-header.cjs","before"],check=True,env=testenv)
+          # Reconfirm content immediately before write, preserving concurrent changes.
+          if fingerprint(get()[1])!=EXPECTED:raise SystemExit("Header changed during pretest; stopped")
+          attempted=False
+          try:
+              attempted=True
+              ack=request("POST",{"meta":{"_elementor_data":json.dumps(new,ensure_ascii=False,separators=(",",":"))}})
+              if ack.get("id")!=38:raise RuntimeError("Unexpected header update response")
+              current=get()[1]
+              if fingerprint(current)!=fingerprint(new):raise RuntimeError("Saved layout differs")
+              subprocess.run(["node","verify-header.cjs","after"],check=True,env=testenv)
+              print("VERIFIED: exact header-only change persisted; mobile and desktop screenshots; link and SEO fields passed.")
+          except BaseException as e:
+              print("UPDATE NOT VERIFIED:",type(e).__name__,"attempting safe rollback")
+              if attempted:
+                  _,live=get()
+                  if fingerprint(live)==fingerprint(new):
+                      request("POST",{"meta":{"_elementor_data":original}})
+                      if fingerprint(get()[1])!=EXPECTED:raise RuntimeError("ROLLBACK NOT VERIFIED")
+                      print("Rollback verified: original header restored.")
+                  elif fingerprint(live)==EXPECTED: print("Original header unchanged.")
+                  else:raise RuntimeError("Concurrent or unexpected layout change; no overwrite.")
+              raise
           PY
+      - name: Retain public before and after screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-books-header-before-after
+          path: evidence/*.png
+          if-no-files-found: ignore
+          retention-days: 3
