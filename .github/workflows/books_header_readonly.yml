@@ -45,5 +45,29 @@ jobs:
                   title=t.get("raw") or t.get("rendered") or "" if isinstance(t,dict) else str(t)
                   if "ספר" in title or "/https-guyrofe-com-books/" in str(item.get("url","")):
                       print("books menu item:",item)
+          for key,v in root.get("routes",{}).items():
+              if any(t in key for t in ("elementor/v1/site-editor/templates","elementor/v1/template-library/templates","/wp/v2/elementor_library","custom-css","custom_css")):
+                  print("route",key,[(x.get("methods"),list(x.get("args",{}))) for x in v.get("endpoints",[])])
+          templates=read("/wp/v2/elementor_library",{"context":"edit","per_page":50,"_fields":"id,title,slug,template,status,meta"})
+          if isinstance(templates,list):
+              for item in templates:
+                  title=item.get("title",{}).get("raw","")
+                  print("template",item.get("id"),str(title)[:100],item.get("slug"),item.get("status"),"meta fields",list(item.get("meta",{})))
+          layout=read("/elementor/v1/site-editor/templates",{"type":"header"})
+          if isinstance(layout,dict):
+              print("site editor object keys",list(layout))
+              def summarize(x):
+                  if isinstance(x,dict):
+                      if any(k in x for k in ("id","ID","post_id","template_id")):
+                          print("candidate", {k:v for k,v in x.items() if k in ("id","ID","post_id","template_id","title","type","sub_type","status") and isinstance(v,(str,int,bool))})
+                      for v in x.values():
+                          if isinstance(v,(dict,list)):summarize(v)
+                  elif isinstance(x,list):
+                      for v in x:summarize(v)
+              summarize(layout)
+          elif isinstance(layout,list):
+              print("layout count",len(layout))
+              for x in layout:
+                  if isinstance(x,dict): print("candidate", {k:v for k,v in x.items() if k in ("id","ID","post_id","template_id","title","type","sub_type","status") and isinstance(v,(str,int,bool))})
           print("Read-only check completed. No writes.")
           PY
