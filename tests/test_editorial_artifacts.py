@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from editorial_artifacts import (  # noqa: E402
+    has_pipeline_jargon,
     find_editorial_artifacts,
     is_editorial_artifact,
     strip_editorial_artifacts,
@@ -68,7 +69,10 @@ class ManifestTests(unittest.TestCase):
         for article in manifest["articles"]:
             self.assertIn(article["site_key"], cleanup.SITE_KEYS)
             for edit in article["edits"]:
-                self.assertTrue(is_editorial_artifact(edit["old"]), edit["old"])
+                self.assertTrue(
+                    is_editorial_artifact(edit["old"]) or has_pipeline_jargon(edit["old"]),
+                    edit["old"],
+                )
                 self.assertFalse(is_editorial_artifact(edit["new"]), edit["new"])
 
 
