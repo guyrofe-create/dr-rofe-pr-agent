@@ -79,7 +79,11 @@ def find_editorial_artifacts(content: str) -> list[str]:
     for line in (content or "").splitlines():
         if not is_editorial_artifact(line):
             continue
-        body = line[len(_LINE_PREFIX.match(line).group(1)):]
+        prefix = _LINE_PREFIX.match(line).group(1)
+        if is_editorial_artifact(prefix):
+            # A labelled line such as "**כתבה נבדקת ...:** [link]" is a note as a whole.
+            found.append(prefix.strip(" >*").rstrip(":").strip())
+        body = line[len(prefix):]
         for sentence in _sentences(body.strip()):
             if is_editorial_artifact(sentence):
                 found.append(sentence.rstrip("* ").strip())

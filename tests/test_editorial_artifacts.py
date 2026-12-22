@@ -172,6 +172,20 @@ class NewsNoteTests(unittest.TestCase):
         self.assertEqual(find_editorial_artifacts(cleaned), [])
 
 
+class LabelledNoteTests(unittest.TestCase):
+    LINE = (
+        "**כתבה נבדקת לצורך הדיון העריכתי, שאינה משמשת מקור רפואי:** "
+        "[ynet](https://www.ynet.co.il/a)"
+    )
+
+    def test_labelled_note_is_found(self):
+        self.assertTrue(find_editorial_artifacts("פתיחה.\n\n" + self.LINE + "\n"))
+
+    def test_publication_policy_blocks_labelled_note(self):
+        with self.assertRaises(ValueError):
+            enforce_publication_policy("פתיחה של המאמר.\n\n" + self.LINE + "\n")
+
+
 if __name__ == "__main__":
     unittest.main()
 
