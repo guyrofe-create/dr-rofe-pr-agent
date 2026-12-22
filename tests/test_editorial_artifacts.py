@@ -200,11 +200,29 @@ class CaveatAndProcessNoteTests(unittest.TestCase):
         for text in (
             "הקישור הקודם למאמר באתר כתב העת הוסר במפורש, משום שהדומיין אינו נכלל ברשימת המקורות המאושרים.",
             "לאחר בקרת המקורות, הוסר הייחוס לעמוד החדשות.",
-            "המסמך שנכלל בגרסה קודמת הוסר.",
+            "המסמך שנכלל בגרסה קודמת של המאמר הוסר לחלוטין.",
             "הכתבה משמשת כאן להצגת המקרה החדשותי בלבד.",
             "היא משמשת כאן נקודת מוצא לניתוח הכותרת בלבד, לא מקור רפואי.",
         ):
             self.assertTrue(is_editorial_artifact(text), text)
+
+    def test_medical_removal_and_guideline_versions_pass(self):
+        for text in (
+            "הגידול הוסר לחלוטין בניתוח, אך נדרש מעקב קבוע.",
+            "בגרסה הקודמת של ההנחיה הומלץ על בדיקה שנתית.",
+            "התרופה משמשת כאן בעיקר לטיפול בכאב בלבד.",
+        ):
+            self.assertFalse(is_editorial_artifact(text), text)
+            self.assertEqual(strip_editorial_artifacts(text + "\n"), text + "\n")
+
+    def test_blogger_html_note_is_removed(self):
+        from editorial_artifacts import strip_editorial_artifacts_html
+
+        html = (
+            "<p>פתיחה של המאמר. הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי.</p>"
+            "<p>הקישור הקודם הוסר במפורש.</p><p>המשך.</p>"
+        )
+        self.assertEqual(strip_editorial_artifacts_html(html), "<p>פתיחה של המאמר.</p><p>המשך.</p>")
 
     def test_jargon_is_rewritten_and_caveat_kept(self):
         text = (

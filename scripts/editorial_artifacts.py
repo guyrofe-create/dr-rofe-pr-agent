@@ -37,14 +37,22 @@ ARTIFACT_PATTERNS = (
     re.compile(r"(?:אינה|אינו)\s+משמש(?:ת)?\s+(?:כאן\s+)?(?:כ)?מקור\s+(?:רפואי|לראיות|ראייתי)"),
     # Notes about how the article was prepared: what was removed or replaced,
     # an earlier version, or the pipeline's own source rules.
-    re.compile(r"(?:ב|מה|ה)?גרסה\s+(?:ה)?קודמת"),
+    # Each needs words about the text itself, so that "הגידול הוסר לחלוטין"
+    # or "בגרסה הקודמת של ההנחיה" in medical text pass.
+    re.compile(r"(?:ב|מה|ה)?גרסה\s+(?:ה)?קודמת\s+של\s+(?:ה)?(?:מאמר|טקסט|נוסח|טיוטה)"),
     re.compile(r"הקישור\s+הקודם"),
-    re.compile(r"הוסר(?:ה|ו)?\s+(?:במפורש|לחלוטין|מהמאמר|מהטקסט|מהנוסח)"),
+    re.compile(
+        r"(?=[^.!?]*(?:קישור|ייחוס|הפניה|דומיין|המסמך|מקור))[^.!?]*"
+        r"הוסר(?:ה|ו)?\s+(?:במפורש|לחלוטין|מהמאמר|מהטקסט|מהנוסח)"
+    ),
     re.compile(r"רשימת\s+המקורות(?:\s+\S+)?\s+המאושרים"),
     re.compile(r"בקרת\s+(?:ה)?מקורות"),
     re.compile(r"בעת\s+הכנת\s+(?:ה)?(?:מאמר|טקסט|נוסח)"),
     # "Serves here only as ..." describes the role of something in the article.
-    re.compile(r"משמש(?:ת|ים|ות)?\s+כאן\s[^.!?]*(?:בלבד|מקור\s+רפואי)"),
+    re.compile(
+        r"(?=[^.!?]*(?:כתב(?:ה|ת)|קישור|הכותרת))[^.!?]*"
+        r"משמש(?:ת|ים|ות)?\s+כאן\s[^.!?]*(?:בלבד|מקור\s+רפואי)"
+    ),
 )
 
 # Pipeline jargon inside a sentence that is otherwise a useful caveat for the
@@ -175,3 +183,19 @@ def strip_editorial_artifacts(content: str) -> str:
     if content.endswith("\n"):
         cleaned += "\n"
     return cleaned
+
+
+_HTML_BLOCK = re.compile(r"(<(p|li|h[1-6]|blockquote)\b[^>]*>)(.*?)(</\2>)", re.DOTALL)
+
+
+def strip_editorial_artifacts_html(html: str) -> str:
+    """Remove editorial notes from simple HTML, one block element at a time."""
+
+    def clean(match: re.Match) -> str:
+        opening, _tag, inner, closing = match.groups()
+        if not is_editorial_artifact(inner):
+            return match.group(0)
+        kept = [new for new in (rewrite_sentence(s) for s in _sentences(inner.strip())) if new]
+        return opening + " ".join(kept) + closing if kept else ""
+
+    return _HTML_BLOCK.sub(clean, remove_pipeline_jargon(html or ""))
