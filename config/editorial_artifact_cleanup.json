@@ -1318,6 +1318,381 @@
           "new": ""
         }
       ]
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%93%d7%9d-%d7%a4%d7%a9%d7%95%d7%98%d7%94-%d7%95%d7%96%d7%95%d7%9c%d7%94-%d7%a9%d7%9e%d7%96%d7%94%d7%94-%d7%a1%d7%a8%d7%98%d7%9f-%d7%9e%d7%94/",
+      "slug": "בדיקת-דם-פשוטה-וזולה-שמזהה-סרטן-מה",
+      "published": "2026-08-04",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות הנבדקת על הפיתוח הישראלי לזיהוי סרטן ריאה באמצעות בדיקת דם</a> מתארת",
+          "new": "כתבת החדשות על הפיתוח הישראלי לזיהוי סרטן ריאה באמצעות בדיקת דם</a> מתארת"
+        },
+        {
+          "old": "היא מובאת כאן כדי להסביר את הכותרת הציבורית בלבד, ואינה משמשת מקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "- <a href=\"https://www.ynet.co.il/health/article/bkhyuppsfl\">כתבת החדשות הנבדקת על",
+          "new": "- <a href=\"https://www.ynet.co.il/health/article/bkhyuppsfl\">כתבת החדשות על"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%a9%d7%9e%d7%a8%d7%95%d7%aa-%d7%9c%d7%99%d7%9c%d7%94-%d7%9e%d7%a9%d7%91%d7%a9%d7%95%d7%aa-%d7%90%d7%aa-%d7%94%d7%92%d7%95%d7%a3-%d7%94%d7%90%d7%9d-%d7%94%d7%9f/",
+      "slug": "משמרות-לילה-משבשות-את-הגוף-האם-הן",
+      "published": "2026-08-04",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "היא משמשת כאן נקודת מוצא לניתוח הכותרת בלבד — לא מקור רפואי ולא בסיס ראייתי.",
+          "new": ""
+        },
+        {
+          "old": "<h3>כתבת החדשות הנבדקת — הקשר מערכתי בלבד</h3>",
+          "new": "<h3>כתבת החדשות</h3>"
+        },
+        {
+          "old": "כתבה זו היא מושא הניתוח ואינה משמשת כמקור רפואי או ראייתי.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%91%d7%97%d7%95%d7%9f-%d7%a1%d7%95%d7%9b%d7%a8%d7%aa/",
+      "slug": "מה-עומד-מאחורי-הכותרת-אבחון-סוכרת",
+      "published": "2026-08-06",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "עם זאת, כתבת החדשות אינה משמשת מקור רפואי למאמר זה.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%a7%d7%a8-%d7%a2%d7%a0%d7%a7-%d7%9e%d7%98%d7%99%d7%9c/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחקר-ענק-מטיל",
+      "published": "2026-08-13",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות הנבדקת ב־ynet:",
+          "new": "כתבת החדשות ב־ynet:"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9c%d7%95%d7%a7%d7%97%d7%99%d7%9d-%d7%aa%d7%a8%d7%95%d7%a4%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-לוקחים-תרופה",
+      "published": "2026-08-16",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "מבוססת על מחקר מדעי אמיתי, אך הכתבה העיתונאית אינה משמשת כאן כמקור רפואי.",
+          "new": "מבוססת על מחקר מדעי אמיתי."
+        },
+        {
+          "old": "כתבת החדשות שנבדקה",
+          "new": "כתבת החדשות"
+        },
+        {
+          "old": "כתבת וואלה בריאות משמשת מושא לניתוח הכותרת בלבד ואינה מקור רפואי או בסיס לטענות הרפואיות במאמר:",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%a7%d7%a8-%d7%97%d7%93%d7%a9-%d7%92%d7%99%d7%9c%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחקר-חדש-גילה",
+      "published": "2026-08-17",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "הכתבה התקשורתית היא נקודת המוצא לדיון, אך אינה משמשת מקור רפואי למסקנות המאמר שלפניכם.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%94%d7%9e%d7%9e%d7%a6%d7%90-%d7%94%d7%9e%d7%a4%d7%aa%d7%99%d7%a2/",
+      "slug": "מה-עומד-מאחורי-הכותרת-הממצא-המפתיע",
+      "published": "2026-08-18",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות משמשת כאן נקודת מוצא לניתוח הכותרת בלבד ואינה משמשת מקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "<strong>כתבת החדשות שנבדקה, שאינה משמשת מקור רפואי:</strong>",
+          "new": "<strong>כתבת החדשות:</strong>"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a4%d7%95%d7%a0%d7%93%d7%a7%d7%90%d7%99%d7%aa-%d7%a1%d7%99%d7%a8%d7%91%d7%94-%d7%9c%d7%94%d7%a4%d7%a1%d7%99%d7%a7-%d7%90%d7%aa-%d7%94%d7%94%d7%99%d7%a8%d7%99%d7%95%d7%9f/",
+      "slug": "פונדקאית-סירבה-להפסיק-את-ההיריון",
+      "published": "2026-08-20",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "חשוב להדגיש: כתבת ynet היא נקודת המוצא לניתוח הכותרת והטענות הציבוריות, אך אינה משמשת כאן מקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "— מקור לדיווח החדשותי ולטענות הצדדים בלבד; אינו משמש מקור רפואי.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%90%d7%a4%d7%a9%d7%a8-%d7%9c%d7%9e%d7%a0%d7%95%d7%a2-%d7%a2%d7%93/",
+      "slug": "מה-עומד-מאחורי-הכותרת-אפשר-למנוע-עד",
+      "published": "2026-08-23",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "הקישור מובא כדי לזהות במפורש את כתבת החדשות הנבדקת; הכתבה אינה משמשת כאן כמקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "כתבת החדשות הנבדקת — מובאת לצורך הקשר עריכתי בלבד ואינה מקור לראיות הרפואיות במאמר:",
+          "new": "כתבת החדשות:"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%99%d7%a5-%d7%92%d7%96%d7%a8-%d7%a1%d7%9c%d7%a7/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מיץ-גזר-סלק",
+      "published": "2026-08-24",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות הנבדקת — <a",
+          "new": "כתבת החדשות — <a"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%91%d7%93%d7%99%d7%a7%d7%aa-%d7%93%d7%9d-%d7%94%d7%a2%d7%9c%d7%aa%d7%94-%d7%97%d7%a9%d7%93-%d7%9c%d7%a1%d7%a8%d7%98%d7%9f-%d7%95%d7%91%d7%a6%d7%99%d7%9c%d7%95%d7%9d/",
+      "slug": "בדיקת-דם-העלתה-חשד-לסרטן-ובצילום",
+      "published": "2026-08-27",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "הכתבה משמשת כאן להצגת המקרה החדשותי בלבד. היא אינה מקור רפואי להערכת דיוק הבדיקה, בטיחותה או יעילותה.",
+          "new": ""
+        },
+        {
+          "old": "<h3>כתבת החדשות הנבדקת — אינה מקור רפואי</h3>",
+          "new": "<h3>כתבת החדשות</h3>"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%97%d7%99%d7%99%d7%93%d7%a7-%d7%9c%d7%99%d7%a1%d7%98%d7%a8%d7%99%d7%94-%d7%91%d7%a7%d7%9e%d7%9e%d7%91%d7%a8-%d7%a9%d7%9c-%d7%92%d7%93-%d7%9e%d7%94-%d7%97%d7%a9%d7%95%d7%91/",
+      "slug": "חיידק-ליסטריה-בקממבר-של-גד-מה-חשוב",
+      "published": "2026-08-31",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות הנבדקת — <a",
+          "new": "כתבת החדשות — <a"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%9c-%d7%9c%d7%99%d7%93%d7%94-%d7%a9%d7%95%d7%95%d7%94-%d7%9c%d7%91%d7%99%d7%aa-%d7%94%d7%97%d7%95%d7%9c%d7%99%d7%9d-%d7%9b%d6%be20-%d7%90%d7%9c%d7%a3-%d7%a9%d7%a7%d7%9c/",
+      "slug": "כל-לידה-שווה-לבית-החולים-כ־20-אלף-שקל",
+      "published": "2026-09-02",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "\">וואלה בריאות — הכתבה שנבדקה; אינה משמשת מקור רפואי</a>",
+          "new": "\">הכתבה בוואלה בריאות</a>"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%a0%d7%97%d7%a9%d7%a3-%d7%94%d7%99%d7%a7%d7%a3/",
+      "slug": "מה-עומד-מאחורי-הכותרת-נחשף-היקף",
+      "published": "2026-09-07",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "בעקבות <a href=\"https://www.ynet.co.il/health/article/rj86iyb00fe\">כתבת ynet הנבדקת על",
+          "new": "בעקבות <a href=\"https://www.ynet.co.il/health/article/rj86iyb00fe\">כתבת ynet על"
+        },
+        {
+          "old": "הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "- <a href=\"https://www.ynet.co.il/health/article/rj86iyb00fe\">כתבת ynet הנבדקת על",
+          "new": "- <a href=\"https://www.ynet.co.il/health/article/rj86iyb00fe\">כתבת ynet על"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9b%d7%99%d7%9e%d7%99%d7%a7%d7%9c%d7%99%d7%9d-%d7%91%d7%97%d7%95%d7%9e%d7%a8%d7%99-%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a0%d7%9e%d7%a6%d7%90%d7%95-%d7%91%d7%93%d7%9d/",
+      "slug": "כימיקלים-בחומרי-ניקוי-נמצאו-בדם",
+      "published": "2026-09-10",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "הקישור לכתבה מובא לצורך זיהוי הפרסום החדשותי הנבדק בלבד; הכתבה אינה משמשת כאן כמקור רפואי.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%95%d7%95%d7%aa-%d7%9e%d7%97%d7%a6%d7%91%d7%aa-%d7%91%d7%92%d7%99%d7%9c-40-%d7%91%d7%90%d7%a8%d7%94%d7%b4%d7%91-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa/",
+      "slug": "מוות-מחצבת-בגיל-40-בארה״ב-מה-באמת",
+      "published": "2026-09-14",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "<h3>כתבת החדשות שנבדקה — אינה משמשת מקור רפואי</h3>",
+          "new": "<h3>כתבת החדשות</h3>"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1/",
+      "slug": "guy-rofe-pilot-2026-08-05-topic-90-run-30989560897-attempt-1",
+      "published": "2026-09-18",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות היא מושא הניתוח ואינה משמשת מקור רפואי. הקישור הקודם למאמר באתר כתב העת *Mayo Clinic Proceedings* הוסר במפורש, משום שהדומיין אינו נכלל ברשימת המקורות המאושרים.",
+          "new": ""
+        },
+        {
+          "old": "<h3>כתבת החדשות שנבדקה — אינה מקור רפואי</h3>",
+          "new": "<h3>כתבת החדשות</h3>"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%94-%d7%a2%d7%95%d7%9e%d7%93-%d7%9e%d7%90%d7%97%d7%95%d7%a8%d7%99-%d7%94%d7%9b%d7%95%d7%aa%d7%a8%d7%aa-%d7%9e%d7%97%d7%9c%d7%aa-%d7%a0%d7%a4%d7%a9-%d7%a7%d7%a9%d7%94/",
+      "slug": "מה-עומד-מאחורי-הכותרת-מחלת-נפש-קשה",
+      "published": "2026-09-23",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "כתבת החדשות הנבדקת — “מחלת נפש",
+          "new": "כתבת החדשות — “מחלת נפש"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%a6%d7%9e%d7%97%d7%94-%d7%9c%d7%9b%d7%9f-%d7%a9%d7%a2%d7%a8%d7%94-%d7%a9%d7%97%d7%95%d7%a8%d7%94-%d7%91%d7%a1%d7%a0%d7%98%d7%a8-%d7%9e%d7%94-%d7%91%d7%90%d7%9e%d7%aa/",
+      "slug": "צמחה-לכן-שערה-שחורה-בסנטר-מה-באמת",
+      "published": "2026-10-26",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "מפנה לתופעה מוכרת, אך הכתבה היא נקודת מוצא לדיון ולא מקור רפואי. היא אינה מחקר, הנחיה מקצועית או בסיס לאבחון.",
+          "new": "מפנה לתופעה מוכרת."
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%90%d7%9b%d7%9c%d7%95-%d7%91%d7%95%d7%98%d7%a0%d7%99%d7%9d-%d7%91%d7%9e%d7%a9%d7%9a-%d7%97%d7%a6%d7%99-%d7%a9%d7%a0%d7%94-%d7%95%d7%91%d7%93%d7%9d-%d7%a9%d7%9c%d7%94%d7%9d/",
+      "slug": "אכלו-בוטנים-במשך-חצי-שנה-ובדם-שלהם",
+      "published": "2026-11-02",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "קישור זה מובא לצורך זיהוי הכתבה הנבדקת בלבד ואינו משמש מקור רפואי.",
+          "new": ""
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
+    },
+    {
+      "site_key": "DRGUYROFE_CO_IL",
+      "platform": "wordpress",
+      "url": "https://www.drguyrofe.co.il/%d7%9e%d7%a2%d7%91%d7%a8-%d7%9c%d7%a7%d7%99%d7%9c%d7%95%d7%92%d7%a8%d7%9e%d7%99%d7%9d-%d7%94%d7%90%d7%9d-%d7%99%d7%a9-%d7%a7%d7%a9%d7%a8-%d7%91%d7%99%d7%9f/",
+      "slug": "מעבר-לקילוגרמים-האם-יש-קשר-בין",
+      "published": "2026-11-10",
+      "source_draft": null,
+      "edits": [
+        {
+          "old": "בעקבות <a href=\"https://www.ynet.co.il/health/medicalplus/article/rkuw1htpzl\">הכתבה הנבדקת על",
+          "new": "בעקבות <a href=\"https://www.ynet.co.il/health/medicalplus/article/rkuw1htpzl\">הכתבה על"
+        },
+        {
+          "old": "הכתבה משמשת כאן נקודת מוצא לדיון בלבד ואינה מקור רפואי.",
+          "new": ""
+        },
+        {
+          "old": "- <a href=\"https://www.ynet.co.il/health/medicalplus/article/rkuw1htpzl\">הכתבה הנבדקת על",
+          "new": "- <a href=\"https://www.ynet.co.il/health/medicalplus/article/rkuw1htpzl\">הכתבה על"
+        }
+      ],
+      "note": "Notes about the role of the news item, removed on Guy's approval 2026-12-22."
     }
   ]
 }
