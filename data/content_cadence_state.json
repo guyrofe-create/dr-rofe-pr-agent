@@ -2,6 +2,23 @@
   "version": 1,
   "generated": [
     {
+      "stream": "evergreen_knowledge",
+      "site_key": "DRGUYROFE_COM",
+      "channels": [],
+      "week": "week-of-2026-12-20",
+      "local_date": "2026-12-22",
+      "weekday": "tuesday",
+      "topic_source": "approved_stream_policy",
+      "is_backfill": false,
+      "recovery_run_date": null,
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
+      "title": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md",
+      "created_at": "2026-12-22T13:32:35.607343+00:00"
+    },
+    {
       "stream": "health_news",
       "site_key": "DRGUYROFE_CO_IL",
       "channels": [
@@ -1034,23 +1051,6 @@
       "source_brief": "opportunity_drafts/health-news-ec7e6f6abd7029d4.json",
       "draft_path": "content_drafts/2026-09-10-topic-90-run-34467413377-attempt-1.md",
       "created_at": "2026-09-10T10:42:28.002678+00:00"
-    },
-    {
-      "stream": "canonical_depth",
-      "site_key": "GUYROFE_COM",
-      "channels": [
-        "facebook",
-        "linkedin",
-        "blogger",
-        "google_business"
-      ],
-      "week": "week-of-2026-09-06",
-      "local_date": "2026-09-09",
-      "weekday": "wednesday",
-      "public_execution_allowed": false,
-      "source_brief": null,
-      "draft_path": "content_drafts/2026-09-09-topic-01-run-34342210317-attempt-1.md",
-      "created_at": "2026-09-09T10:49:02.718421+00:00"
     }
   ]
 }

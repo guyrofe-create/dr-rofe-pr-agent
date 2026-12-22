@@ -1,6 +1,19 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md",
+      "title": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא",
+      "topic": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
+      "excerpt": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) התשובה הקצרה היא שתוצאות שליליות, ניטרליות או בלתי מובהקות נעלמות לעיתים מפני שהן מוגשות לפר",
+      "generated_at": "2026-12-22T13:32:35.607343+00:00",
+      "content_stream": "evergreen_knowledge",
+      "destination_site_key": "DRGUYROFE_COM",
+      "scheduled_channels": [],
+      "cadence_week": "week-of-2026-12-20",
+      "cadence_local_date": "2026-12-22",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-12-21-topic-90-run-50820782167-attempt-1.md",
       "title": "פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה | ד״ר גיא רופא",
       "topic": "מה עומד מאחורי הכותרת: פחות סימני שאלה, יותר ידע: כל מה שחשוב לדעת על בדיקת מי שפיר והיסטרוסקופיה",
@@ -484,23 +497,6 @@
       "cadence_week": "week-of-2026-11-01",
       "cadence_local_date": "2026-11-01",
       "public_execution_allowed": false
-    },
-    {
-      "path": "content_drafts/2026-10-29-topic-84-run-40872575157-attempt-1.md",
-      "title": "קרע ספונטני בעורק כלילי (SCAD): כיצד הוא גורם להתקף לב ללא טרשת ומדוע קשה לזהותו | ד״ר גיא רופא",
-      "topic": "קרע ספונטני בעורק כלילי (SCAD): כיצד הוא גורם להתקף לב ללא טרשת ומדוע קשה לזהותו",
-      "excerpt": "קרע ספונטני בעורק כלילי (SCAD): כיצד הוא גורם להתקף לב ללא טרשת ומדוע קשה לזהותו | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) קרע ספונטני בעורק כלילי, או SCAD, עלול לגרום להתקף לב גם כאשר אין בעורקי הלב רובד טרשתי משמעותי",
-      "generated_at": "2026-10-29T12:21:45.615316+00:00",
-      "content_stream": "health_news",
-      "destination_site_key": "DRGUYROFE_CO_IL",
-      "scheduled_channels": [
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-10-25",
-      "cadence_local_date": "2026-10-29",
-      "public_execution_allowed": false,
-      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
-      "topic_seed_usage": "discovery_only"
     }
   ]
 }

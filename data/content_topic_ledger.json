@@ -4576,6 +4576,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_8ec0467ed6ab6d7bc0ebfab2",
+      "topic": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
+      "normalized_topic": "הטיית פרסום במחקרים רפואיים מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
+      "first_seen_at": "2026-12-22T13:32:35.607343+00:00",
+      "last_seen_at": "2026-12-22T13:32:35.607343+00:00",
+      "titles": [
+        "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "evergreen_knowledge"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-22T13:32:35.607343+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-22T13:32:35.607343+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md"
+        }
+      ]
     }
   ]
 }
