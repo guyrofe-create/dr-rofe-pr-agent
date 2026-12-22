@@ -142,6 +142,36 @@ class WixTests(unittest.TestCase):
         self.assertEqual(len(doc["nodes"]), 2)
 
 
+class NewsNoteTests(unittest.TestCase):
+    def test_news_role_notes_are_detected(self):
+        for text in (
+            "זהו קישור עריכתי לכתבה שעליה מבוסס הדיון, לא מקור רפואי.",
+            "**כתבה נבדקת לצורך הדיון העריכתי, שאינה משמשת מקור רפואי:** [ynet](https://www.ynet.co.il/x)",
+            "הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי.",
+            "[כתבת ynet הנבדקת על עזיבת רופאים](https://www.ynet.co.il/y)",
+        ):
+            self.assertTrue(is_editorial_artifact(text), text)
+
+    def test_tested_population_wording_passes(self):
+        for text in (
+            "ככל שהמחלה פחות שכיחה באוכלוסייה הנבדקת, תוצאה שלילית מרגיעה יותר.",
+            "שיעור האירועים ללא ההתערבות הנבדקת.",
+            "גיל הנבדקת ותרופות הורמונליות משפיעים על התוצאה.",
+        ):
+            self.assertFalse(is_editorial_artifact(text), text)
+
+    def test_strip_keeps_news_link_and_drops_note(self):
+        text = (
+            "[הכתבה הנבדקת על מי שפיר](https://www.ynet.co.il/a) מציגה שתי פעולות. "
+            "זהו קישור עריכתי לכתבה, לא מקור רפואי.\n\n"
+            "**כתבה נבדקת לצורך הדיון העריכתי, שאינה משמשת מקור רפואי:** "
+            "[ynet](https://www.ynet.co.il/a)\n"
+        )
+        cleaned = strip_editorial_artifacts(text)
+        self.assertIn("[הכתבה על מי שפיר](https://www.ynet.co.il/a) מציגה שתי פעולות.", cleaned)
+        self.assertEqual(find_editorial_artifacts(cleaned), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

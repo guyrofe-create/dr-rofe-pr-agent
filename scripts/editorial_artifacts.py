@@ -22,6 +22,22 @@ ARTIFACT_PATTERNS = (
     re.compile(r"החלטת\s+פרסום"),
     re.compile(r"\bbefore\s+publication\b", re.IGNORECASE),
     re.compile(r"\bthis\s+draft\b", re.IGNORECASE),
+    # Notes about the role of the news item that a health-news article reacts to.
+    re.compile(r"(?:כתב(?:ה|ת)\S*|הכתבה)\s+(?:\S+\s+)?(?:ה|ש)?נבדק(?:ת|ה)(?!\S)"),
+    re.compile(r"קישור\s+עריכתי|הקשר\s+(?:עריכתי|מערכתי)|הדיון\s+העריכתי"),
+    re.compile(r"מושא\s+הניתוח"),
+    re.compile(
+        r"(?:אינה|אינו|ולא|לא)\s+(?:משמש(?:ת)?\s+(?:כאן\s+)?)?(?:כ)?מקור\s+"
+        r"(?:רפואי|לראיות|ראייתי)"
+    ),
+)
+
+# News-item wording that can be fixed in place instead of dropping the sentence.
+_NEWS_RENAMES = (
+    (re.compile(r"כתבת החדשות (?:ה|ש)נבדק(?:ת|ה)(?!\S)"), "כתבת החדשות"),
+    (re.compile(r"כתבת הבריאות (?:ה|ש)נבדק(?:ת|ה)(?!\S)"), "כתבת הבריאות"),
+    (re.compile(r"הכתבה (?:ה|ש)נבדק(?:ת|ה)(?!\S)"), "הכתבה"),
+    (re.compile(r"כתבת (\S+) (?:ה|ש)נבדק(?:ת|ה)(?!\S)"), r"כתבת \1"),
 )
 
 # Trailing review clauses, removed from the end of an otherwise useful sentence.
@@ -74,6 +90,10 @@ def rewrite_sentence(sentence: str) -> str:
     """Return the sentence without its editorial note, or "" to drop it."""
     if not is_editorial_artifact(sentence):
         return sentence
+    for pattern, replacement in _NEWS_RENAMES:
+        sentence = pattern.sub(replacement, sentence)
+    if not is_editorial_artifact(sentence):
+        return sentence
     match = re.match(r"^(טיוטה זו|הטיוטה|המידע בטיוטה זו)\s", sentence)
     if match:
         if match.group(1).startswith("המידע"):
@@ -103,6 +123,9 @@ def strip_editorial_artifacts(content: str) -> str:
             lines_out.append(line)
             continue
         prefix = _LINE_PREFIX.match(line).group(1)
+        if is_editorial_artifact(prefix):
+            # A labelled line such as "**כתבה נבדקת ...:** [link]" is a note as a whole.
+            continue
         rest = line[len(prefix):]
         suffix = _LINE_SUFFIX.search(rest).group(1)
         body = rest[: len(rest) - len(suffix)] if suffix else rest
