@@ -2151,6 +2151,16 @@
         "https://www.linkedin.com/feed/update/urn:li:share:7507866448996970498/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CIHM0ogKEMSGlabjnei3Gw"
       ]
+    },
+    "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be:9679dfb32cd38ce6d6ebc68c2cebb1ec5b93394796b1abceba3ab3cef7ea40a8": {
+      "sent_at": "2026-12-22T18:34:24.837493+00:00",
+      "recipient": "guyrofe@gmail.com",
+      "approval_id": "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be",
+      "state": "success",
+      "subject": "אישור פרסום: הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא",
+      "urls": [
+        "https://www.drguyrofe.com/post/הטיית-פרסום-במחקרים-רפואיים-מדוע-תוצאות-שליליות-נעלמות-וכיצד-הדבר-משפיע-על-המסקנות"
+      ]
     }
   }
 }

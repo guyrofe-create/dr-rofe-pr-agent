@@ -4582,7 +4582,7 @@
       "topic": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
       "normalized_topic": "הטיית פרסום במחקרים רפואיים מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
       "first_seen_at": "2026-12-22T13:32:35.607343+00:00",
-      "last_seen_at": "2026-12-22T13:32:35.607343+00:00",
+      "last_seen_at": "2026-12-22T18:34:23.406506+00:00",
       "titles": [
         "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא"
       ],
@@ -4602,6 +4602,33 @@
           "source": "autonomous_content",
           "stream": "evergreen_knowledge",
           "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-22T13:32:35.607343+00:00",
+          "source": "draft",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-22T13:35:04Z",
+          "source": "approval_bundle",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md",
+          "approval_id": "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-22T18:34:23.406506+00:00",
+          "source": "campaign",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md",
+          "approval_id": "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be",
+          "campaign_status": "completed",
+          "urls": [
+            "https://www.drguyrofe.com/post/הטיית-פרסום-במחקרים-רפואיים-מדוע-תוצאות-שליליות-נעלמות-וכיצד-הדבר-משפיע-על-המסקנות"
+          ]
         }
       ]
     }

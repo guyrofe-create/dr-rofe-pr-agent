@@ -5448,6 +5448,38 @@
       "published_at": "2026-12-21T23:39:12Z",
       "url": "https://guyrofe.blogspot.com/2026/12/blog-post_21.html",
       "provider_receipt": null
+    },
+    "pub_02fa6ea7c60aba0d642f5c9b73d3bb5d62740ea3f5d345d6781d38f1d461a35c": {
+      "version": 7,
+      "idempotency_key": "pub_02fa6ea7c60aba0d642f5c9b73d3bb5d62740ea3f5d345d6781d38f1d461a35c",
+      "approval_id": "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be",
+      "target_id": "canonical_wix__media__hero",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "278f5f878cca756f8b4ea7801ebc893f475ce6ae40a090b879facb04cf56bdc3",
+      "status": "published",
+      "started_at": "2026-12-22T18:34:15Z",
+      "published_at": "2026-12-22T18:34:20Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-22-topic-84-run-51070297288-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-22-topic-84-run-51070297288-attempt-1-hero",
+        "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+        "metadata_verified": true
+      }
+    },
+    "pub_d1b9a31649d2d3b5b86f4087d67a32926af52c7281561ecaba3211b692495cb6": {
+      "version": 7,
+      "idempotency_key": "pub_d1b9a31649d2d3b5b86f4087d67a32926af52c7281561ecaba3211b692495cb6",
+      "approval_id": "apr_5f847b425e345d3ddfb5e95d4bec82ea2c09044796eec366cf9e81e85af5e7be",
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "request_sha256": "95e7b9c45116fe1e37fd50e8de449dba8b90836b23cc0da52b8112869f67b53d",
+      "status": "published",
+      "started_at": "2026-12-22T18:34:20Z",
+      "published_at": "2026-12-22T18:34:22Z",
+      "url": "https://www.drguyrofe.com/post/הטיית-פרסום-במחקרים-רפואיים-מדוע-תוצאות-שליליות-נעלמות-וכיצד-הדבר-משפיע-על-המסקנות",
+      "provider_receipt": null
     }
   }
 }
