@@ -292,8 +292,8 @@ def run(site_key: str, *, apply: bool, receipts_dir: Path, only_slug: str = "",
     articles = [a for a in manifest["articles"] if a["site_key"] == site_key]
     if only_slug:
         articles = [a for a in articles if a["slug"] == only_slug]
-        if len(articles) != 1:
-            raise RuntimeError("only_slug must name exactly one article of this site")
+        if not articles:
+            raise RuntimeError("only_slug must name an article of this site")
     if client is None:
         site = load_site(site_key)
         client = WixSite(site) if site.get("platform") == "wix" else WordPressSite(site)

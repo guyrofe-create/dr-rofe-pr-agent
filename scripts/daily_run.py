@@ -38,6 +38,7 @@ try:
         CTA_PROMPT,
         REPUTATION_KNOWLEDGE_PROMPT,
         enforce_publication_policy,
+        prepare_for_publication,
     )
 except ModuleNotFoundError:
     from reputation_core.strategy import client_content_plan, load_client_profile
@@ -57,6 +58,7 @@ except ModuleNotFoundError:
         CTA_PROMPT,
         REPUTATION_KNOWLEDGE_PROMPT,
         enforce_publication_policy,
+        prepare_for_publication,
     )
 
 
@@ -542,8 +544,11 @@ def generation_messages(base_prompt, previous_content=None, last_error=None):
                 {
                     "role": "user",
                     "content": (
-                        "הטיוטה הזו לא עברה בקרת איכות: "
-                        f"{last_error}. תקן במפורש את הכשל הזה. אם קיים URL "
+                        "המאמר הזה לא עבר בקרת איכות: "
+                        f"{last_error}. תקן במפורש את הכשל הזה, ואל תכתוב "
+                        "במאמר דבר על התיקון: לא מה הוסר או הוחלף, לא גרסה "
+                        "קודמת, ולא כללי בחירת המקורות (כגון מקורות מותרים "
+                        "או מאושרים). הקורא רואה רק את המאמר המוגמר. אם קיים URL "
                         "מדומיין שאינו מאושר, הסר אותו ואת הייחוס אליו והחלף "
                         "אותו רק במקור מוסדי מאושר או DOI ישיר. אל תשאיר "
                         "קישורים לאתרי כנסים, חדשות או שיווק כמקור רפואי. "
@@ -554,7 +559,7 @@ def generation_messages(base_prompt, previous_content=None, last_error=None):
                         "המאמר בניסוח טבעי, בלי להוסיף אותו לסעיף המקורות "
                         "ובלי לכתוב הערה על תפקיד הקישור. "
                         "ודא שכל קישור ראיות שמופיע בגוף מופיע באותו URL גם "
-                        "בסעיף המקורות. לאחר התיקון, הרחב ושפר את אותה טיוטה עד "
+                        "בסעיף המקורות. לאחר התיקון, הרחב ושפר את אותו מאמר עד "
                         f"{TARGET_ARTICLE_WORDS} "
                         "מילים. שמור על הכותרת, המבנה והמידע הקיים, הוסף "
                         "הסברים שימושיים שאינם חוזרים על עצמם, ואל תתחיל "
@@ -620,7 +625,10 @@ def generate_article(
 - לטענות רפואיות העדף לפי הסדר: הנחיה מקצועית רשמית, סקירה שיטתית או מחקר
   ראשוני, ורשות בריאות; אתר חדשות אינו מקור רפואי גם אם הדומיין חזק
 - אל תצטט עמודי כנס, מאגר תקצירים, אתר חדשות או דף אירוע כמקור רפואי; אם
-  המחקר המקורי אינו זמין ב-DOI או במאגר המוסדי המאושר, אל תבסס עליו טענה
+  המחקר המקורי אינו זמין ב-DOI או במאגר מוסדי, אל תבסס עליו טענה. מותר
+  ורצוי לכתוב לקורא הסתייגות עניינית (למשל שהמחקר המלא לא פורסם, או שהנתונים
+  הם טענות מהכתבה ולא ממצאים שאומתו), אבל בלי להזכיר כללים פנימיים של בחירת
+  מקורות כמו "מקורות מותרים" או "מאושרים"
 - פתח בתשובה ישירה וקצרה לשאלה המרכזית ורק לאחר מכן הרחב
 - השתמש בטבלה רק כאשר היא משפרת השוואה אמיתית; אין להוסיף טבלה לקישוט
 - הוסף FAQ רק אם קיימות שאלות שימושיות שלא נענו היטב בגוף המאמר
@@ -1030,7 +1038,7 @@ def generate_mode():
 def publish_mode():
     path = resolve_draft_path(os.environ.get("DRAFT_PATH"))
     title, content = load_draft(path)
-    enforce_publication_policy(content)
+    content = prepare_for_publication(content)
     medium_token = os.environ.get("MEDIUM_TOKEN")
     medium_sid = os.environ.get("MEDIUM_SID")
     if not medium_token and not medium_sid:

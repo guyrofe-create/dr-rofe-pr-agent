@@ -9,6 +9,8 @@ Required secrets:
 import html
 
 import requests
+from editorial_artifacts import strip_editorial_artifacts_html
+from publication_policy import enforce_publication_policy
 from . import common, google_oauth
 
 
@@ -34,6 +36,10 @@ def publish(
 ):
     blog_id = common.env("BLOGGER_BLOG_ID")
     token = access_token or _access_token()
+    # Notes are removed from the approved excerpt; the policy check then stops
+    # the post only for text that still breaks it.
+    body_html = strip_editorial_artifacts_html(body_html)
+    enforce_publication_policy(body_html)
     content = body_html
     if image_url:
         content = (

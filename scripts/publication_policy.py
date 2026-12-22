@@ -2,7 +2,7 @@
 
 import re
 
-from editorial_artifacts import find_editorial_artifacts
+from editorial_artifacts import find_editorial_artifacts, strip_editorial_artifacts
 
 from reputation_core.strategy import (
     content_generation_prompt,
@@ -63,6 +63,17 @@ def enforce_publication_policy(text):
             "publication violates owner publication policy: " + ", ".join(violations)
         )
     return content
+
+
+def prepare_for_publication(text):
+    """Remove editorial notes, then apply the owner's publication policy.
+
+    A note that slipped through generation is removed (or the note's clause is
+    cut) instead of stopping the publication; a reader caveat stays. Only text
+    that still breaks the policy after cleaning, such as an invitation to book
+    an appointment, is refused.
+    """
+    return enforce_publication_policy(strip_editorial_artifacts(text or ""))
 
 
 _STRATEGY = load_strategy()

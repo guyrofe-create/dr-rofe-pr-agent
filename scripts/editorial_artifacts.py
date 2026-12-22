@@ -26,10 +26,43 @@ ARTIFACT_PATTERNS = (
     re.compile(r"(?:כתב(?:ה|ת)\S*|הכתבה)\s+(?:\S+\s+)?(?:ה|ש)?נבדק(?:ת|ה)(?!\S)"),
     re.compile(r"קישור\s+עריכתי|הקשר\s+(?:עריכתי|מערכתי)|הדיון\s+העריכתי"),
     re.compile(r"מושא\s+הניתוח"),
+    # "Not a medical source" counts as a note only when it speaks about the
+    # news item or the link, or about the role something plays ("משמשת כמקור").
+    # A reader caveat such as "פוסט ברשת אינו מקור רפואי אמין" passes.
     re.compile(
+        r"(?=[^.!?]*(?:כתב(?:ה|ת)|קישור|הקישור))[^.!?]*"
         r"(?:אינה|אינו|ולא|לא)\s+(?:משמש(?:ת)?\s+(?:כאן\s+)?)?(?:כ)?מקור\s+"
         r"(?:רפואי|לראיות|ראייתי)"
     ),
+    re.compile(r"(?:אינה|אינו)\s+משמש(?:ת)?\s+(?:כאן\s+)?(?:כ)?מקור\s+(?:רפואי|לראיות|ראייתי)"),
+    # Notes about how the article was prepared: what was removed or replaced,
+    # an earlier version, or the pipeline's own source rules.
+    # Each needs words about the text itself, so that "הגידול הוסר לחלוטין"
+    # or "בגרסה הקודמת של ההנחיה" in medical text pass.
+    re.compile(r"(?:ב|מה|ה)?גרסה\s+(?:ה)?קודמת\s+של\s+(?:ה)?(?:מאמר|טקסט|נוסח|טיוטה)"),
+    re.compile(r"הקישור\s+הקודם"),
+    re.compile(
+        r"(?=[^.!?]*(?:קישור|ייחוס|הפניה|דומיין|המסמך|מקור))[^.!?]*"
+        r"הוסר(?:ה|ו)?\s+(?:במפורש|לחלוטין|מהמאמר|מהטקסט|מהנוסח)"
+    ),
+    re.compile(r"רשימת\s+המקורות(?:\s+\S+)?\s+המאושרים"),
+    re.compile(r"בקרת\s+(?:ה)?מקורות"),
+    re.compile(r"בעת\s+הכנת\s+(?:ה)?(?:מאמר|טקסט|נוסח)"),
+    # "Serves here only as ..." describes the role of something in the article.
+    re.compile(
+        r"(?=[^.!?]*(?:כתב(?:ה|ת)|קישור|הכותרת))[^.!?]*"
+        r"משמש(?:ת|ים|ות)?\s+כאן\s[^.!?]*(?:בלבד|מקור\s+רפואי)"
+    ),
+)
+
+# Pipeline jargon inside a sentence that is otherwise a useful caveat for the
+# reader ("המקורות המותרים", "אתר מוסדי מאושר"). It is not a note, so it never
+# blocks anything; strip_editorial_artifacts rewrites it in place so the
+# caveat stays and only the jargon goes.
+_JARGON_RENAMES = (
+    (re.compile(r"\s*במסגרת\s+המקורות\s+(?:ה)?מותרים"), ""),
+    (re.compile(r"(מקור|אתר|מאגר|פרסום)\s+מוסדי\s+(?:ה)?מאושר"), r"\1 מוסדי"),
+    (re.compile(r"(ה)(מקור|אתר|מאגר|פרסום)\s+המוסדי\s+המאושר"), r"\1\2 המוסדי"),
 )
 
 # News-item wording that can be fixed in place instead of dropping the sentence.
@@ -119,10 +152,17 @@ def rewrite_sentence(sentence: str) -> str:
     return ""
 
 
+def remove_pipeline_jargon(text: str) -> str:
+    """Rewrite the pipeline's internal source-rule wording in plain words."""
+    for pattern, replacement in _JARGON_RENAMES:
+        text = pattern.sub(replacement, text)
+    return text
+
+
 def strip_editorial_artifacts(content: str) -> str:
     """Remove editorial notes from Markdown, line by line, keeping formatting."""
     lines_out = []
-    for line in (content or "").splitlines():
+    for line in remove_pipeline_jargon(content or "").splitlines():
         if not is_editorial_artifact(line):
             lines_out.append(line)
             continue
@@ -143,3 +183,19 @@ def strip_editorial_artifacts(content: str) -> str:
     if content.endswith("\n"):
         cleaned += "\n"
     return cleaned
+
+
+_HTML_BLOCK = re.compile(r"(<(p|li|h[1-6]|blockquote)\b[^>]*>)(.*?)(</\2>)", re.DOTALL)
+
+
+def strip_editorial_artifacts_html(html: str) -> str:
+    """Remove editorial notes from simple HTML, one block element at a time."""
+
+    def clean(match: re.Match) -> str:
+        opening, _tag, inner, closing = match.groups()
+        if not is_editorial_artifact(inner):
+            return match.group(0)
+        kept = [new for new in (rewrite_sentence(s) for s in _sentences(inner.strip())) if new]
+        return opening + " ".join(kept) + closing if kept else ""
+
+    return _HTML_BLOCK.sub(clean, remove_pipeline_jargon(html or ""))

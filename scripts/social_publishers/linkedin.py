@@ -4,7 +4,7 @@ import re
 from urllib.parse import quote, unquote
 
 import requests
-from publication_policy import enforce_publication_policy
+from publication_policy import prepare_for_publication
 from reputation_core.book_promotion import ensure_book_line
 
 from .common import linkable_urls
@@ -100,7 +100,7 @@ def build_commentary(title, body, url=None, disclosure=None):
         text += f"\n\n{url}"
     if disclosure:
         text += f"\n\n{disclosure.strip()}"
-    return linkable_urls(enforce_publication_policy(text))
+    return linkable_urls(prepare_for_publication(text))
 
 
 def post_urn(value):

@@ -186,6 +186,67 @@ class LabelledNoteTests(unittest.TestCase):
             enforce_publication_policy("פתיחה של המאמר.\n\n" + self.LINE + "\n")
 
 
+class CaveatAndProcessNoteTests(unittest.TestCase):
+    def test_reader_caveats_pass(self):
+        for text in (
+            "לבסוף, הכתבה הנבחנת היא תוכן ממומן ולא הנחיה רפואית או מאמר שעבר ביקורת עמיתים.",
+            "עובדה זו אינה מבטלת כל מידע המופיע בה, אך מחייבת להתייחס אליה כנקודת מוצא לבדיקת הטענות.",
+            "פוסט ברשת החברתית אינו מקור רפואי אמין.",
+            "הנתונים מוצגים כטענות שפורסמו בכתבה ולא כממצאים שאומתו באופן עצמאי.",
+        ):
+            self.assertFalse(is_editorial_artifact(text), text)
+
+    def test_process_notes_are_found(self):
+        for text in (
+            "הקישור הקודם למאמר באתר כתב העת הוסר במפורש, משום שהדומיין אינו נכלל ברשימת המקורות המאושרים.",
+            "לאחר בקרת המקורות, הוסר הייחוס לעמוד החדשות.",
+            "המסמך שנכלל בגרסה קודמת של המאמר הוסר לחלוטין.",
+            "הכתבה משמשת כאן להצגת המקרה החדשותי בלבד.",
+            "היא משמשת כאן נקודת מוצא לניתוח הכותרת בלבד, לא מקור רפואי.",
+        ):
+            self.assertTrue(is_editorial_artifact(text), text)
+
+    def test_medical_removal_and_guideline_versions_pass(self):
+        for text in (
+            "הגידול הוסר לחלוטין בניתוח, אך נדרש מעקב קבוע.",
+            "בגרסה הקודמת של ההנחיה הומלץ על בדיקה שנתית.",
+            "התרופה משמשת כאן בעיקר לטיפול בכאב בלבד.",
+        ):
+            self.assertFalse(is_editorial_artifact(text), text)
+            self.assertEqual(strip_editorial_artifacts(text + "\n"), text + "\n")
+
+    def test_blogger_html_note_is_removed(self):
+        from editorial_artifacts import strip_editorial_artifacts_html
+
+        html = (
+            "<p>פתיחה של המאמר. הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי.</p>"
+            "<p>הקישור הקודם הוסר במפורש.</p><p>המשך.</p>"
+        )
+        self.assertEqual(strip_editorial_artifacts_html(html), "<p>פתיחה של המאמר.</p><p>המשך.</p>")
+
+    def test_jargon_is_rewritten_and_caveat_kept(self):
+        text = (
+            "מאחר שלא אותר במסגרת המקורות המותרים פרסום מלא של המחקר באתר מוסדי מאושר, "
+            "הנתונים מוצגים כטענות שפורסמו בכתבה.\n"
+        )
+        self.assertEqual(
+            strip_editorial_artifacts(text),
+            "מאחר שלא אותר פרסום מלא של המחקר באתר מוסדי, הנתונים מוצגים כטענות שפורסמו בכתבה.\n",
+        )
+
+    def test_publication_removes_a_note_instead_of_stopping(self):
+        from publication_policy import prepare_for_publication
+
+        text = "פתיחה של המאמר. הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי. המשך המאמר."
+        self.assertEqual(prepare_for_publication(text), "פתיחה של המאמר. המשך המאמר.")
+
+    def test_publication_still_refuses_an_appointment_invitation(self):
+        from publication_policy import prepare_for_publication
+
+        with self.assertRaises(ValueError):
+            prepare_for_publication("לקביעת תור צרו קשר")
+
+
 if __name__ == "__main__":
     unittest.main()
 
