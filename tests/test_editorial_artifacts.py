@@ -186,6 +186,49 @@ class LabelledNoteTests(unittest.TestCase):
             enforce_publication_policy("פתיחה של המאמר.\n\n" + self.LINE + "\n")
 
 
+class CaveatAndProcessNoteTests(unittest.TestCase):
+    def test_reader_caveats_pass(self):
+        for text in (
+            "לבסוף, הכתבה הנבחנת היא תוכן ממומן ולא הנחיה רפואית או מאמר שעבר ביקורת עמיתים.",
+            "עובדה זו אינה מבטלת כל מידע המופיע בה, אך מחייבת להתייחס אליה כנקודת מוצא לבדיקת הטענות.",
+            "פוסט ברשת החברתית אינו מקור רפואי אמין.",
+            "הנתונים מוצגים כטענות שפורסמו בכתבה ולא כממצאים שאומתו באופן עצמאי.",
+        ):
+            self.assertFalse(is_editorial_artifact(text), text)
+
+    def test_process_notes_are_found(self):
+        for text in (
+            "הקישור הקודם למאמר באתר כתב העת הוסר במפורש, משום שהדומיין אינו נכלל ברשימת המקורות המאושרים.",
+            "לאחר בקרת המקורות, הוסר הייחוס לעמוד החדשות.",
+            "המסמך שנכלל בגרסה קודמת הוסר.",
+            "הכתבה משמשת כאן להצגת המקרה החדשותי בלבד.",
+            "היא משמשת כאן נקודת מוצא לניתוח הכותרת בלבד, לא מקור רפואי.",
+        ):
+            self.assertTrue(is_editorial_artifact(text), text)
+
+    def test_jargon_is_rewritten_and_caveat_kept(self):
+        text = (
+            "מאחר שלא אותר במסגרת המקורות המותרים פרסום מלא של המחקר באתר מוסדי מאושר, "
+            "הנתונים מוצגים כטענות שפורסמו בכתבה.\n"
+        )
+        self.assertEqual(
+            strip_editorial_artifacts(text),
+            "מאחר שלא אותר פרסום מלא של המחקר באתר מוסדי, הנתונים מוצגים כטענות שפורסמו בכתבה.\n",
+        )
+
+    def test_publication_removes_a_note_instead_of_stopping(self):
+        from publication_policy import prepare_for_publication
+
+        text = "פתיחה של המאמר. הכתבה היא מושא הניתוח בלבד ואינה משמשת מקור רפואי. המשך המאמר."
+        self.assertEqual(prepare_for_publication(text), "פתיחה של המאמר. המשך המאמר.")
+
+    def test_publication_still_refuses_an_appointment_invitation(self):
+        from publication_policy import prepare_for_publication
+
+        with self.assertRaises(ValueError):
+            prepare_for_publication("לקביעת תור צרו קשר")
+
+
 if __name__ == "__main__":
     unittest.main()
 

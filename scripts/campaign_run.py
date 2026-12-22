@@ -24,7 +24,8 @@ from social_publishers import (
     meta,
     pinterest,
 )
-from publication_policy import enforce_channel_policy, enforce_publication_policy
+from publication_policy import enforce_channel_policy, prepare_for_publication
+from editorial_artifacts import strip_editorial_artifacts
 import social_image
 import wix_blog
 from reputation_core import data_path, load_client_profile
@@ -188,7 +189,7 @@ def markdown_to_html(content):
 def article_html_with_related_links(content, links=None, book_box_html=None):
     """Place the approved book box (pre-rendered and frozen in the signed
     payload) and signed contextual links before the final author disclosure."""
-    rendered = markdown_to_html(content)
+    rendered = markdown_to_html(strip_editorial_artifacts(content))
     related = "\n".join(
         part
         for part in (book_box_html or "", render_related_links_html(links))
@@ -573,7 +574,9 @@ def publish_campaign(draft_path, approved_bundle=None, ledger=None):
     targets = _target_map(approved_bundle)
     ledger = ledger or ExecutionLedger(EXECUTION_LEDGER_PATH)
     title, content = load_draft(draft_path)
-    enforce_publication_policy(content)
+    # Checked after removing any editorial note; the note itself is removed
+    # from what is published (article_html_with_related_links, publishers).
+    prepare_for_publication(content)
     summary = first_paragraph(content)
     seo_description = meta_description(content, CLIENT_PROFILE)
     destinations = []

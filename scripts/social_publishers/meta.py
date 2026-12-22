@@ -17,6 +17,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 import requests
 from reputation_core.book_promotion import ensure_book_line
+from publication_policy import prepare_for_publication
 
 from . import common
 
@@ -226,7 +227,7 @@ def publish_facebook(
     page_id = common.env("FACEBOOK_PAGE_ID")
     token = common.env("FACEBOOK_PAGE_TOKEN")
     # Every post links to the owner's books page, even text approved earlier.
-    body = ensure_book_line(body, "facebook")
+    body = ensure_book_line(prepare_for_publication(body), "facebook")
     message = common.shorten_for_social(
         title, url, max_len=1800, body=body, footer=disclosure
     )
@@ -275,7 +276,7 @@ def publish_instagram(title, body, url, image_url, disclosure=None):
         title,
         url,
         max_len=2100,
-        body=body,
+        body=prepare_for_publication(body),
         footer=disclosure,
     )
     container = requests.post(

@@ -359,7 +359,7 @@ class CampaignRunTests(unittest.TestCase):
         self.addCleanup(draft.parent.rmdir)
         self.addCleanup(draft.unlink, missing_ok=True)
         with patch.object(
-            campaign_run, "enforce_publication_policy"
+            campaign_run, "prepare_for_publication"
         ), patch.object(
             campaign_run,
             "assert_cross_domain_original",

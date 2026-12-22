@@ -18,7 +18,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from publication_policy import enforce_publication_policy
+from publication_policy import prepare_for_publication
 from . import common, google_oauth
 
 
@@ -169,7 +169,7 @@ def _post_payload(
     *,
     language_code: str = "he",
 ) -> dict:
-    text = enforce_publication_policy(summary)
+    text = prepare_for_publication(summary)
     if not text:
         raise ValueError("Google Business summary is empty")
     if len(text) > MAX_SUMMARY_LENGTH:

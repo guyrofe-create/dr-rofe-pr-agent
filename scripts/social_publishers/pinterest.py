@@ -5,6 +5,7 @@ Required secrets:
     PINTEREST_BOARD_ID
 """
 import requests
+from publication_policy import prepare_for_publication
 from . import common
 
 
@@ -19,7 +20,7 @@ def publish(title, body, url, image_url, alt_text=None, disclosure=None):
     token = common.env("PINTEREST_ACCESS_TOKEN")
     board_id = common.env("PINTEREST_BOARD_ID")
     description = common.shorten_for_social(
-        title, url, max_len=500, body=body, footer=disclosure
+        title, url, max_len=500, body=prepare_for_publication(body), footer=disclosure
     )
 
     resp = requests.post(
