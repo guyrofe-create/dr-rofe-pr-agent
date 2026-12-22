@@ -45,29 +45,29 @@ jobs:
                   title=t.get("raw") or t.get("rendered") or "" if isinstance(t,dict) else str(t)
                   if "ספר" in title or "/https-guyrofe-com-books/" in str(item.get("url","")):
                       print("books menu item:",item)
-          for key,v in root.get("routes",{}).items():
-              if any(t in key for t in ("elementor/v1/site-editor/templates","elementor/v1/template-library/templates","/wp/v2/elementor_library","custom-css","custom_css")):
-                  print("route",key,[(x.get("methods"),list(x.get("args",{}))) for x in v.get("endpoints",[])])
-          templates=read("/wp/v2/elementor_library",{"context":"edit","per_page":50,"_fields":"id,title,slug,template,status,meta"})
-          if isinstance(templates,list):
-              for item in templates:
-                  title=item.get("title",{}).get("raw","")
-                  print("template",item.get("id"),str(title)[:100],item.get("slug"),item.get("status"),"meta fields",list(item.get("meta",{})))
-          layout=read("/elementor/v1/site-editor/templates",{"type":"header"})
-          if isinstance(layout,dict):
-              print("site editor object keys",list(layout))
-              def summarize(x):
-                  if isinstance(x,dict):
-                      if any(k in x for k in ("id","ID","post_id","template_id")):
-                          print("candidate", {k:v for k,v in x.items() if k in ("id","ID","post_id","template_id","title","type","sub_type","status") and isinstance(v,(str,int,bool))})
-                      for v in x.values():
-                          if isinstance(v,(dict,list)):summarize(v)
-                  elif isinstance(x,list):
-                      for v in x:summarize(v)
-              summarize(layout)
-          elif isinstance(layout,list):
-              print("layout count",len(layout))
-              for x in layout:
-                  if isinstance(x,dict): print("candidate", {k:v for k,v in x.items() if k in ("id","ID","post_id","template_id","title","type","sub_type","status") and isinstance(v,(str,int,bool))})
+          header=read("/wp/v2/elementor_library/38",{"context":"edit","_fields":"id,title,status,meta,modified_gmt"})
+          if not isinstance(header,dict) or header.get("id") != 38: raise SystemExit("Exact header unavailable")
+          meta=header.get("meta",{})
+          if meta.get("_elementor_template_type")!="header": raise SystemExit("Template type mismatch")
+          import hashlib
+          raw=meta.get("_elementor_data")
+          if isinstance(raw,str): data=json.loads(raw)
+          elif isinstance(raw,list): data=raw
+          else: raise SystemExit("Unknown layout format")
+          print("header original hash", hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest(),"modified",header.get("modified_gmt"),"data type",type(raw).__name__)
+          def walk(nodes,depth=0):
+              for n in nodes:
+                  s=n.get("settings",{})
+                  if isinstance(s,list):s={}
+                  wanted={}
+                  for k,v in s.items():
+                      if k in ("menu","menu_name","layout","breakpoint","align_items","justify_content","flex_direction","content_width","width","_column_size","_inline_size","width_mobile","width_tablet","hide_desktop","hide_tablet","hide_mobile","_element_id","css_classes","_css_classes") or k.startswith(("hide_","flex_direction_","justify_content_","align_items_","_column_size_")):
+                          if isinstance(v,(str,int,float,bool,dict,list)):wanted[k]=v
+                      elif "custom_css" in k:
+                          wanted[k]={"present":bool(v),"length":len(v) if isinstance(v,str) else 0}
+                  print("node",depth,n.get("id"),n.get("elType"),n.get("widgetType"),wanted,"setting_keys",list(s.keys()))
+                  walk(n.get("elements",[]),depth+1)
+          walk(data)
+          print("Header page setting keys", list(meta.get("_elementor_page_settings",{})) if isinstance(meta.get("_elementor_page_settings"),dict) else type(meta.get("_elementor_page_settings")).__name__)
           print("Read-only check completed. No writes.")
           PY
