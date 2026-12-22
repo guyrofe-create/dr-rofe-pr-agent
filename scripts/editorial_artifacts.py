@@ -152,6 +152,10 @@ def rewrite_sentence(sentence: str) -> str:
     return ""
 
 
+def has_pipeline_jargon(text: str) -> bool:
+    return any(pattern.search(text or "") for pattern, _ in _JARGON_RENAMES)
+
+
 def remove_pipeline_jargon(text: str) -> str:
     """Rewrite the pipeline's internal source-rule wording in plain words."""
     for pattern, replacement in _JARGON_RENAMES:
