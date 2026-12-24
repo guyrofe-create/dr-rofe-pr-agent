@@ -1,7 +1,7 @@
 {
   "version": 2,
   "provider_status": "active_public_brand_serp_discovery",
-  "checked_at": "2026-12-21T12:06:09.718288",
+  "checked_at": "2026-12-24T11:47:17.940934",
   "previous": [],
   "current": [],
   "mentions": [
@@ -11,7 +11,7 @@
       "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:02.708934",
+      "discovered_at": "2026-12-24T11:47:02.246663",
       "owned_links_found": []
     },
     {
@@ -20,60 +20,7 @@
       "source_host": "facebook.com",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:03.093729",
-      "owned_links_found": []
-    },
-    {
-      "title": "תבנית החלטה - גיא רופא (רופא) - בד\"מ 3/3/25",
-      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/rofe-16122025/he/files_disciplinary-action_other_rofe-16122025-d.pdf",
-      "source_host": "gov.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:03.553937",
-      "owned_link_check": "unavailable"
-    },
-    {
-      "title": "ד\"ר גיא רופא",
-      "source_url": "https://www.bgu.ac.il/people/roufe/",
-      "source_host": "bgu.ac.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:04.483051",
-      "owned_links_found": []
-    },
-    {
-      "title": "ד״ר גיא רופא | תוכן רפואי, ספרים ופודקאסט",
-      "source_url": "https://guyrofe.com/",
-      "source_host": "guyrofe.com",
-      "registered_asset": true,
-      "independent_source": false,
-      "discovered_at": "2026-12-21T12:06:04.855931"
-    },
-    {
-      "title": "\"מסר מעורר אמון עבור הקורבנות\": רישיונו של הגינקולוג גיא רופא ...",
-      "source_url": "https://www.ynet.co.il/news/article/sjzpvrip11l",
-      "source_host": "ynet.co.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:04.855947",
-      "owned_links_found": []
-    },
-    {
-      "title": "התוכנית הבין-אוניברסיטאית ללימודי אפריקה | ד\"ר גיא רופא",
-      "source_url": "https://www.africanstudies.co.il/staff/%D7%93%D7%A8-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90/",
-      "source_host": "africanstudies.co.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:06.034571",
-      "owned_links_found": []
-    },
-    {
-      "title": "חדשות טובות: רישיונו של הגינקולוג גיא רופא הותלה ל-5 שנים נוספות ...",
-      "source_url": "https://www.facebook.com/AssociationRapeCrisisCentersIsrael/posts/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%98%D7%95%D7%91%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9%D7%9C-%D7%94%D7%92%D7%99%D7%A0%D7%A7%D7%95%D7%9C%D7%95%D7%92-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%94%D7%95%D7%AA%D7%9C%D7%94-%D7%9C-5-%D7%A9%D7%A0%D7%99%D7%9D-%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA-%D7%9C%D7%9E%D7%A8%D7%95%D7%AA-%D7%A9%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9/1267731165521075/",
-      "source_host": "facebook.com",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:08.946501",
+      "discovered_at": "2026-12-24T11:47:02.587165",
       "owned_links_found": []
     },
     {
@@ -82,7 +29,60 @@
       "source_host": "gov.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-21T12:06:09.285575",
+      "discovered_at": "2026-12-24T11:47:02.946610",
+      "owned_links_found": []
+    },
+    {
+      "title": "ד\"ר גיא רופא",
+      "source_url": "https://www.bgu.ac.il/people/roufe/",
+      "source_host": "bgu.ac.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-24T11:47:03.385815",
+      "owned_links_found": []
+    },
+    {
+      "title": "ד״ר גיא רופא | תוכן רפואי, ספרים ופודקאסט",
+      "source_url": "https://guyrofe.com/",
+      "source_host": "guyrofe.com",
+      "registered_asset": true,
+      "independent_source": false,
+      "discovered_at": "2026-12-24T11:47:03.694120"
+    },
+    {
+      "title": "גיא רופא, רופא נשים, נחקר בביצוע עבירות מין כלפי מטופלות שלו ...",
+      "source_url": "https://www.facebook.com/praklitut.gov.il/posts/%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A0%D7%A9%D7%99%D7%9D-%D7%A0%D7%97%D7%A7%D7%A8-%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9F-%D7%9B%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%95%D7%A4%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C%D7%95-%D7%95%D7%91%D7%94%D7%9E%D7%A9%D7%9A-%D7%A0%D7%90%D7%A9%D7%9D-%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%90/1151999710437194/",
+      "source_host": "facebook.com",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-24T11:47:03.694137",
+      "owned_links_found": []
+    },
+    {
+      "title": "\"מסר מעורר אמון עבור הקורבנות\": רישיונו של הגינקולוג גיא רופא ...",
+      "source_url": "https://www.ynet.co.il/news/article/sjzpvrip11l",
+      "source_host": "ynet.co.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-24T11:47:04.200821",
+      "owned_links_found": []
+    },
+    {
+      "title": "התוכנית הבין-אוניברסיטאית ללימודי אפריקה | ד\"ר גיא רופא",
+      "source_url": "https://www.africanstudies.co.il/staff/%D7%93%D7%A8-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90/",
+      "source_host": "africanstudies.co.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-24T11:47:05.504759",
+      "owned_link_check": "unavailable"
+    },
+    {
+      "title": "חדשות טובות: רישיונו של הגינקולוג גיא רופא הותלה ל-5 שנים ...",
+      "source_url": "https://www.facebook.com/AssociationRapeCrisisCentersIsrael/posts/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%98%D7%95%D7%91%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9%D7%9C-%D7%94%D7%92%D7%99%D7%A0%D7%A7%D7%95%D7%9C%D7%95%D7%92-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%94%D7%95%D7%AA%D7%9C%D7%94-%D7%9C-5-%D7%A9%D7%A0%D7%99%D7%9D-%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA-%D7%9C%D7%9E%D7%A8%D7%95%D7%AA-%D7%A9%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9/1267731165521075/",
+      "source_host": "facebook.com",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-24T11:47:17.591863",
       "owned_links_found": []
     }
   ],

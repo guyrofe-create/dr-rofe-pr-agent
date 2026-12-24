@@ -116,13 +116,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Canonical website",
@@ -132,7 +132,7 @@
       "status": "active",
       "controlled": true,
       "page_one": true,
-      "observed_position": 4,
+      "observed_position": 3,
       "observed_query": "ד״ר גיא רופא",
       "uses": [
         "entity_home",
@@ -142,14 +142,14 @@
       ],
       "automation": "cms",
       "priority": 100,
-      "previous_observed_position": 3,
+      "previous_observed_position": 4,
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": 1,
       "measurement_status": "found",
-      "consecutive_no_improvement_measurements": 3,
-      "no_improvement_since": "2026-12-10T19:56:53.748835",
-      "no_improvement_days": 10
+      "consecutive_no_improvement_measurements": 0,
+      "no_improvement_since": null,
+      "no_improvement_days": 0
     },
     {
       "platform": "Secondary official website",
@@ -169,13 +169,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 5,
+      "consecutive_no_improvement_measurements": 6,
       "no_improvement_since": "2026-11-16T12:59:11.647179",
-      "no_improvement_days": 34
+      "no_improvement_days": 37
     },
     {
       "platform": "DrGuyRofe.com knowledge hub",
@@ -194,16 +194,16 @@
       "priority": 96,
       "notes": "Independent custom-domain knowledge hub. Publish one original evergreen medical guide weekly; never echo another owned site.",
       "previous_observed_position": 14,
-      "observed_position": 14,
-      "observed_query": "גיא רופא",
+      "observed_position": 15,
+      "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": 2,
       "measurement_status": "found",
-      "consecutive_no_improvement_measurements": 1,
-      "no_improvement_since": "2026-12-17T11:07:38.465190",
-      "no_improvement_days": 4
+      "consecutive_no_improvement_measurements": 0,
+      "no_improvement_since": null,
+      "no_improvement_days": 0
     },
     {
       "platform": "GuyRofe Wix media archive",
@@ -224,13 +224,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Google Business Profile",
@@ -254,13 +254,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "LinkedIn",
@@ -281,13 +281,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "YouTube",
@@ -309,13 +309,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 7,
+      "consecutive_no_improvement_measurements": 8,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "Facebook",
@@ -336,13 +336,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 6,
+      "consecutive_no_improvement_measurements": 7,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "Instagram",
@@ -378,13 +378,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Spotify",
@@ -405,13 +405,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "BookPod — הריון ולידה",
@@ -435,11 +435,11 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "BookPod — איך להרות באופן טבעי",
@@ -463,11 +463,11 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "BookPod — המדריך הישראלי לטיפולי פריון",
@@ -491,11 +491,11 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "Muck Rack",
@@ -515,13 +515,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 5,
+      "consecutive_no_improvement_measurements": 6,
       "no_improvement_since": "2026-11-16T12:59:11.647179",
-      "no_improvement_days": 34
+      "no_improvement_days": 37
     },
     {
       "platform": "Crunchbase",
@@ -544,13 +544,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "Medium",
@@ -574,13 +574,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Blogger",
@@ -603,13 +603,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "X",
@@ -628,13 +628,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "TikTok",
@@ -654,13 +654,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 2,
+      "consecutive_no_improvement_measurements": 3,
       "no_improvement_since": "2026-12-14T21:18:32.834192",
-      "no_improvement_days": 6
+      "no_improvement_days": 9
     },
     {
       "platform": "Telegram",
@@ -697,13 +697,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Quora",
@@ -724,13 +724,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Pinterest",
@@ -749,13 +749,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 8,
+      "consecutive_no_improvement_measurements": 9,
       "no_improvement_since": "2026-10-12T12:14:12.783482",
-      "no_improvement_days": 69
+      "no_improvement_days": 72
     },
     {
       "platform": "Tumblr",
@@ -774,13 +774,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 6,
+      "consecutive_no_improvement_measurements": 7,
       "no_improvement_since": "2026-11-05T12:34:55.111813",
-      "no_improvement_days": 45
+      "no_improvement_days": 48
     },
     {
       "platform": "Issuu",
@@ -799,13 +799,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 8,
+      "consecutive_no_improvement_measurements": 9,
       "no_improvement_since": "2026-10-12T12:14:12.783482",
-      "no_improvement_days": 69
+      "no_improvement_days": 72
     },
     {
       "platform": "Linktree",
@@ -824,13 +824,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "About.me",
@@ -849,13 +849,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 3,
+      "consecutive_no_improvement_measurements": 4,
       "no_improvement_since": "2026-12-10T19:56:53.748835",
-      "no_improvement_days": 10
+      "no_improvement_days": 13
     },
     {
       "platform": "Flipboard",
@@ -875,13 +875,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Foursquare",
@@ -900,13 +900,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Flickr",
@@ -924,13 +924,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Giphy",
@@ -948,13 +948,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Slides.com",
@@ -972,13 +972,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 6,
+      "consecutive_no_improvement_measurements": 7,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "HubPages",
@@ -996,13 +996,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Gravatar",
@@ -1020,13 +1020,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Scoop.it",
@@ -1044,13 +1044,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Disqus",
@@ -1068,13 +1068,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "OpenStreetMap user",
@@ -1090,13 +1090,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "WordPress.com mirror",
@@ -1112,13 +1112,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 7,
+      "consecutive_no_improvement_measurements": 8,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "Google Sites mirror",
@@ -1134,13 +1134,13 @@
       "observed_position": 25,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": 3,
       "measurement_status": "found",
-      "consecutive_no_improvement_measurements": 1,
+      "consecutive_no_improvement_measurements": 2,
       "no_improvement_since": "2026-12-17T11:07:38.465190",
-      "no_improvement_days": 4
+      "no_improvement_days": 7
     },
     {
       "platform": "Strikingly mirror",
@@ -1156,13 +1156,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 3,
+      "consecutive_no_improvement_measurements": 4,
       "no_improvement_since": "2026-12-10T19:56:53.748835",
-      "no_improvement_days": 10
+      "no_improvement_days": 13
     },
     {
       "platform": "Jigsy mirror",
@@ -1178,13 +1178,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Bravesites mirror",
@@ -1200,13 +1200,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Wixsite mirror",
@@ -1222,13 +1222,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Jimdo mirror",
@@ -1244,13 +1244,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 7,
+      "consecutive_no_improvement_measurements": 8,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "SITE123 mirror",
@@ -1266,13 +1266,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Weebly mirror",
@@ -1288,13 +1288,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 7,
+      "consecutive_no_improvement_measurements": 8,
       "no_improvement_since": "2026-10-19T10:05:36.821795",
-      "no_improvement_days": 63
+      "no_improvement_days": 66
     },
     {
       "platform": "Jotform blog",
@@ -1310,13 +1310,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Webflow mirror",
@@ -1332,13 +1332,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "CakeResume",
@@ -1354,13 +1354,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Completed.com",
@@ -1376,13 +1376,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Xing",
@@ -1398,13 +1398,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Wattpad",
@@ -1420,13 +1420,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Minds",
@@ -1442,13 +1442,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Product Hunt",
@@ -1464,13 +1464,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Docker Hub",
@@ -1486,13 +1486,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "CodePen",
@@ -1508,13 +1508,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Last.fm",
@@ -1530,13 +1530,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Imgur",
@@ -1552,13 +1552,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "Dwell",
@@ -1574,13 +1574,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 11,
+      "consecutive_no_improvement_measurements": 12,
       "no_improvement_since": "2026-09-28T06:46:08.811586",
-      "no_improvement_days": 84
+      "no_improvement_days": 87
     },
     {
       "platform": "GuyRofe.net legacy WordPress",
@@ -1601,12 +1601,12 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "GuyRofe.co.il legacy WordPress",
@@ -1627,12 +1627,12 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "Infogram",
@@ -1651,12 +1651,12 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "SS Blog",
@@ -1673,12 +1673,12 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "Rebrandly short link",
@@ -1698,12 +1698,12 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 9,
+      "consecutive_no_improvement_measurements": 10,
       "no_improvement_since": "2026-10-08T17:21:29.105471",
-      "no_improvement_days": 73
+      "no_improvement_days": 76
     },
     {
       "platform": "Creator Spring",
@@ -1719,13 +1719,13 @@
       "observed_position": null,
       "observed_query": "ד״ר גיא רופא",
       "observed_device": "mobile",
-      "observed_at": "2026-12-21T12:05:45.400965",
+      "observed_at": "2026-12-24T11:46:52.952786",
       "page_one": false,
       "result_page": null,
       "measurement_status": "not_in_measured_results",
-      "consecutive_no_improvement_measurements": 5,
+      "consecutive_no_improvement_measurements": 6,
       "no_improvement_since": "2026-11-16T12:59:11.647179",
-      "no_improvement_days": 34
+      "no_improvement_days": 37
     }
   ]
 }
