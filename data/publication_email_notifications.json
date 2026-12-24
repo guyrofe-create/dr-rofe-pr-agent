@@ -2183,6 +2183,20 @@
         "https://www.drguyrofe.co.il/%d7%a7%d7%93%d7%97%d7%aa-%d7%99%d7%9d%d6%be%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%a9%d7%a4%d7%97%d7%aa%d7%99%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
         "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpaamZHMTB3elo1dEtTbmlKLVpabkJ3"
       ]
+    },
+    "expired:apr_03153077864bbff1cf0e7ee06ad3ecf79d6cc3ab05a3ada7ec78bf0c338a4ae3:2026-08-17T09:39:40Z": {
+      "recorded_at": "2026-12-24T21:57:49.804746+00:00",
+      "approval_id": "apr_03153077864bbff1cf0e7ee06ad3ecf79d6cc3ab05a3ada7ec78bf0c338a4ae3",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-08-17-topic-90-run-32003423255-attempt-1.md",
+      "published_approval_id": "apr_03153077864bbff1cf0e7ee06ad3ecf79d6cc3ab05a3ada7ec78bf0c338a4ae3",
+      "campaign_result": "content_drafts/campaigns/2026-08-17-topic-90-run-32003423255-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.co.il/guy-rofe-pilot-2026-08-17-topic-90-run-32003423255-attempt-1/",
+        "https://www.facebook.com/122199791750942441",
+        "https://www.linkedin.com/feed/update/urn:li:share:7495055016840503296/",
+        "https://guyrofe.blogspot.com/2026/08/blog-post_17.html"
+      ]
     }
   }
 }
