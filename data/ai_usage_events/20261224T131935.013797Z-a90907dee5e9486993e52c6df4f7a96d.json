@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "occurred_at": "2026-12-24T13:19:35.013797Z",
+  "operation": "licensed_photo_relevance_review",
+  "model": "gpt-5.6",
+  "input_tokens": 2075,
+  "cached_input_tokens": 0,
+  "cache_write_tokens": 2072,
+  "output_tokens": 69,
+  "reasoning_tokens": 27,
+  "web_search_calls": 0,
+  "estimated_cost_usd": 0.015035
+}

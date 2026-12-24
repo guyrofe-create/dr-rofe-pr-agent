@@ -1,0 +1,691 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-24T13:19:49Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md",
+  "source_draft_sha256": "666d12102589d3ef6343769aa4e06287f6456eb01955acf89b824f93108e8da4",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560754/",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ard.2025.01.028",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+    "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+    "alt_text": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-hero.png",
+        "sha256": "fb06f1bd460bcf2569d68d4b04193efbb650a82a6f9722ded8a6f0f129dd3dd6",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+        "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-square.jpg",
+        "sha256": "894929f42680dd99bd3c6146c0b52b0a7af0a0c65185a5e5fac095b05664ffac",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-portrait.png",
+        "sha256": "4ff376ab36212cd40e271de3cd933c07daf1f2955e07e9f67e223340d915b559",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "payload": {
+        "title": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא",
+        "cms_title": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+        "markdown": "# קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nקדחת ים־תיכונית משפחתית מתבטאת בדרך כלל בהתקפים חוזרים וקצרים של חום ודלקת, המלווים בכאבי בטן, כאבים בחזה, כאבי מפרקים או נפיחות במפרקים. בין ההתקפים עשויה להיות הרגשה תקינה לחלוטין. זיהוי מוקדם, טיפול מונע קבוע ומעקב אחר מדדי דלקת ותפקוד הכליות חשובים לא רק להפחתת ההתקפים, אלא גם למניעת עמילואידוזיס מסוג AA — סיבוך שבו חלבון בלתי תקין שוקע ברקמות ועלול לפגוע בעיקר בכליות. תיאור מפורט של דפוס המחלה וסיבוכיה מופיע ב[סקירת GeneReviews על קדחת ים־תיכונית משפחתית](https://www.ncbi.nlm.nih.gov/books/NBK1227/).\n\n## מהי קדחת ים־תיכונית משפחתית?\n\nקדחת ים־תיכונית משפחתית, המוכרת גם בראשי התיבות FMF — Familial Mediterranean Fever — היא מחלה אוטו־דלקתית תורשתית. במחלות אוטו־דלקתיות קיימת הפעלה בלתי מבוקרת של מנגנוני מערכת החיסון המולדת, גם כאשר אין זיהום שמסביר את התגובה. התוצאה היא אירועים חוזרים של חום ודלקת ברקמות שונות.\n\nברוב המקרים המחלה קשורה לשינויים פתוגניים בגן **MEFV**, המקודד לחלבון בשם פירין. חלבון זה משתתף בבקרת מסלולים דלקתיים. השיבוש אינו גורם בהכרח לדלקת קבועה ומורגשת, אלא לנטייה להתפרצויות קצרות ולעיתים גם לדלקת תת־קלינית שאינה גורמת לתסמינים ברורים.\n\nהמחלה שכיחה יותר בקרב אנשים שמוצאם מאזור הים התיכון, ובהם יהודים ממוצא צפון־אפריקאי וספרדי, ארמנים, טורקים וערבים, אך היא עשויה להופיע בכל אוכלוסייה. התסמינים מתחילים לעיתים קרובות בילדות או בגיל ההתבגרות, אם כי אבחון בגיל מבוגר אפשרי. לפי [המאפיינים הקליניים והגנטיים המפורטים ב-GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1227/), ההתקפים האופייניים נמשכים לרוב יום עד שלושה ימים, וקיימת שונות רבה בגיל ההופעה, בתדירות האירועים ובחומרתם.\n\nדפוס ההורשה הקלאסי הוא אוטוזומלי רצסיבי, אך המציאות הגנטית מורכבת יותר. יש אנשים עם ביטוי קליני אופייני שאצלם מזוהה וריאנט פתוגני אחד בלבד, ומנגד יש נשאים של וריאנטים ב-MEFV שאינם מפתחים מחלה פעילה. משום כך, בדיקה גנטית היא כלי תומך ולא תחליף להערכה הקלינית.\n\n## כיצד נראים התקפים אופייניים?\n\nהרמז המרכזי הוא הופעת התקפים חוזרים, מוגבלים בזמן ובעלי מאפיינים דומים. במקרים רבים עולה חום ומתפתחת דלקת בקרומים העוטפים את חללי הגוף — מצב המכונה סרוזיטיס. דלקת של קרום הבטן עלולה לגרום לכאב בטן עז, ואילו דלקת של קרום הריאה עשויה להתבטא בכאב חד בחזה המוחמר בנשימה עמוקה.\n\nהביטויים האפשריים כוללים:\n\n- **חום חוזר:** לעיתים חום גבוה ללא מוקד זיהומי ברור.\n- **כאבי בטן:** הכאב עלול להיות מפושט וחזק ולהידמות לדלקת התוספתן או למצב כירורגי אחר.\n- **כאבים בחזה:** לרוב כאב חד בצד אחד, המתגבר בנשימה או בשיעול.\n- **כאבי מפרקים או דלקת מפרקים:** בעיקר בקרסוליים, בברכיים ובמפרקים גדולים.\n- **פריחה דמוית שושנה:** אזור אדום, חם ורגיש, בדרך כלל בשוקיים או סביב הקרסוליים.\n- **כאבי שרירים:** לעיתים כחלק מהתקף ולעיתים באופן ממושך יותר.\n- **נפיחות או כאב חריף בשק האשכים:** ביטוי אפשרי אצל ילדים ומתבגרים זכרים.\n\nלא כל התקף כולל את כל התסמינים, וגם אצל בני אותה משפחה עשויה המחלה להיראות אחרת. [הסקירה הקלינית של NCBI בנושא FMF](https://www.ncbi.nlm.nih.gov/books/NBK560754/) מתארת התקפים חוזרים של חום, דלקת הצפק, דלקת קרום הריאה ודלקת מפרקים כביטויים מרכזיים של המחלה.\n\nבין ההתקפים עשוי האדם לחוש בריא לחלוטין ולחזור לתפקוד רגיל. יש החווים לפני האירוע תחושה מקדימה, כגון עייפות, אי־שקט, כאבי שרירים או אי־נוחות באזור שבו יתפתח הכאב. עם זאת, גם היעלמות מלאה של התסמינים אינה מוכיחה שהפעילות הדלקתית נעלמה: בחלק מהמקרים מדדי הדלקת נותרים מוגברים בין התקפים.\n\n## כיצד מאבחנים ומבדילים ממצבים אחרים?\n\nאבחון FMF נשען בראש ובראשונה על דפוס קליני עקבי. הרופא בוחן את גיל תחילת התסמינים, משך כל אירוע, תדירות ההתקפים, האיברים המעורבים, המצב בין ההתקפים, הרקע המשפחתי והמוצא. חשוב לברר אם האירועים חוזרים בצורה דומה ואם נשללו זיהומים או מחלות אחרות.\n\nבמהלך התקף עשויות בדיקות הדם להדגים עלייה במדדי דלקת, ובהם:\n\n- חלבון מגיב C, או CRP;\n- שקיעת דם, ESR;\n- Serum Amyloid A, או SAA;\n- עלייה במספר תאי הדם הלבנים;\n- לעיתים עלייה במספר הטסיות.\n\nמדדים אלה מאשרים שקיימת תגובה דלקתית, אך אינם ייחודיים ל-FMF. הם יכולים לעלות גם בזיהומים, במחלות אוטואימוניות, במחלות מעי דלקתיות ובתסמונות חום מחזוריות אחרות. כאב בטן חריף מחייב לעיתים לשלול גם דלקת תוספתן, חסימת מעי או מצב כירורגי אחר; כאב בחזה עשוי לדרוש בירור לבבי או נשימתי.\n\nבדיקה גנטית של MEFV יכולה לחזק את האבחנה. עם זאת, תוצאה שלילית אינה שוללת את המחלה בכל מקרה, ותוצאה חיובית אינה מוכיחה לבדה שכל חום או כאב נגרמים ממנה. בהתאם ל[המלצות EULAR/PReS המעודכנות לניהול FMF](https://doi.org/10.1016/j.ard.2025.01.028), יש לשלב בין ההסתמנות הקלינית, ממצאי המעבדה, הנתונים הגנטיים והתגובה לטיפול.\n\nיומן התקפים עשוי להיות כלי שימושי. רצוי לתעד את מועד הופעת החום, משך האירוע, מיקום הכאב, נפיחות במפרקים, פריחה, גורמים אפשריים שקדמו להתקף ותוצאות בדיקות שנערכו במהלכו. תיעוד כזה מאפשר לזהות דפוס ולבחון אם חל שינוי לאורך זמן.\n\n## מה הקשר בין דלקת חוזרת לעמילואידוזיס?\n\nעמילואידוזיס הוא שם לקבוצת מצבים שבהם חלבונים בעלי מבנה בלתי תקין מצטברים ברקמות ופוגעים בתפקודן. הסיבוך המזוהה עם FMF הוא עמילואידוזיס מסוג **AA**, הנוצר בעקבות דלקת ממושכת שאינה נשלטת היטב.\n\nבמהלך תגובה דלקתית מייצר הכבד חלבון בשם Serum Amyloid A. עלייה זמנית ברמתו בזמן התקף היא חלק מתגובת הגוף. כאשר הייצור נמשך לאורך זמן ורמת ה-SAA נשארת גבוהה, עלולים להיווצר משקעי עמילואיד AA באיברים.\n\nהכליות הן אתר הפגיעה השכיח והמשמעותי ביותר. הסימן המוקדם עשוי להיות חלבון בשתן, ללא כאב וללא שינוי מורגש בהרגשה. בהמשך עלולים להופיע בצקות, ירידה ברמת האלבומין בדם, תסמונת נפרוטית וירידה בתפקוד הכליות. במקרים מסוימים תיתכן שקיעה גם במערכת העיכול, בלב או באיברים אחרים.\n\n[המלצות EULAR/PReS לניהול קדחת ים־תיכונית משפחתית](https://doi.org/10.1016/j.ard.2025.01.028) מגדירות מניעת התקפים, דיכוי דלקת תת־קלינית ומניעת עמילואידוזיס AA כמטרות מרכזיות של הטיפול. מכאן שמספר ההתקפים לבדו אינו מספיק להערכת השליטה במחלה: גם כאשר אין תסמינים תכופים, יש חשיבות למעקב אחר מדדי דלקת וחלבון בשתן.\n\nהסיכון אינו אחיד. הוא עשוי להיות מושפע מחומרת המחלה, ממשך הדלקת, מגורמים גנטיים, מהיסטוריה משפחתית, מתפקוד הכליות וממידת ההתמדה בטיפול. היעדר כאבים בין התקפים אינו מבטל את הצורך במעקב.\n\n## כיצד הטיפול מפחית התקפים ומגן על הכליות?\n\nהטיפול המרכזי ב-FMF הוא קולכיצין הניטל בקביעות. מטרותיו הן להפחית את תדירות ההתקפים וחומרתם, לדכא דלקת גם בין האירועים ולהקטין את הסיכון לעמילואידוזיס. זהו טיפול מונע ולא תרופה המיועדת רק ליום שבו מתחיל חום.\n\nלפי [המלצות EULAR/PReS המעודכנות](https://doi.org/10.1016/j.ard.2025.01.028), יש להתאים את הטיפול לפעילות המחלה, לסבילות, לגיל ולמצב הכליות והכבד, ולעקוב אחר תסמינים ומדדי דלקת. אין לשנות מינון או להפסיק טיפול ללא הערכה רפואית, גם בתקופה ממושכת ללא התקפים.\n\nתופעות הלוואי השכיחות של קולכיצין הן תסמינים במערכת העיכול, כגון שלשול, בחילה וכאבי בטן. במינון עודף, בפגיעה כלייתית או בשילוב עם תרופות מסוימות עלולה להתרחש רעילות משמעותית. לכן נדרשים התאמת מינון, בירור של אינטראקציות תרופתיות ומעקב תקופתי.\n\nכאשר קיימים התקפים או מדדי דלקת מוגברים למרות טיפול נסבל ומתאים בקולכיצין, יש לבחון תחילה את ההתמדה, המינון וסיבות אחרות לתסמינים. במקרים של מחלה עמידה או אי־סבילות עשויים להישקל טיפולים ביולוגיים המכוונים לאינטרלוקין 1. אפשרות זו נכללת ב[המלצות העדכניות לטיפול ולמעקב ב-FMF](https://doi.org/10.1016/j.ard.2025.01.028), ודורשת בחירה ומעקב פרטניים.\n\nהמעקב עשוי לכלול תדירות וחומרת התקפים, CRP או SAA, ספירת דם, תפקודי כבד וכליה ובדיקת שתן לחלבון. מטרת המעקב היא לזהות הן מחלה פעילה והן פגיעה כלייתית מוקדמת, לפני הופעת תסמינים משמעותיים.\n\n## אילו סימנים מחייבים הערכה רפואית מהירה?\n\nאין לייחס באופן אוטומטי כל חום, כאב בטן או כאב בחזה להתקף מוכר. גם אדם עם FMF עלול לפתח זיהום, דלקת תוספתן, אירוע לבבי או מצב רפואי אחר. הערכה מהירה נדרשת כאשר הכאב חריג בעוצמתו או באופיו, נמשך מעבר לדפוס הרגיל, או מלווה בקוצר נשימה, עילפון, בלבול, הקאות מתמשכות או הידרדרות כללית.\n\nירידה בכמות השתן, שתן מוקצף, נפיחות ברגליים או סביב העיניים, עלייה בלתי מוסברת במשקל ולחץ דם גבוה עלולים להעיד על מעורבות כלייתית. גם חלבון שהתגלה בבדיקת שתן ללא תסמינים מחייב בירור. [המלצות המעקב המפורטות ב-GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1227/) כוללות הערכה תקופתית של חלבון בשתן ותפקוד הכליות, לצד מעקב אחר פעילות דלקתית.\n\nשינוי בדפוס המחלה — התקפים תכופים יותר, אירועים ממושכים, תסמינים חדשים או מדדי דלקת הנשארים גבוהים בין התקפים — מצדיק הערכה מחדש. המטרה היא לבדוק אם הטיפול מספק, אם ניטל באופן עקבי ואם קיים הסבר אחר לשינוי.\n\n## סיכום\n\nקדחת ים־תיכונית משפחתית היא מחלה אוטו־דלקתית תורשתית המתאפיינת בדרך כלל בהתקפים קצרים וחוזרים של חום, כאבי בטן, כאבים בחזה ודלקת מפרקים. האבחנה מבוססת על דפוס התסמינים, בדיקות דלקת, בדיקה גנטית לפי הצורך ושלילת מצבים אחרים, כפי שמפורט ב[סקירת GeneReviews על האבחון והביטויים הקליניים של FMF](https://www.ncbi.nlm.nih.gov/books/NBK1227/).\n\nהקשר לעמילואידוזיס נובע מדלקת מתמשכת: רמות מוגברות לאורך זמן של SAA עלולות לגרום לשקיעת עמילואיד AA, בעיקר בכליות. טיפול קבוע בקולכיצין ומעקב אחר פעילות המחלה, תפקודי הכליות וחלבון בשתן נועדו להפחית התקפים ולמנוע נזק מצטבר. עקרונות אלה מעוגנים גם ב[המלצות EULAR/PReS המעודכנות לטיפול ולמעקב](https://doi.org/10.1016/j.ard.2025.01.028).\n\nהמידע במאמר הוא מידע רפואי כללי בלבד ואינו מחליף אבחון, מעקב או ייעוץ רפואי אישי.\n\n> ## על המחבר\n>\n> **המחבר** — יוצר תוכן רפואי ומחבר ספרים.  \n> אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.  \n> [לפרופיל הרשמי](https://guyrofe.com/profile/)\n\n## מקורות\n\n1. [GeneReviews: Familial Mediterranean Fever — NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK1227/)\n2. [Familial Mediterranean Fever — NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK560754/)\n3. [EULAR/PReS endorsed recommendations for the management of familial Mediterranean fever: 2024 update](https://doi.org/10.1016/j.ard.2025.01.028)\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.co.il/קדחת-ים־תיכונית-משפחתית-כיצד/",
+        "meta_description": "ד״ר גיא רופא: קדחת ים־תיכונית משפחתית מתבטאת בדרך כלל בהתקפים חוזרים וקצרים של חום ודלקת, המלווים בכאבי בטן, כאבים בחזה, כאבי מפרקים או נפיחות במפרקים.",
+        "search_target": {
+          "primary_query": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+          "secondary_queries": [
+            "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס ד״ר גיא רופא",
+            "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "news_analysis"
+        },
+        "internal_links": [
+          {
+            "title": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+            "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/"
+          },
+          {
+            "title": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+            "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.co.il/קדחת-ים־תיכונית-משפחתית-כיצד/",
+            "host": "drguyrofe.co.il",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+              "anchor": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+              "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.co.il/",
+            "observed_position": null,
+            "observed_query": "ד״ר גיא רופא",
+            "observed_at": "2026-12-24T11:46:52.952786"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_CO_IL",
+        "content_stream": "health_news",
+        "content_fingerprint": "02e93ea84104df0e50c1f856aa18d34a485a28236c7e5d296ec7ee125764488f",
+        "slug": "קדחת-ים־תיכונית-משפחתית-כיצד",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-hero.png",
+          "sha256": "fb06f1bd460bcf2569d68d4b04193efbb650a82a6f9722ded8a6f0f129dd3dd6",
+          "alt_text": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-hero.png",
+              "sha256": "fb06f1bd460bcf2569d68d4b04193efbb650a82a6f9722ded8a6f0f129dd3dd6",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+              "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-square.jpg",
+              "sha256": "894929f42680dd99bd3c6146c0b52b0a7af0a0c65185a5e5fac095b05664ffac",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-portrait.png",
+              "sha256": "4ff376ab36212cd40e271de3cd933c07daf1f2955e07e9f67e223340d915b559",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא.\n\nקדחת ים־תיכונית משפחתית מתבטאת בדרך כלל בהתקפים חוזרים וקצרים של חום ודלקת, המלווים בכאבי בטן, כאבים בחזה, כאבי מפרקים או נפיחות במפרקים.\n\nבין ההתקפים עשויה להיות הרגשה תקינה לחלוטין.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=google_business&utm_medium=post&utm_campaign=books\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא",
+          "מידע רפואי"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://www.drguyrofe.co.il/קדחת-ים־תיכונית-משפחתית-כיצד/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+          "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+          "alt_text": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "ספר עיון רפואי סגור לצד סטטוסקופ וכלי כתיבה",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-hero.png",
+              "sha256": "fb06f1bd460bcf2569d68d4b04193efbb650a82a6f9722ded8a6f0f129dd3dd6",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+              "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-square.jpg",
+              "sha256": "894929f42680dd99bd3c6146c0b52b0a7af0a0c65185a5e5fac095b05664ffac",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-24-topic-84-run-51593063612-attempt-1-portrait.png",
+              "sha256": "4ff376ab36212cd40e271de3cd933c07daf1f2955e07e9f67e223340d915b559",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 42,
+      "supported_claim_count": 42,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהי קדחת ים־תיכונית משפחתית?",
+          "claim": "השיבוש אינו גורם בהכרח לדלקת קבועה ומורגשת, אלא לנטייה להתפרצויות קצרות ולעיתים גם לדלקת תת־קלינית שאינה גורמת לתסמינים ברורים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "מהי קדחת ים־תיכונית משפחתית?",
+          "claim": "המחלה שכיחה יותר בקרב אנשים שמוצאם מאזור הים התיכון, ובהם יהודים ממוצא צפון־אפריקאי וספרדי, ארמנים, טורקים וערבים, אך היא עשויה להופיע בכל אוכלוסייה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "מהי קדחת ים־תיכונית משפחתית?",
+          "claim": "התסמינים מתחילים לעיתים קרובות בילדות או בגיל ההתבגרות, אם כי אבחון בגיל מבוגר אפשרי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "מהי קדחת ים־תיכונית משפחתית?",
+          "claim": "יש אנשים עם ביטוי קליני אופייני שאצלם מזוהה וריאנט פתוגני אחד בלבד, ומנגד יש נשאים של וריאנטים ב-MEFV שאינם מפתחים מחלה פעילה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "מהי קדחת ים־תיכונית משפחתית?",
+          "claim": "משום כך, בדיקה גנטית היא כלי תומך ולא תחליף להערכה הקלינית.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "כיצד נראים התקפים אופייניים?",
+          "claim": "דלקת של קרום הבטן עלולה לגרום לכאב בטן עז, ואילו דלקת של קרום הריאה עשויה להתבטא בכאב חד בחזה המוחמר בנשימה עמוקה.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK560754/"
+          ]
+        },
+        {
+          "section": "כיצד נראים התקפים אופייניים?",
+          "claim": "- **כאבי בטן:** הכאב עלול להיות מפושט וחזק ולהידמות לדלקת התוספתן או למצב כירורגי אחר.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK560754/"
+          ]
+        },
+        {
+          "section": "כיצד נראים התקפים אופייניים?",
+          "claim": "לא כל התקף כולל את כל התסמינים, וגם אצל בני אותה משפחה עשויה המחלה להיראות אחרת.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK560754/"
+          ]
+        },
+        {
+          "section": "כיצד נראים התקפים אופייניים?",
+          "claim": "בין ההתקפים עשוי האדם לחוש בריא לחלוטין ולחזור לתפקוד רגיל.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK560754/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "אבחון FMF נשען בראש ובראשונה על דפוס קליני עקבי.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "במהלך התקף עשויות בדיקות הדם להדגים עלייה במדדי דלקת, ובהם:",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "כאב בטן חריף מחייב לעיתים לשלול גם דלקת תוספתן, חסימת מעי או מצב כירורגי אחר; כאב בחזה עשוי לדרוש בירור לבבי או נשימתי.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "בדיקה גנטית של MEFV יכולה לחזק את האבחנה.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "בהתאם להמלצות EULAR/PReS המעודכנות לניהול FMF, יש לשלב בין ההסתמנות הקלינית, ממצאי המעבדה, הנתונים הגנטיים והתגובה לטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים ומבדילים ממצבים אחרים?",
+          "claim": "יומן התקפים עשוי להיות כלי שימושי.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "כאשר הייצור נמשך לאורך זמן ורמת ה-SAA נשארת גבוהה, עלולים להיווצר משקעי עמילואיד AA באיברים.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "הסימן המוקדם עשוי להיות חלבון בשתן, ללא כאב וללא שינוי מורגש בהרגשה.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "בהמשך עלולים להופיע בצקות, ירידה ברמת האלבומין בדם, תסמונת נפרוטית וירידה בתפקוד הכליות.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "המלצות EULAR/PReS לניהול קדחת ים־תיכונית משפחתית מגדירות מניעת התקפים, דיכוי דלקת תת־קלינית ומניעת עמילואידוזיס AA כמטרות מרכזיות של הטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "הסיכון אינו אחיד.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "מה הקשר בין דלקת חוזרת לעמילואידוזיס?",
+          "claim": "הוא עשוי להיות מושפע מחומרת המחלה, ממשך הדלקת, מגורמים גנטיים, מהיסטוריה משפחתית, מתפקוד הכליות וממידת ההתמדה בטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "הטיפול המרכזי ב-FMF הוא קולכיצין הניטל בקביעות.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "מטרותיו הן להפחית את תדירות ההתקפים וחומרתם, לדכא דלקת גם בין האירועים ולהקטין את הסיכון לעמילואידוזיס.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "זהו טיפול מונע ולא תרופה המיועדת רק ליום שבו מתחיל חום.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "לפי המלצות EULAR/PReS המעודכנות, יש להתאים את הטיפול לפעילות המחלה, לסבילות, לגיל ולמצב הכליות והכבד, ולעקוב אחר תסמינים ומדדי דלקת.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "אין לשנות מינון או להפסיק טיפול ללא הערכה רפואית, גם בתקופה ממושכת ללא התקפים.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "תופעות הלוואי השכיחות של קולכיצין הן תסמינים במערכת העיכול, כגון שלשול, בחילה וכאבי בטן.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "במינון עודף, בפגיעה כלייתית או בשילוב עם תרופות מסוימות עלולה להתרחש רעילות משמעותית.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "לכן נדרשים התאמת מינון, בירור של אינטראקציות תרופתיות ומעקב תקופתי.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "כאשר קיימים התקפים או מדדי דלקת מוגברים למרות טיפול נסבל ומתאים בקולכיצין, יש לבחון תחילה את ההתמדה, המינון וסיבות אחרות לתסמינים.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "במקרים של מחלה עמידה או אי־סבילות עשויים להישקל טיפולים ביולוגיים המכוונים לאינטרלוקין 1.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "אפשרות זו נכללת בהמלצות העדכניות לטיפול ולמעקב ב-FMF, ודורשת בחירה ומעקב פרטניים.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "כיצד הטיפול מפחית התקפים ומגן על הכליות?",
+          "claim": "המעקב עשוי לכלול תדירות וחומרת התקפים, CRP או SAA, ספירת דם, תפקודי כבד וכליה ובדיקת שתן לחלבון.",
+          "source_urls": [
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "אילו סימנים מחייבים הערכה רפואית מהירה?",
+          "claim": "גם אדם עם FMF עלול לפתח זיהום, דלקת תוספתן, אירוע לבבי או מצב רפואי אחר.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "אילו סימנים מחייבים הערכה רפואית מהירה?",
+          "claim": "ירידה בכמות השתן, שתן מוקצף, נפיחות ברגליים או סביב העיניים, עלייה בלתי מוסברת במשקל ולחץ דם גבוה עלולים להעיד על מעורבות כלייתית.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "אילו סימנים מחייבים הערכה רפואית מהירה?",
+          "claim": "המטרה היא לבדוק אם הטיפול מספק, אם ניטל באופן עקבי ואם קיים הסבר אחר לשינוי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "האבחנה מבוססת על דפוס התסמינים, בדיקות דלקת, בדיקה גנטית לפי הצורך ושלילת מצבים אחרים, כפי שמפורט בסקירת GeneReviews על האבחון והביטויים הקליניים של FMF.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הקשר לעמילואידוזיס נובע מדלקת מתמשכת: רמות מוגברות לאורך זמן של SAA עלולות לגרום לשקיעת עמילואיד AA, בעיקר בכליות.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "טיפול קבוע בקולכיצין ומעקב אחר פעילות המחלה, תפקודי הכליות וחלבון בשתן נועדו להפחית התקפים ולמנוע נזק מצטבר.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "עקרונות אלה מעוגנים גם בהמלצות EULAR/PReS המעודכנות לטיפול ולמעקב.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר הוא מידע רפואי כללי בלבד ואינו מחליף אבחון, מעקב או ייעוץ רפואי אישי.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "> אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+          "source_urls": [
+            "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+            "https://doi.org/10.1016/j.ard.2025.01.028"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK1227/",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK560754/",
+          "host": "ncbi.nlm.nih.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1016/j.ard.2025.01.028",
+          "host": "doi.org",
+          "year_markers": [
+            "2025"
+          ]
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "02e93ea84104df0e50c1f856aa18d34a485a28236c7e5d296ec7ee125764488f",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.co.il/קדחת-ים־תיכונית-משפחתית-כיצד/",
+        "host": "drguyrofe.co.il",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%aa%d7%a1%d7%9e%d7%95%d7%a0%d7%aa-%d7%94%d7%94%d7%a7%d7%90%d7%95%d7%aa-%d7%94%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%95%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+          "anchor": "תסמונת ההקאות המחזוריות: כיצד מזהים את דפוס ההתקפים ומבדילים בינה לבין גורמים אחרים להקאות חוזרות",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.co.il/%d7%93%d7%9c%d7%a7%d7%aa-%d7%95%d7%a9%d7%98-%d7%90%d7%90%d7%95%d7%96%d7%99%d7%a0%d7%95%d7%a4%d7%99%d7%9c%d7%99%d7%aa-%d7%9e%d7%93%d7%95%d7%a2-%d7%9e%d7%96%d7%95%d7%9f/",
+          "anchor": "דלקת ושט אאוזינופילית: מדוע מזון נתקע בוושט וכיצד מאבחנים את המחלה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.co.il/",
+        "observed_position": null,
+        "observed_query": "ד״ר גיא רופא",
+        "observed_at": "2026-12-24T11:46:52.952786"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934"
+}

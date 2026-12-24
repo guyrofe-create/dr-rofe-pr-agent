@@ -1,6 +1,23 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md",
+      "title": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא",
+      "topic": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+      "excerpt": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) קדחת ים־תיכונית משפחתית מתבטאת בדרך כלל בהתקפים חוזרים וקצרים של חום ודלקת, המלווים בכאבי בטן, כאבי",
+      "generated_at": "2026-12-24T13:18:20.654357+00:00",
+      "content_stream": "health_news",
+      "destination_site_key": "DRGUYROFE_CO_IL",
+      "scheduled_channels": [
+        "google_business"
+      ],
+      "cadence_week": "week-of-2026-12-20",
+      "cadence_local_date": "2026-12-24",
+      "public_execution_allowed": false,
+      "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
+      "topic_seed_usage": "discovery_only"
+    },
+    {
       "path": "content_drafts/2026-12-22-topic-84-run-51070297288-attempt-1.md",
       "title": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות | ד״ר גיא רופא",
       "topic": "הטיית פרסום במחקרים רפואיים: מדוע תוצאות שליליות נעלמות וכיצד הדבר משפיע על המסקנות",
@@ -480,23 +497,6 @@
       "public_execution_allowed": false,
       "source_brief": "opportunity_drafts/health-news-ed9e5d7684501e72.json",
       "analyzed_news_url": "https://www.walla.co.il/healthy/myhealth/383959533"
-    },
-    {
-      "path": "content_drafts/2026-11-01-topic-81-run-41307863310-attempt-1.md",
-      "title": "אי־ספיקה שחלתית ראשונית: תסמינים, גורמים, אבחון והשלכות על הפוריות ובריאות העצם | ד״ר גיא רופא",
-      "topic": "אי־ספיקה שחלתית ראשונית: תסמינים, גורמים, אבחון והשלכות על הפוריות ובריאות העצם",
-      "excerpt": "אי־ספיקה שחלתית ראשונית: תסמינים, גורמים, אבחון והשלכות על הפוריות ובריאות העצם | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) אי־ספיקה שחלתית ראשונית היא מצב שבו פעילות השחלות נפגעת לפני גיל 40. היא עלולה להתבטא במחזורים ל",
-      "generated_at": "2026-11-01T12:44:15.849579+00:00",
-      "content_stream": "canonical_depth",
-      "destination_site_key": "GUYROFE_COM",
-      "scheduled_channels": [
-        "facebook",
-        "linkedin",
-        "google_business"
-      ],
-      "cadence_week": "week-of-2026-11-01",
-      "cadence_local_date": "2026-11-01",
-      "public_execution_allowed": false
     }
   ]
 }

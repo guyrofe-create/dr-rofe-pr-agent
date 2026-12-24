@@ -4631,6 +4631,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_ee83f2cf849be4d9f2fc5a1c",
+      "topic": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+      "normalized_topic": "קדחת ים־תיכונית משפחתית כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
+      "first_seen_at": "2026-12-24T13:18:20.654357+00:00",
+      "last_seen_at": "2026-12-24T13:18:20.654357+00:00",
+      "titles": [
+        "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "health_news"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-24T13:18:20.654357+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-24T13:18:20.654357+00:00",
+          "source": "autonomous_content",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md"
+        }
+      ]
     }
   ]
 }
