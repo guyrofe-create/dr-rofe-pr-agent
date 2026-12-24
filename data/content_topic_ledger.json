@@ -4637,7 +4637,7 @@
       "topic": "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
       "normalized_topic": "קדחת ים־תיכונית משפחתית כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס",
       "first_seen_at": "2026-12-24T13:18:20.654357+00:00",
-      "last_seen_at": "2026-12-24T13:18:20.654357+00:00",
+      "last_seen_at": "2026-12-24T17:06:20.392648+00:00",
       "titles": [
         "קדחת ים־תיכונית משפחתית: כיצד מזהים התקפי דלקת חוזרים ומה הקשר לעמילואידוזיס | ד״ר גיא רופא"
       ],
@@ -4657,6 +4657,34 @@
           "source": "autonomous_content",
           "stream": "health_news",
           "draft_path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-24T13:18:20.654357+00:00",
+          "source": "draft",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-24T13:19:49Z",
+          "source": "approval_bundle",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md",
+          "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-24T17:06:20.392648+00:00",
+          "source": "campaign",
+          "stream": "health_news",
+          "draft_path": "content_drafts/2026-12-24-topic-84-run-51593063612-attempt-1.md",
+          "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934",
+          "campaign_status": "completed",
+          "urls": [
+            "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpaamZHMTB3elo1dEtTbmlKLVpabkJ3",
+            "https://www.drguyrofe.co.il/%d7%a7%d7%93%d7%97%d7%aa-%d7%99%d7%9d%d6%be%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%a9%d7%a4%d7%97%d7%aa%d7%99%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/"
+          ]
         }
       ]
     }

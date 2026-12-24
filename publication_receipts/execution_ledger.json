@@ -5480,6 +5480,77 @@
       "published_at": "2026-12-22T18:34:22Z",
       "url": "https://www.drguyrofe.com/post/הטיית-פרסום-במחקרים-רפואיים-מדוע-תוצאות-שליליות-נעלמות-וכיצד-הדבר-משפיע-על-המסקנות",
       "provider_receipt": null
+    },
+    "pub_afaec25cea14e0ae67d4f39ecc662f24f55ac1adb1947f4377094e03f2664c4c": {
+      "version": 7,
+      "idempotency_key": "pub_afaec25cea14e0ae67d4f39ecc662f24f55ac1adb1947f4377094e03f2664c4c",
+      "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934",
+      "target_id": "canonical_wordpress__media__hero",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "2623227e57a2ee2b3df48959a8d2d40ffe59d7f9e9c0478e1e40a3c510007c22",
+      "status": "published",
+      "started_at": "2026-12-24T17:05:35Z",
+      "published_at": "2026-12-24T17:05:48Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-24-topic-84-run-51593063612-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-24-topic-84-run-51593063612-attempt-1-hero",
+        "sha256": "fb06f1bd460bcf2569d68d4b04193efbb650a82a6f9722ded8a6f0f129dd3dd6",
+        "metadata_verified": true
+      }
+    },
+    "pub_23f44905eefc8214d23ee4a6fedae4314aeead5095f8f1863c10d5b8254058d2": {
+      "version": 7,
+      "idempotency_key": "pub_23f44905eefc8214d23ee4a6fedae4314aeead5095f8f1863c10d5b8254058d2",
+      "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934",
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "www.drguyrofe.co.il",
+      "request_sha256": "b43d58c672b5fdab10b7e595f0e6ab74affc682fa1a331914a7dfd111cf566ea",
+      "status": "published",
+      "started_at": "2026-12-24T17:05:48Z",
+      "published_at": "2026-12-24T17:05:54Z",
+      "url": "https://www.drguyrofe.co.il/%d7%a7%d7%93%d7%97%d7%aa-%d7%99%d7%9d%d6%be%d7%aa%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%a9%d7%a4%d7%97%d7%aa%d7%99%d7%aa-%d7%9b%d7%99%d7%a6%d7%93/",
+      "provider_receipt": null
+    },
+    "pub_e4b011957d3fdfa8ad576d1806d7548077db5604b09778b256599639734e30e7": {
+      "version": 7,
+      "idempotency_key": "pub_e4b011957d3fdfa8ad576d1806d7548077db5604b09778b256599639734e30e7",
+      "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934",
+      "target_id": "google_business_profile__media__landscape",
+      "platform": "WordPress Media",
+      "asset": "drguyrofe.co.il",
+      "request_sha256": "1aad4d12d679f4c93219c2ec68b16783b3a38d534bd5f72807ee3f9b9a5c6fab",
+      "status": "published",
+      "started_at": "2026-12-24T17:05:56Z",
+      "published_at": "2026-12-24T17:06:04Z",
+      "url": "https://www.drguyrofe.co.il/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-24-topic-84-run-51593063612-attempt-1-landscape.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-24-topic-84-run-51593063612-attempt-1-landscape",
+        "sha256": "d1ec8c30a7527f82866737ab021df1be15e37ad0b974b1b0160f52fbdbea3569",
+        "metadata_verified": true
+      }
+    },
+    "pub_10f36faf13d5377bbe5cb8e6c7f0ce5160640db7ed1d3be7c1b415d4ac7ce61d": {
+      "version": 7,
+      "idempotency_key": "pub_10f36faf13d5377bbe5cb8e6c7f0ce5160640db7ed1d3be7c1b415d4ac7ce61d",
+      "approval_id": "apr_1513c7422ad181b11c0560ad8cd0c44db5209947db6d8c461f433d9406ac8934",
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "request_sha256": "6258e8ddf23bb1c4c30666f5ffe0185ff5da16e1f07a3b0f5f4bf031dad02af6",
+      "status": "published",
+      "started_at": "2026-12-24T17:06:04Z",
+      "published_at": "2026-12-24T17:06:20Z",
+      "url": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpaamZHMTB3elo1dEtTbmlKLVpabkJ3",
+      "provider_receipt": {
+        "name": "accounts/110345401117888665629/locations/14140768355740435987/localPosts/4509290661534242789",
+        "state": "LIVE",
+        "createTime": "2026-12-24T17:06:08.039594326Z",
+        "searchUrl": "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDpaamZHMTB3elo1dEtTbmlKLVpabkJ3",
+        "account": "accounts/110345401117888665629",
+        "location": "accounts/110345401117888665629/locations/14140768355740435987"
+      }
     }
   }
 }
