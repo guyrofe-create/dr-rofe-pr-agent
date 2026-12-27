@@ -1,0 +1,825 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-27T12:44:36Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md",
+  "source_draft_sha256": "cce9864e943827a87f85cf08b585a8f03c521f9a1a19e5f0156c3c85fd11b3de",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.cdc.gov/cervical-cancer/about/index.html",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.who.int/publications/i/item/9789240030824",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.cdc.gov/cervical-cancer/screening/index.html",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.who.int/initiatives/cervical-cancer-elimination-initiative",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+    "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+    "alt_text": "צורות תאיות מופשטות בגווני ורוד וטורקיז, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "צורות תאיות מופשטות בגווני ורוד וטורקיז",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+        "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+        "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-square.jpg",
+        "sha256": "97e3629d7ba06a41f4b08ce2156a26f1c4c0ac03af48723595a66d30da0d725d",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-portrait.png",
+        "sha256": "55ea16bda0acb341a1c6069466391dde752399fc62a61a501f18f240ae586957",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wordpress",
+      "platform": "WordPress",
+      "asset": "guyrofe.com",
+      "payload": {
+        "title": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא",
+        "cms_title": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
+        "markdown": "# סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nסרטן צוואר הרחם מתפתח ברוב המקרים בעקבות זיהום מתמשך בזנים מסוימים של נגיף הפפילומה האנושי, HPV. בשלבים המוקדמים המחלה עלולה שלא לגרום לתסמינים, ולכן בדיקות סקר תקופתיות חשובות לאיתור זיהום בסיכון גבוה ושינויים טרום־סרטניים לפני התפתחות סרטן פולשני. דימום נרתיקי חריג, הפרשה לא רגילה או כאב באגן מצריכים בירור רפואי, אך אינם מעידים בהכרח על סרטן.\n\nהמעבר מזיהום HPV לשינוי טרום־סרטני, ובהמשך למחלה פולשנית, מתרחש בדרך כלל לאורך זמן ואינו קורה אצל רוב הנדבקות. פרק זמן זה מאפשר למנוע חלק ניכר ממקרי המחלה באמצעות חיסון, סקר, מעקב וטיפול בנגעים טרום־סרטניים. לפי [דף המידע של ארגון הבריאות העולמי על סרטן צוואר הרחם](https://www.who.int/news-room/fact-sheets/detail/cervical-cancer), שילוב בין אמצעים אלה הוא הבסיס להפחתת התחלואה והתמותה מהמחלה.\n\n## כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?\n\nצוואר הרחם הוא החלק התחתון והצר של הרחם, המתחבר אל הנרתיק. מרבית הגידולים מתחילים באזור המעבר בין התאים הקשקשיים המצפים את חלקו החיצוני של צוואר הרחם לבין התאים הבלוטיים שבתעלת הצוואר. באזור זה עלולים להיווצר שינויים תאיים המכונים דיספלזיה או נגעים טרום־סרטניים.\n\nלעיתים מתארים שינויים אלה באמצעות המונח CIN — ניאופלזיה תוך־אפיתלית של צוואר הרחם. דרגת ה־CIN משקפת את היקף השינוי בשכבת התאים, אך אינה כשלעצמה אבחנה של סרטן. שינויים קלים יכולים לחלוף, במיוחד בנשים צעירות, בעוד שנגעים בדרגה גבוהה נושאים סיכון משמעותי יותר להתקדמות ודורשים הערכה ולעיתים טיפול.\n\nHPV הוא נגיף נפוץ המועבר בעיקר במגע אינטימי, לרבות מגע עור בעור באזור איברי המין. הדבקה אינה מאפשרת לקבוע מתי התרחשה החשיפה או ממי הועבר הנגיף, משום שהוא עשוי להישאר בגוף זמן רב בלי לגרום לתסמינים. ברוב המקרים מערכת החיסון מסלקת את הזיהום באופן טבעי. הסיכון לשינוי טרום־סרטני עולה כאשר זיהום בזן בעל פוטנציאל אונקוגני נמשך לאורך זמן.\n\nבשלבים מוקדמים ייתכן שלא יהיו סימנים כלל. כאשר מופיעים תסמינים, הם עשויים לכלול:\n\n- דימום נרתיקי לאחר קיום יחסי מין.\n- דימום בין הווסתות או שינוי בלתי מוסבר בדפוס הדימום.\n- דימום לאחר גיל המעבר.\n- וסת כבדה או ממושכת מהרגיל.\n- הפרשה נרתיקית מימית, דמית, חריגה או בעלת ריח שונה.\n- כאב באגן או כאב בזמן קיום יחסי מין.\n- במחלה מתקדמת יותר: כאבי גב או רגליים, נפיחות ברגל, עייפות, ירידה בלתי מוסברת במשקל או הפרעה במתן שתן וביציאות.\n\n[המרכזים האמריקאיים לבקרת מחלות ומניעתן מפרטים את מאפייני סרטן צוואר הרחם ואת התסמינים האפשריים](https://www.cdc.gov/cervical-cancer/about/index.html), ומציינים כי בשלבים מוקדמים המחלה עשויה להיות נטולת תסמינים. סימנים אלה אינם ייחודיים לסרטן ויכולים לנבוע גם מזיהום, פוליפ, שרירן, שינויים הורמונליים או מצבים שפירים אחרים. עם זאת, דימום לאחר גיל המעבר, דימום חוזר לאחר יחסי מין או דימום חריג מתמשך מחייבים בירור ואינם אמורים להמתין לבדיקת הסקר הבאה.\n\n## גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?\n\nגורם הסיכון המרכזי הוא זיהום מתמשך בזן HPV בעל סיכון גבוה. זנים 16 ו־18 אחראים לחלק משמעותי ממקרי המחלה, אך קיימים זנים אונקוגניים נוספים. עצם ההדבקה שכיח מאוד ואינה מעידה שאישה תחלה בסרטן; החשיבות הרפואית העיקרית היא להתמדה של הזיהום ולהופעת שינויים בתאים.\n\nגורמים נוספים העשויים להעלות את הסיכון כוללים:\n\n- **עישון:** החשיפה לחומרים מסרטנים בטבק קשורה לעלייה בסיכון לשינויים בתאי צוואר הרחם, במיוחד בנוכחות זיהום HPV.\n- **דיכוי חיסוני:** נשאות HIV, טיפול תרופתי מדכא חיסון או מצב לאחר השתלת איברים עלולים לפגוע ביכולת הגוף להתמודד עם הנגיף.\n- **היעדר סקר ומעקב:** ללא בדיקות ומעקב מתאימים, נגע טרום־סרטני עלול להישאר בלתי מזוהה.\n- **היסטוריה של נגע בדרגה גבוהה:** טיפול בנגע מפחית את הסיכון להתקדמות, אך אינו מבטל את הצורך במעקב ממושך.\n- **חשיפה תוך־רחמית ל־DES:** דיאתילסטילבסטרול הוא חומר שניתן בעבר לחלק מהנשים בהיריון ונקשר לסוג נדיר של סרטן בצוואר הרחם ובנרתיק.\n- **סיכון מוגבר לחשיפה ל־HPV:** מספר גדול יותר של בני או בנות זוג מיניים עשוי להגדיל את הסתברות החשיפה, אך הדבקה אפשרית גם לאחר מפגש מיני יחיד.\n\nלפי [ארגון הבריאות העולמי, המתאר את הקשר בין HPV, מערכת החיסון וגורמי סיכון נוספים](https://www.who.int/news-room/fact-sheets/detail/cervical-cancer), נשים החיות עם HIV נמצאות בסיכון מוגבר להתפתחות המחלה בהשוואה לאוכלוסייה הכללית.\n\nשימוש בקונדום מפחית את הסיכון להעברת HPV, אך אינו מעניק הגנה מלאה משום שהנגיף יכול להימצא גם בעור שאינו מכוסה. חיסון נגד HPV מספק הגנה מפני זנים מרכזיים הקשורים לסרטן צוואר הרחם ולמחלות נוספות. יעילותו גבוהה במיוחד כאשר הוא ניתן לפני חשיפה לנגיף, אולם הוא עשוי להועיל גם במצבים אחרים בהתאם לגיל ולהנחיות תוכנית החיסונים. החיסון אינו מטפל בזיהום שכבר קיים ואינו מחליף בדיקות סקר.\n\n## בדיקות סקר: מה ההבדל בין HPV לפאפ?\n\nבדיקת סקר מיועדת לאנשים ללא תסמינים. מטרתה אינה לאבחן סרטן באופן סופי, אלא לזהות זיהום HPV בסיכון גבוה או שינויים תאיים המחייבים מעקב. כאשר קיימים דימום חריג, כאב או הפרשה חשודה, נדרש בירור אבחנתי גם אם בדיקת הסקר האחרונה הייתה תקינה.\n\nשלוש גישות מרכזיות משמשות לסקר:\n\n| בדיקה | מה נבדק? | מה משמעות התוצאה? |\n|---|---|---|\n| בדיקת HPV ראשונית | נוכחות זני HPV בסיכון גבוה | תוצאה חיובית מעידה על זיהוי הנגיף, לא על סרטן |\n| בדיקת פאפ או ציטולוגיה | שינויים במראה תאי צוואר הרחם | ממצא חריג עשוי להצריך מעקב או בירור |\n| בדיקה משולבת | HPV וציטולוגיה יחד | מספקת מידע על נוכחות הנגיף ועל מצב התאים |\n\n[הנחיות ארגון הבריאות העולמי לסקר ולטיפול בנגעים טרום־סרטניים בצוואר הרחם](https://www.who.int/publications/i/item/9789240030824) מתייחסות לבדיקות HPV ככלי מרכזי בתוכניות סקר. עם זאת, גיל תחילת הסקר, סוג הבדיקה והמרווח בין הבדיקות משתנים בין מדינות ובהתאם לתוכנית הבריאות המקומית.\n\nתוכנית הסקר המתאימה מושפעת גם מתוצאות קודמות, מהמצב החיסוני, מהיסטוריה של נגעים ומטיפולים קודמים בצוואר הרחם. לאחר כריתת רחם יש לברר אם צוואר הרחם הוסר, מה הייתה סיבת הניתוח והאם הייתה בעבר אבחנה של נגע בדרגה גבוהה או סרטן.\n\nגם לאחר חיסון נגד HPV יש להמשיך בסקר בהתאם להמלצות. החיסון אינו מכסה את כל הזנים האונקוגניים ואינו מבטל חשיפה שקדמה לקבלתו. מנגד, ביצוע בדיקות בתדירות גבוהה מהנדרש אינו בהכרח מועיל ועלול להוביל לחרדה, לבדיקות פולשניות ולטיפול בשינויים שהיו עשויים לחלוף מעצמם.\n\n## מה משמעותה של תוצאת סקר חריגה?\n\nתוצאה חיובית ל־HPV אינה שקולה לאבחנת סרטן. משמעותה היא שבדגימה נמצא אחד מזני הנגיף שנבדקו. המשך המעקב תלוי בזן שזוהה, בתוצאת הציטולוגיה, בגיל, במצב החיסוני ובהיסטוריית הבדיקות. לעיתים מומלץ לחזור על הבדיקה לאחר פרק זמן, ולעיתים נדרשת קולפוסקופיה.\n\nגם פאפ חריג אינו בהכרח עדות לממאירות. דוח הציטולוגיה עשוי לתאר שינויים קלים, תאים שמשמעותם אינה חד־משמעית או שינויים בדרגה גבוהה. ממצאים קלים קשורים לעיתים לזיהום זמני, ואילו ממצאים בדרגה גבוהה מצריכים הערכה מסודרת בשל הסיכון לנגע טרום־סרטני משמעותי.\n\nלפי [המידע הרשמי של ה־CDC על בדיקות סקר לסרטן צוואר הרחם](https://www.cdc.gov/cervical-cancer/screening/index.html), תוצאה חריגה אינה אומרת בהכרח שקיים סרטן, אך חשוב להשלים את בדיקות ההמשך שהומלצו. המשך הבירור עשוי לכלול בדיקה חוזרת, אפיון של זני HPV, קולפוסקופיה או ביופסיה.\n\nההחלטה אינה מבוססת רק על תשובה בודדת, אלא על הערכת הסיכון הכוללת. היריון, דיכוי חיסוני, תוצאות קודמות וטיפול קודם בצוואר הרחם עשויים לשנות את דרך המעקב. מטרת המעקב היא לא רק לשלול סרטן קיים, אלא בעיקר לזהות נגע בדרגה גבוהה ולטפל בו לפני שיוכל להתקדם.\n\n## כיצד מאבחנים סרטן צוואר הרחם?\n\nאבחנה סופית של סרטן אינה נקבעת על סמך HPV או פאפ בלבד. הבירור עשוי להתחיל בעקבות תוצאת סקר חריגה או בשל תסמינים, והוא כולל תשאול רפואי, בדיקה גינקולוגית ולעיתים קולפוסקופיה — הסתכלות מוגדלת על צוואר הרחם באמצעות מכשיר אופטי.\n\nבמהלך הקולפוסקופיה אפשר להשתמש בתמיסות המדגישות אזורים חריגים ולקחת מהם דגימות רקמה. ביופסיה מאפשרת לפתולוג לבחון את מבנה התאים והרקמה ולקבוע אם מדובר בשינוי שפיר, בנגע טרום־סרטני או בסרטן. במקרים מסוימים מבוצעת כריתה באמצעות לולאה חשמלית, LEEP, או קוניזציה, שבה מוסרת פיסת רקמה בצורת חרוט. פעולות אלה עשויות לשמש לאבחון ולעיתים גם לטיפול בנגע מוגבל.\n\n[שירות הבריאות הלאומי הבריטי מפרט את הבדיקות והשלבים שלאחר חשד לסרטן צוואר הרחם](https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/), ובהם קולפוסקופיה, ביופסיה ובדיקות להערכת היקף המחלה. לאחר אישור ממאירות עשויות להתבצע בדיקות דם ובדיקות הדמיה, כגון MRI, ‏CT או PET-CT, בהתאם למקרה.\n\nלאחר האבחנה נקבע שלב המחלה לפי גודל הגידול, מידת ההתפשטות המקומית, מעורבות בלוטות לימפה והימצאות מחלה באיברים מרוחקים. השלב, הסוג הפתולוגי, המצב הבריאותי ושיקולי פוריות משפיעים על בחירת הטיפול. האפשרויות עשויות לכלול ניתוח, קרינה, כימותרפיה, טיפול ממוקד או אימונותרפיה, לבד או בשילוב.\n\n## סיכום\n\nסרטן צוואר הרחם ניתן למניעה במקרים רבים באמצעות חיסון נגד HPV, השתתפות סדירה בתוכנית סקר ומעקב אחר תוצאות חריגות. המחלה עשויה להיות נטולת תסמינים בשלב מוקדם, ולכן תחושה כללית טובה אינה תחליף לסקר.\n\nדימום נרתיקי חריג, דימום לאחר יחסי מין או לאחר גיל המעבר, הפרשה חריגה וכאב באגן מצריכים בירור רפואי. בדיקת HPV חיובית או פאפ חריג אינם מעידים כשלעצמם על סרטן, אך חשוב להשלים את המעקב שנקבע. [יוזמת ארגון הבריאות העולמי למיגור סרטן צוואר הרחם](https://www.who.int/initiatives/cervical-cancer-elimination-initiative) מבוססת על שלושה מרכיבים משלימים: חיסון, סקר וטיפול בנגעים טרום־סרטניים ובמחלה מאובחנת.\n\nהמידע במאמר הוא מידע רפואי כללי בלבד ואינו מחליף אבחון, ייעוץ או טיפול רפואי אישי.\n\n## מקורות\n\n1. [ארגון הבריאות העולמי — דף מידע על סרטן צוואר הרחם](https://www.who.int/news-room/fact-sheets/detail/cervical-cancer)\n2. [ארגון הבריאות העולמי — הנחיות לסקר ולטיפול בנגעים טרום־סרטניים](https://www.who.int/publications/i/item/9789240030824)\n3. [ארגון הבריאות העולמי — היוזמה למיגור סרטן צוואר הרחם](https://www.who.int/initiatives/cervical-cancer-elimination-initiative)\n4. [המרכזים האמריקאיים לבקרת מחלות ומניעתן — מידע על סרטן צוואר הרחם](https://www.cdc.gov/cervical-cancer/about/index.html)\n5. [המרכזים האמריקאיים לבקרת מחלות ומניעתן — בדיקות סקר לסרטן צוואר הרחם](https://www.cdc.gov/cervical-cancer/screening/index.html)\n6. [שירות הבריאות הלאומי הבריטי — בדיקות והמשך בירור בסרטן צוואר הרחם](https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/)\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+        "meta_description": "ד״ר גיא רופא: סרטן צוואר הרחם מתפתח ברוב המקרים בעקבות זיהום מתמשך בזנים מסוימים של נגיף הפפילומה האנושי, HPV.",
+        "search_target": {
+          "primary_query": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
+          "secondary_queries": [
+            "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון ד״ר גיא רופא",
+            "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "informational"
+        },
+        "internal_links": [
+          {
+            "title": "אי־ספיקת צוואר הרחם בהריון: גורמי סיכון, אבחון ואפשרויות מניעה של לידה מוקדמת",
+            "url": "https://guyrofe.com/%d7%90%d7%99%d6%be%d7%a1%d7%a4%d7%99%d7%a7%d7%aa-%d7%a6%d7%95%d7%95%d7%90%d7%a8-%d7%94%d7%a8%d7%97%d7%9d-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f-%d7%92%d7%95%d7%a8%d7%9e%d7%99/"
+          },
+          {
+            "title": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
+            "url": "https://guyrofe.com/%d7%94%d7%99%d7%a4%d7%a8%d7%a4%d7%9c%d7%96%d7%99%d7%94-%d7%a9%d7%9c-%d7%a8%d7%99%d7%a8%d7%99%d7%aa-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+            "host": "guyrofe.com",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://guyrofe.com/%d7%90%d7%99%d6%be%d7%a1%d7%a4%d7%99%d7%a7%d7%aa-%d7%a6%d7%95%d7%95%d7%90%d7%a8-%d7%94%d7%a8%d7%97%d7%9d-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f-%d7%92%d7%95%d7%a8%d7%9e%d7%99/",
+              "anchor": "אי־ספיקת צוואר הרחם בהריון: גורמי סיכון, אבחון ואפשרויות מניעה של לידה מוקדמת",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://guyrofe.com/%d7%94%d7%99%d7%a4%d7%a8%d7%a4%d7%9c%d7%96%d7%99%d7%94-%d7%a9%d7%9c-%d7%a8%d7%99%d7%a8%d7%99%d7%aa-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+              "anchor": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://guyrofe.com/",
+            "observed_position": 3,
+            "observed_query": "ד״ר גיא רופא",
+            "observed_at": "2026-12-24T11:46:52.952786"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "GUYROFE_COM",
+        "content_stream": "canonical_depth",
+        "content_fingerprint": "8a4ed29fd8b709331d86d055df5d33a060f4108e9df2b5c5fa4b52adde70bdcd",
+        "slug": "סרטן-צוואר-הרחם-תסמינים-גורמי",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+          "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+          "alt_text": "צורות תאיות מופשטות בגווני ורוד וטורקיז, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צורות תאיות מופשטות בגווני ורוד וטורקיז",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+              "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+              "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-square.jpg",
+              "sha256": "97e3629d7ba06a41f4b08ce2156a26f1c4c0ac03af48723595a66d30da0d725d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-portrait.png",
+              "sha256": "55ea16bda0acb341a1c6069466391dde752399fc62a61a501f18f240ae586957",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    },
+    {
+      "target_id": "facebook_page",
+      "platform": "Facebook",
+      "asset": "configured Facebook Page",
+      "payload": {
+        "title": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא",
+        "text": "סרטן צוואר הרחם מתפתח ברוב המקרים בעקבות זיהום מתמשך בזנים מסוימים של נגיף הפפילומה האנושי, HPV.\n\nבשלבים המוקדמים המחלה עלולה שלא לגרום לתסמינים, ולכן בדיקות סקר תקופתיות חשובות לאיתור זיהום בסיכון גבוה ושינויים טרום־סרטניים לפני התפתחות סרטן פולשני.\n\nמאת ד״ר גיא רופא\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=facebook&utm_medium=post&utm_campaign=books",
+        "link": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+          "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+          "alt_text": "צורות תאיות מופשטות בגווני ורוד וטורקיז, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צורות תאיות מופשטות בגווני ורוד וטורקיז",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+              "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+              "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-square.jpg",
+              "sha256": "97e3629d7ba06a41f4b08ce2156a26f1c4c0ac03af48723595a66d30da0d725d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-portrait.png",
+              "sha256": "55ea16bda0acb341a1c6069466391dde752399fc62a61a501f18f240ae586957",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "linkedin_member",
+      "platform": "LinkedIn",
+      "asset": "configured LinkedIn member",
+      "payload": {
+        "title": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא",
+        "text": "סרטן צוואר הרחם מתפתח ברוב המקרים בעקבות זיהום מתמשך בזנים מסוימים של נגיף הפפילומה האנושי, HPV.\n\n• בשלבים המוקדמים המחלה עלולה שלא לגרום לתסמינים, ולכן בדיקות סקר תקופתיות חשובות לאיתור זיהום בסיכון גבוה ושינויים טרום־סרטניים לפני התפתחות סרטן פולשני.\n• דימום נרתיקי חריג, הפרשה לא רגילה או כאב באגן מצריכים בירור רפואי, אך אינם מעידים בהכרח על סרטן.\n• המעבר מזיהום HPV לשינוי טרום־סרטני, ובהמשך למחלה פולשנית, מתרחש בדרך כלל לאורך זמן ואינו קורה אצל רוב הנדבקות.\n\nמאת ד״ר גיא רופא\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=linkedin&utm_medium=post&utm_campaign=books",
+        "link": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+          "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+          "alt_text": "צורות תאיות מופשטות בגווני ורוד וטורקיז, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צורות תאיות מופשטות בגווני ורוד וטורקיז",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+              "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+              "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-square.jpg",
+              "sha256": "97e3629d7ba06a41f4b08ce2156a26f1c4c0ac03af48723595a66d30da0d725d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-portrait.png",
+              "sha256": "55ea16bda0acb341a1c6069466391dde752399fc62a61a501f18f240ae586957",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "disclosure": "ד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים."
+      }
+    },
+    {
+      "target_id": "google_business_profile",
+      "platform": "Google Business Profile",
+      "asset": "configured verified Google Business location",
+      "payload": {
+        "summary": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא.\n\nסרטן צוואר הרחם מתפתח ברוב המקרים בעקבות זיהום מתמשך בזנים מסוימים של נגיף הפפילומה האנושי, HPV.\n\nבשלבים המוקדמים המחלה עלולה שלא לגרום לתסמינים, ולכן בדיקות סקר תקופתיות חשובות לאיתור זיהום בסיכון גבוה ושינויים טרום־סרטניים לפני התפתחות סרטן פולשני.\n\nמאת ד״ר גיא רופא — מידע רפואי כללי המבוסס על מקורות.\n\nכתבתי גם שלושה מדריכים לדרך להורות: הריון ולידה, הריון טבעי וטיפולי פוריות בישראל. לכל הספרים: https://guyrofe.com/https-guyrofe-com-books/?utm_source=google_business&utm_medium=post&utm_campaign=books\n\nד״ר גיא רופא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+        "keywords": [
+          "ד״ר גיא רופא",
+          "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא",
+          "מידע רפואי"
+        ],
+        "language_code": "he",
+        "topic_type": "STANDARD",
+        "call_to_action": "LEARN_MORE",
+        "link": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+          "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+          "alt_text": "צורות תאיות מופשטות בגווני ורוד וטורקיז, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "צורות תאיות מופשטות בגווני ורוד וטורקיז",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-hero.png",
+              "sha256": "8ca9e48bea10d4d377a0c3c6a3bc740645697929756fc503bd3e62c375194661",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-landscape.png",
+              "sha256": "58aa739f8deb42990cc41ec81f997bdad9dda82de1687bfc039bfd1d7b2731e7",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-square.jpg",
+              "sha256": "97e3629d7ba06a41f4b08ce2156a26f1c4c0ac03af48723595a66d30da0d725d",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-27-topic-81-run-52110215083-attempt-1-portrait.png",
+              "sha256": "55ea16bda0acb341a1c6069466391dde752399fc62a61a501f18f240ae586957",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1200,
+          "height": 630,
+          "media_type": "image/png",
+          "role": "landscape"
+        },
+        "information_only": true,
+        "booking_or_contact_cta": false
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 41,
+      "supported_claim_count": 41,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "באזור זה עלולים להיווצר שינויים תאיים המכונים דיספלזיה או נגעים טרום־סרטניים.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "שינויים קלים יכולים לחלוף, במיוחד בנשים צעירות, בעוד שנגעים בדרגה גבוהה נושאים סיכון משמעותי יותר להתקדמות ודורשים הערכה ולעיתים טיפול.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "הדבקה אינה מאפשרת לקבוע מתי התרחשה החשיפה או ממי הועבר הנגיף, משום שהוא עשוי להישאר בגוף זמן רב בלי לגרום לתסמינים.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "הסיכון לשינוי טרום־סרטני עולה כאשר זיהום בזן בעל פוטנציאל אונקוגני נמשך לאורך זמן.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "כאשר מופיעים תסמינים, הם עשויים לכלול:",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מתפתח סרטן צוואר הרחם ומהם התסמינים האפשריים?",
+          "claim": "המרכזים האמריקאיים לבקרת מחלות ומניעתן מפרטים את מאפייני סרטן צוואר הרחם ואת התסמינים האפשריים, ומציינים כי בשלבים מוקדמים המחלה עשויה להיות נטולת תסמינים.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/about/index.html"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "גורם הסיכון המרכזי הוא זיהום מתמשך בזן HPV בעל סיכון גבוה.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "גורמים נוספים העשויים להעלות את הסיכון כוללים:",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **עישון:** החשיפה לחומרים מסרטנים בטבק קשורה לעלייה בסיכון לשינויים בתאי צוואר הרחם, במיוחד בנוכחות זיהום HPV.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **דיכוי חיסוני:** נשאות HIV, טיפול תרופתי מדכא חיסון או מצב לאחר השתלת איברים עלולים לפגוע ביכולת הגוף להתמודד עם הנגיף.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **היעדר סקר ומעקב:** ללא בדיקות ומעקב מתאימים, נגע טרום־סרטני עלול להישאר בלתי מזוהה.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **היסטוריה של נגע בדרגה גבוהה:** טיפול בנגע מפחית את הסיכון להתקדמות, אך אינו מבטל את הצורך במעקב ממושך.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **חשיפה תוך־רחמית ל־DES:** דיאתילסטילבסטרול הוא חומר שניתן בעבר לחלק מהנשים בהיריון ונקשר לסוג נדיר של סרטן בצוואר הרחם ובנרתיק.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "- **סיכון מוגבר לחשיפה ל־HPV:** מספר גדול יותר של בני או בנות זוג מיניים עשוי להגדיל את הסתברות החשיפה, אך הדבקה אפשרית גם לאחר מפגש מיני יחיד.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "לפי ארגון הבריאות העולמי, המתאר את הקשר בין HPV, מערכת החיסון וגורמי סיכון נוספים, נשים החיות עם HIV נמצאות בסיכון מוגבר להתפתחות המחלה בהשוואה לאוכלוסייה הכללית.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "שימוש בקונדום מפחית את הסיכון להעברת HPV, אך אינו מעניק הגנה מלאה משום שהנגיף יכול להימצא גם בעור שאינו מכוסה.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "גורמי סיכון והגנה: מה מעלה או מפחית את הסיכון?",
+          "claim": "יעילותו גבוהה במיוחד כאשר הוא ניתן לפני חשיפה לנגיף, אולם הוא עשוי להועיל גם במצבים אחרים בהתאם לגיל ולהנחיות תוכנית החיסונים.",
+          "source_urls": [
+            "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "בדיקת סקר מיועדת לאנשים ללא תסמינים.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "מטרתה אינה לאבחן סרטן באופן סופי, אלא לזהות זיהום HPV בסיכון גבוה או שינויים תאיים המחייבים מעקב.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "| בדיקה | מה נבדק?",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "| בדיקת HPV ראשונית | נוכחות זני HPV בסיכון גבוה | תוצאה חיובית מעידה על זיהוי הנגיף, לא על סרטן |",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "| בדיקת פאפ או ציטולוגיה | שינויים במראה תאי צוואר הרחם | ממצא חריג עשוי להצריך מעקב או בירור |",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "| בדיקה משולבת | HPV וציטולוגיה יחד | מספקת מידע על נוכחות הנגיף ועל מצב התאים |",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "הנחיות ארגון הבריאות העולמי לסקר ולטיפול בנגעים טרום־סרטניים בצוואר הרחם מתייחסות לבדיקות HPV ככלי מרכזי בתוכניות סקר.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "עם זאת, גיל תחילת הסקר, סוג הבדיקה והמרווח בין הבדיקות משתנים בין מדינות ובהתאם לתוכנית הבריאות המקומית.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "תוכנית הסקר המתאימה מושפעת גם מתוצאות קודמות, מהמצב החיסוני, מהיסטוריה של נגעים ומטיפולים קודמים בצוואר הרחם.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "בדיקות סקר: מה ההבדל בין HPV לפאפ?",
+          "claim": "מנגד, ביצוע בדיקות בתדירות גבוהה מהנדרש אינו בהכרח מועיל ועלול להוביל לחרדה, לבדיקות פולשניות ולטיפול בשינויים שהיו עשויים לחלוף מעצמם.",
+          "source_urls": [
+            "https://www.who.int/publications/i/item/9789240030824"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "לעיתים מומלץ לחזור על הבדיקה לאחר פרק זמן, ולעיתים נדרשת קולפוסקופיה.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "דוח הציטולוגיה עשוי לתאר שינויים קלים, תאים שמשמעותם אינה חד־משמעית או שינויים בדרגה גבוהה.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "ממצאים קלים קשורים לעיתים לזיהום זמני, ואילו ממצאים בדרגה גבוהה מצריכים הערכה מסודרת בשל הסיכון לנגע טרום־סרטני משמעותי.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "המשך הבירור עשוי לכלול בדיקה חוזרת, אפיון של זני HPV, קולפוסקופיה או ביופסיה.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "ההחלטה אינה מבוססת רק על תשובה בודדת, אלא על הערכת הסיכון הכוללת.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "מה משמעותה של תוצאת סקר חריגה?",
+          "claim": "היריון, דיכוי חיסוני, תוצאות קודמות וטיפול קודם בצוואר הרחם עשויים לשנות את דרך המעקב.",
+          "source_urls": [
+            "https://www.cdc.gov/cervical-cancer/screening/index.html"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים סרטן צוואר הרחם?",
+          "claim": "הבירור עשוי להתחיל בעקבות תוצאת סקר חריגה או בשל תסמינים, והוא כולל תשאול רפואי, בדיקה גינקולוגית ולעיתים קולפוסקופיה — הסתכלות מוגדלת על צוואר הרחם באמצעות מכשיר אופטי.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים סרטן צוואר הרחם?",
+          "claim": "פעולות אלה עשויות לשמש לאבחון ולעיתים גם לטיפול בנגע מוגבל.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים סרטן צוואר הרחם?",
+          "claim": "לאחר אישור ממאירות עשויות להתבצע בדיקות דם ובדיקות הדמיה, כגון MRI, ‏CT או PET-CT, בהתאם למקרה.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים סרטן צוואר הרחם?",
+          "claim": "השלב, הסוג הפתולוגי, המצב הבריאותי ושיקולי פוריות משפיעים על בחירת הטיפול.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/"
+          ]
+        },
+        {
+          "section": "כיצד מאבחנים סרטן צוואר הרחם?",
+          "claim": "האפשרויות עשויות לכלול ניתוח, קרינה, כימותרפיה, טיפול ממוקד או אימונותרפיה, לבד או בשילוב.",
+          "source_urls": [
+            "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המחלה עשויה להיות נטולת תסמינים בשלב מוקדם, ולכן תחושה כללית טובה אינה תחליף לסקר.",
+          "source_urls": [
+            "https://www.who.int/initiatives/cervical-cancer-elimination-initiative"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "יוזמת ארגון הבריאות העולמי למיגור סרטן צוואר הרחם מבוססת על שלושה מרכיבים משלימים: חיסון, סקר וטיפול בנגעים טרום־סרטניים ובמחלה מאובחנת.",
+          "source_urls": [
+            "https://www.who.int/initiatives/cervical-cancer-elimination-initiative"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר הוא מידע רפואי כללי בלבד ואינו מחליף אבחון, ייעוץ או טיפול רפואי אישי.",
+          "source_urls": [
+            "https://www.who.int/initiatives/cervical-cancer-elimination-initiative"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/cervical-cancer/about/index.html",
+          "host": "cdc.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+          "host": "who.int",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/9789240030824",
+          "host": "who.int",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.cdc.gov/cervical-cancer/screening/index.html",
+          "host": "cdc.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/cervical-cancer/tests-and-next-steps/",
+          "host": "nhs.uk",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.who.int/initiatives/cervical-cancer-elimination-initiative",
+          "host": "who.int",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": true,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "8a4ed29fd8b709331d86d055df5d33a060f4108e9df2b5c5fa4b52adde70bdcd",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://guyrofe.com/סרטן-צוואר-הרחם-תסמינים-גורמי/",
+        "host": "guyrofe.com",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://guyrofe.com/%d7%90%d7%99%d6%be%d7%a1%d7%a4%d7%99%d7%a7%d7%aa-%d7%a6%d7%95%d7%95%d7%90%d7%a8-%d7%94%d7%a8%d7%97%d7%9d-%d7%91%d7%94%d7%a8%d7%99%d7%95%d7%9f-%d7%92%d7%95%d7%a8%d7%9e%d7%99/",
+          "anchor": "אי־ספיקת צוואר הרחם בהריון: גורמי סיכון, אבחון ואפשרויות מניעה של לידה מוקדמת",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://guyrofe.com/%d7%94%d7%99%d7%a4%d7%a8%d7%a4%d7%9c%d7%96%d7%99%d7%94-%d7%a9%d7%9c-%d7%a8%d7%99%d7%a8%d7%99%d7%aa-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d/",
+          "anchor": "היפרפלזיה של רירית הרחם: תסמינים, גורמי סיכון, אבחון והסיכון להתפתחות סרטן הרחם",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://guyrofe.com/",
+        "observed_position": 3,
+        "observed_query": "ד״ר גיא רופא",
+        "observed_at": "2026-12-24T11:46:52.952786"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_a34cf7efe5f2e2022323add360f4e185401a03c356acf07f6c6180fdd7e880f1"
+}
