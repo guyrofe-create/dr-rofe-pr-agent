@@ -4693,7 +4693,7 @@
       "topic": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
       "normalized_topic": "סרטן צוואר הרחם תסמינים גורמי סיכון בדיקות סקר ואבחון",
       "first_seen_at": "2026-12-27T12:43:04.621121+00:00",
-      "last_seen_at": "2026-12-27T12:43:04.621121+00:00",
+      "last_seen_at": "2026-12-27T12:44:36Z",
       "titles": [
         "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא"
       ],
@@ -4713,6 +4713,21 @@
           "source": "autonomous_content",
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-27T12:43:04.621121+00:00",
+          "source": "draft",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md"
+        },
+        {
+          "status": "awaiting_explicit_approval",
+          "occurred_at": "2026-12-27T12:44:36Z",
+          "source": "approval_bundle",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md",
+          "approval_id": "apr_a34cf7efe5f2e2022323add360f4e185401a03c356acf07f6c6180fdd7e880f1"
         }
       ]
     }
