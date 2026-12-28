@@ -4693,7 +4693,7 @@
       "topic": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
       "normalized_topic": "סרטן צוואר הרחם תסמינים גורמי סיכון בדיקות סקר ואבחון",
       "first_seen_at": "2026-12-27T12:43:04.621121+00:00",
-      "last_seen_at": "2026-12-27T12:44:36Z",
+      "last_seen_at": "2026-12-28T00:16:33.761626+00:00",
       "titles": [
         "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא"
       ],
@@ -4728,6 +4728,21 @@
           "stream": "canonical_depth",
           "draft_path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md",
           "approval_id": "apr_a34cf7efe5f2e2022323add360f4e185401a03c356acf07f6c6180fdd7e880f1"
+        },
+        {
+          "status": "published",
+          "occurred_at": "2026-12-28T00:16:33.761626+00:00",
+          "source": "campaign",
+          "stream": "canonical_depth",
+          "draft_path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md",
+          "approval_id": "apr_a34cf7efe5f2e2022323add360f4e185401a03c356acf07f6c6180fdd7e880f1",
+          "campaign_status": "completed",
+          "urls": [
+            "https://guyrofe.com/%d7%a1%d7%a8%d7%98%d7%9f-%d7%a6%d7%95%d7%95%d7%90%d7%a8-%d7%94%d7%a8%d7%97%d7%9d-%d7%aa%d7%a1%d7%9e%d7%99%d7%a0%d7%99%d7%9d-%d7%92%d7%95%d7%a8%d7%9e%d7%99/",
+            "https://local.google.com/place?id=4129870220117849507&use=posts&lpsid=CAIQACoeChxtc3BfaDplT1JuRlFNZWlRcXdTaUlCdnYzdXhn",
+            "https://www.facebook.com/122222380958942441",
+            "https://www.linkedin.com/feed/update/urn:li:share:7543107554877440000/"
+          ]
         }
       ]
     }
