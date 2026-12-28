@@ -1,7 +1,7 @@
 {
   "version": 2,
   "provider_status": "active_public_brand_serp_discovery",
-  "checked_at": "2026-12-24T11:47:17.940934",
+  "checked_at": "2026-12-28T13:31:00.501392",
   "previous": [],
   "current": [],
   "mentions": [
@@ -11,7 +11,7 @@
       "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:02.246663",
+      "discovered_at": "2026-12-28T13:30:53.032758",
       "owned_links_found": []
     },
     {
@@ -20,7 +20,7 @@
       "source_host": "facebook.com",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:02.587165",
+      "discovered_at": "2026-12-28T13:30:53.454650",
       "owned_links_found": []
     },
     {
@@ -29,16 +29,7 @@
       "source_host": "gov.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:02.946610",
-      "owned_links_found": []
-    },
-    {
-      "title": "ד\"ר גיא רופא",
-      "source_url": "https://www.bgu.ac.il/people/roufe/",
-      "source_host": "bgu.ac.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:03.385815",
+      "discovered_at": "2026-12-28T13:30:53.973214",
       "owned_links_found": []
     },
     {
@@ -47,15 +38,15 @@
       "source_host": "guyrofe.com",
       "registered_asset": true,
       "independent_source": false,
-      "discovered_at": "2026-12-24T11:47:03.694120"
+      "discovered_at": "2026-12-28T13:30:54.737350"
     },
     {
-      "title": "גיא רופא, רופא נשים, נחקר בביצוע עבירות מין כלפי מטופלות שלו ...",
-      "source_url": "https://www.facebook.com/praklitut.gov.il/posts/%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A0%D7%A9%D7%99%D7%9D-%D7%A0%D7%97%D7%A7%D7%A8-%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9F-%D7%9B%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%95%D7%A4%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C%D7%95-%D7%95%D7%91%D7%94%D7%9E%D7%A9%D7%9A-%D7%A0%D7%90%D7%A9%D7%9D-%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%90/1151999710437194/",
-      "source_host": "facebook.com",
+      "title": "ד\"ר גיא רופא",
+      "source_url": "https://www.bgu.ac.il/people/roufe/",
+      "source_host": "bgu.ac.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:03.694137",
+      "discovered_at": "2026-12-28T13:30:54.737367",
       "owned_links_found": []
     },
     {
@@ -64,7 +55,16 @@
       "source_host": "ynet.co.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:04.200821",
+      "discovered_at": "2026-12-28T13:30:55.111227",
+      "owned_links_found": []
+    },
+    {
+      "title": "גיא רופא, רופא נשים, נחקר בביצוע עבירות מין כלפי מטופלות שלו ...",
+      "source_url": "https://www.facebook.com/praklitut.gov.il/posts/%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%A0%D7%A9%D7%99%D7%9D-%D7%A0%D7%97%D7%A7%D7%A8-%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%9E%D7%99%D7%9F-%D7%9B%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%95%D7%A4%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C%D7%95-%D7%95%D7%91%D7%94%D7%9E%D7%A9%D7%9A-%D7%A0%D7%90%D7%A9%D7%9D-%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA-%D7%90/1151999710437194/",
+      "source_host": "facebook.com",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-28T13:30:56.329392",
       "owned_links_found": []
     },
     {
@@ -73,16 +73,16 @@
       "source_host": "africanstudies.co.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:05.504759",
-      "owned_link_check": "unavailable"
+      "discovered_at": "2026-12-28T13:30:57.176842",
+      "owned_links_found": []
     },
     {
-      "title": "חדשות טובות: רישיונו של הגינקולוג גיא רופא הותלה ל-5 שנים ...",
-      "source_url": "https://www.facebook.com/AssociationRapeCrisisCentersIsrael/posts/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%98%D7%95%D7%91%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9%D7%9C-%D7%94%D7%92%D7%99%D7%A0%D7%A7%D7%95%D7%9C%D7%95%D7%92-%D7%92%D7%99%D7%90-%D7%A8%D7%95%D7%A4%D7%90-%D7%94%D7%95%D7%AA%D7%9C%D7%94-%D7%9C-5-%D7%A9%D7%A0%D7%99%D7%9D-%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA-%D7%9C%D7%9E%D7%A8%D7%95%D7%AA-%D7%A9%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%A0%D7%95-%D7%A9/1267731165521075/",
-      "source_host": "facebook.com",
+      "title": "ההסתבכות החדשה של גיא רופא, הגניקולוג שנאשם בעבירות מין",
+      "source_url": "https://www.kan.org.il/content/kan-news/local/975391/",
+      "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-24T11:47:17.591863",
+      "discovered_at": "2026-12-28T13:31:00.146292",
       "owned_links_found": []
     }
   ],
