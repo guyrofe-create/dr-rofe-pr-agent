@@ -1,0 +1,55 @@
+name: Approved Wix Post Link Removal
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - wix-edit-requests/remove-baby-booom-link-2026-12-28.json
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Exact one-time approval confirmation
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  remove-link:
+    if: >-
+      ${{ github.event_name == 'push' ||
+          inputs.confirm == 'REMOVE-LINK-APPROVED-BY-GUY-2026-12-28' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run focused safeguards
+        run: python -m unittest tests.test_remove_wix_post_link
+
+      - name: Remove the approved link and verify Wix API plus live page
+        run: >-
+          python scripts/remove_wix_post_link.py
+          --confirm "$APPROVED_CONFIRM"
+          --receipt wix-edit-receipts/remove-baby-booom-link-2026-12-28.json
+        env:
+          APPROVED_CONFIRM: ${{ github.event_name == 'push' && 'REMOVE-LINK-APPROVED-BY-GUY-2026-12-28' || inputs.confirm }}
+          WIX_PRIMARY_DRGUYROFE_COM_API: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_API }}
+          WIX_PRIMARY_DRGUYROFE_COM_SITE_ID: ${{ secrets.WIX_PRIMARY_DRGUYROFE_COM_SITE_ID }}
+
+      - name: Upload backup and verification receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: wix-post-link-removal-${{ github.run_id }}
+          path: wix-edit-receipts/
+          retention-days: 90
