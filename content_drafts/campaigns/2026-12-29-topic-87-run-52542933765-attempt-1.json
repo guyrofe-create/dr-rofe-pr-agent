@@ -1,0 +1,107 @@
+{
+  "draft": "content_drafts/2026-12-29-topic-87-run-52542933765-attempt-1.md",
+  "title": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא",
+  "status": "completed",
+  "published_at": "2026-12-29T22:28:20.859317+00:00",
+  "destinations": [
+    {
+      "name": "drguyrofe.com",
+      "status": "published",
+      "target_id": "canonical_wix",
+      "url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+      "detail": "idempotency_key=pub_721279992aec1a5081230e8c2200f56cfa7a22e2df05d736abfec243033cf3c2"
+    },
+    {
+      "name": "Canonical SEO verification",
+      "status": "seo_warning",
+      "url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+      "detail": "failed checks: canonical_person_linked, internal_links_present"
+    },
+    {
+      "name": "Canonical editorial hero",
+      "status": "hosted",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-29-topic-87-run-52542933765-attempt-1-hero.png",
+      "detail": "openai_generated_text_free_visual"
+    },
+    {
+      "name": "guyrofe.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "drguyrofe.co.il",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "guyrofe.wixsite.com",
+      "status": "not_in_approval_bundle",
+      "detail": "לא אושר בחבילה זו; אין שכפול אוטומטי בין נכסים"
+    },
+    {
+      "name": "Facebook",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "LinkedIn",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "X",
+      "status": "disabled",
+      "detail": "מושבת במדיניות המוצר"
+    },
+    {
+      "name": "Tumblr",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Telegram",
+      "status": "deferred",
+      "detail": "לא יופעל ללא קהל או שימוש ייחודי"
+    },
+    {
+      "name": "Blogger",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Pinterest",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Google Business Profile",
+      "status": "not_scheduled"
+    },
+    {
+      "name": "Medium",
+      "status": "paused",
+      "detail": "הפצה משנית הושהתה עד להגדרת קישור קנוני תקין"
+    },
+    {
+      "name": "Quora",
+      "status": "manual_only",
+      "detail": "אין כרגע חיבור פרסום רשמי בטוח"
+    },
+    {
+      "name": "TikTok",
+      "status": "owner_managed",
+      "detail": "ערוץ הפיילוט מנוהל עצמאית; המוצר אינו מפרסם או מכין עבורו עבודת פרסום"
+    }
+  ],
+  "approval_id": "apr_28e1c3b464f486478b9c66f1dd114ee4dfba70b84bd9fd1e4c7c9f1082a15485",
+  "search_target": {
+    "primary_query": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+    "secondary_queries": [
+      "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית ד״ר גיא רופא",
+      "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית גיא רופא"
+    ],
+    "entity_queries": [
+      "ד״ר גיא רופא",
+      "גיא רופא"
+    ],
+    "intent": "informational_question"
+  },
+  "canonical_url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+  "execution_receipt_ledger": "publication_receipts/execution_ledger.json"
+}

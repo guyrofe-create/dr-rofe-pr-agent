@@ -5650,6 +5650,38 @@
         "account": "accounts/110345401117888665629",
         "location": "accounts/110345401117888665629/locations/14140768355740435987"
       }
+    },
+    "pub_7865073545ec998c947cb70ed149e790ed311861abf9486375719cd854d686c4": {
+      "version": 7,
+      "idempotency_key": "pub_7865073545ec998c947cb70ed149e790ed311861abf9486375719cd854d686c4",
+      "approval_id": "apr_28e1c3b464f486478b9c66f1dd114ee4dfba70b84bd9fd1e4c7c9f1082a15485",
+      "target_id": "canonical_wix__media__hero",
+      "platform": "WordPress Media",
+      "asset": "guyrofe.com",
+      "request_sha256": "65a9d38c02e92a9b45dccb6fc0d1e7ba1d61f3c55f5c9495f1b473ae2258a2ba",
+      "status": "published",
+      "started_at": "2026-12-29T22:28:13Z",
+      "published_at": "2026-12-29T22:28:18Z",
+      "url": "https://guyrofe.com/wp-content/uploads/2026/12/guy-rofe-pilot-2026-12-29-topic-87-run-52542933765-attempt-1-hero.png",
+      "provider_receipt": {
+        "slug": "guy-rofe-pilot-2026-12-29-topic-87-run-52542933765-attempt-1-hero",
+        "sha256": "89eccf91dcf500ca8f619d21473313b4bdff49f7a2701a0f2adf290022a39cd2",
+        "metadata_verified": true
+      }
+    },
+    "pub_721279992aec1a5081230e8c2200f56cfa7a22e2df05d736abfec243033cf3c2": {
+      "version": 7,
+      "idempotency_key": "pub_721279992aec1a5081230e8c2200f56cfa7a22e2df05d736abfec243033cf3c2",
+      "approval_id": "apr_28e1c3b464f486478b9c66f1dd114ee4dfba70b84bd9fd1e4c7c9f1082a15485",
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "request_sha256": "c4ea7287d4b4fa550dbe7703432102d18f666ed5d0c438c7913f468ebde58ed6",
+      "status": "published",
+      "started_at": "2026-12-29T22:28:18Z",
+      "published_at": "2026-12-29T22:28:19Z",
+      "url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+      "provider_receipt": null
     }
   }
 }
