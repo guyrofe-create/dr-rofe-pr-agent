@@ -4745,6 +4745,34 @@
           ]
         }
       ]
+    },
+    {
+      "topic_id": "topic_10acb3a07e79d3754bff5404",
+      "topic": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+      "normalized_topic": "תוצאים חלופיים במחקרים רפואיים מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+      "first_seen_at": "2026-12-29T14:37:15.343601+00:00",
+      "last_seen_at": "2026-12-29T14:37:15.343601+00:00",
+      "titles": [
+        "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא"
+      ],
+      "streams": [
+        "evergreen_knowledge"
+      ],
+      "events": [
+        {
+          "status": "generation_started",
+          "occurred_at": "2026-12-29T14:37:15.343601+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge"
+        },
+        {
+          "status": "draft_ready",
+          "occurred_at": "2026-12-29T14:37:15.343601+00:00",
+          "source": "autonomous_content",
+          "stream": "evergreen_knowledge",
+          "draft_path": "content_drafts/2026-12-29-topic-87-run-52542933765-attempt-1.md"
+        }
+      ]
     }
   ]
 }

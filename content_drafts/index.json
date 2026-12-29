@@ -1,6 +1,19 @@
 {
   "drafts": [
     {
+      "path": "content_drafts/2026-12-29-topic-87-run-52542933765-attempt-1.md",
+      "title": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא",
+      "topic": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+      "excerpt": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) לא כל שיפור בבדיקת דם, בהדמיה או במדד פיזיולוגי מתורגם לכך שאנשים חיים יותר, מרגישים טוב",
+      "generated_at": "2026-12-29T14:37:15.343601+00:00",
+      "content_stream": "evergreen_knowledge",
+      "destination_site_key": "DRGUYROFE_COM",
+      "scheduled_channels": [],
+      "cadence_week": "week-of-2026-12-27",
+      "cadence_local_date": "2026-12-29",
+      "public_execution_allowed": false
+    },
+    {
       "path": "content_drafts/2026-12-27-topic-81-run-52110215083-attempt-1.md",
       "title": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון | ד״ר גיא רופא",
       "topic": "סרטן צוואר הרחם: תסמינים, גורמי סיכון, בדיקות סקר ואבחון",
@@ -482,19 +495,6 @@
       "public_execution_allowed": false,
       "topic_seed_source": "https://www.mayoclinic.org/diseases-conditions",
       "topic_seed_usage": "discovery_only"
-    },
-    {
-      "path": "content_drafts/2026-11-03-topic-83-run-41646485391-attempt-1.md",
-      "title": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות | ד״ר גיא רופא",
-      "topic": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
-      "excerpt": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות | ד״ר גיא רופא מאת [ד״ר גיא רופא](https://guyrofe.com/profile/) מבוא: קשר סטטיסטי אינו מוכיח שגורם אחד יצר את האחר התשובה הקצרה היא שלא כל קשר שנמצא במחקר ר",
-      "generated_at": "2026-11-03T13:41:08.363900+00:00",
-      "content_stream": "evergreen_knowledge",
-      "destination_site_key": "DRGUYROFE_COM",
-      "scheduled_channels": [],
-      "cadence_week": "week-of-2026-11-01",
-      "cadence_local_date": "2026-11-03",
-      "public_execution_allowed": false
     }
   ]
 }

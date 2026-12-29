@@ -2,6 +2,23 @@
   "version": 1,
   "generated": [
     {
+      "stream": "evergreen_knowledge",
+      "site_key": "DRGUYROFE_COM",
+      "channels": [],
+      "week": "week-of-2026-12-27",
+      "local_date": "2026-12-29",
+      "weekday": "tuesday",
+      "topic_source": "approved_stream_policy",
+      "is_backfill": false,
+      "recovery_run_date": null,
+      "public_execution_allowed": false,
+      "source_brief": null,
+      "topic": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+      "title": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא",
+      "draft_path": "content_drafts/2026-12-29-topic-87-run-52542933765-attempt-1.md",
+      "created_at": "2026-12-29T14:37:15.343601+00:00"
+    },
+    {
       "stream": "canonical_depth",
       "site_key": "GUYROFE_COM",
       "channels": [
@@ -1043,22 +1060,6 @@
       "source_brief": null,
       "draft_path": "content_drafts/2026-09-15-topic-06-run-34961774953-attempt-1.md",
       "created_at": "2026-09-15T11:10:18.401186+00:00"
-    },
-    {
-      "stream": "health_news",
-      "site_key": "DRGUYROFE_CO_IL",
-      "channels": [
-        "facebook",
-        "linkedin",
-        "blogger"
-      ],
-      "week": "week-of-2026-09-13",
-      "local_date": "2026-09-14",
-      "weekday": "monday",
-      "public_execution_allowed": false,
-      "source_brief": "opportunity_drafts/health-news-c2b45c7c3effb3f5.json",
-      "draft_path": "content_drafts/2026-09-14-topic-90-run-34840576898-attempt-1.md",
-      "created_at": "2026-09-14T11:54:58.909655+00:00"
     }
   ]
 }

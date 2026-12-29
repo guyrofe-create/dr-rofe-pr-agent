@@ -1,0 +1,688 @@
+{
+  "version": 7,
+  "status": "awaiting_explicit_approval",
+  "created_at": "2026-12-29T14:38:03Z",
+  "action_type": "coordinated_owned_media_publication",
+  "source_draft": "content_drafts/2026-12-29-topic-87-run-52542933765-attempt-1.md",
+  "source_draft_sha256": "27edbf97dd550059b4242f824b9b8abbddd166397f9a2970184334fcf9e0f447",
+  "objective": "בחיפוש ד״ר גיא רופא וגיא רופא יש להציג מקסימום נכסים חיוביים, מדויקים ורצויים, וכן להביא לזיהוי עובדתי נכון ולציטוט מקורות מאושרים במנועי תשובות AI.",
+  "query": "ד״ר גיא רופא",
+  "sources": [
+    {
+      "url": "https://guyrofe.com/profile/",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.7326/0003-4819-125-7-199610010-00011",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1056/NEJM198908103210629",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1056/NEJMoa0706628",
+      "type": "citation"
+    },
+    {
+      "url": "https://doi.org/10.1056/NEJMoa0802743",
+      "type": "citation"
+    },
+    {
+      "url": "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure",
+      "type": "citation"
+    },
+    {
+      "url": "https://guyrofe.com",
+      "type": "citation"
+    }
+  ],
+  "media": {
+    "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-landscape.png",
+    "sha256": "f87d8b1352000ab249cd8cf83b4aed74b79a087b289619cd3fb9f8699d797b99",
+    "alt_text": "יד של מבוגר מחזיקה בעדינות את ידו של תינוק, מלווה מאמר של ד״ר גיא רופא",
+    "visual_description": "יד של מבוגר מחזיקה בעדינות את ידו של תינוק",
+    "source_type": "openai_generated_text_free_visual",
+    "source_page_url": "",
+    "source_image_url": "",
+    "creator": "OpenAI",
+    "license_name": "AI-generated editorial image",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "attribution": "",
+    "generation_model": "OpenAI image generation",
+    "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+    "variants": {
+      "hero": {
+        "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-hero.png",
+        "sha256": "89eccf91dcf500ca8f619d21473313b4bdff49f7a2701a0f2adf290022a39cd2",
+        "width": 1600,
+        "height": 900,
+        "media_type": "image/png"
+      },
+      "landscape": {
+        "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-landscape.png",
+        "sha256": "f87d8b1352000ab249cd8cf83b4aed74b79a087b289619cd3fb9f8699d797b99",
+        "width": 1200,
+        "height": 630,
+        "media_type": "image/png"
+      },
+      "square": {
+        "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-square.jpg",
+        "sha256": "d2e2d6ab671d22c8ef0e428d70da7ea9b59e229ee7c3db0d219dabcba63a7fff",
+        "width": 1200,
+        "height": 1200,
+        "media_type": "image/jpeg"
+      },
+      "portrait": {
+        "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-portrait.png",
+        "sha256": "955d31889f808b31dada9f9dd793345d2867ab35851350b6c79c932431326396",
+        "width": 1080,
+        "height": 1350,
+        "media_type": "image/png"
+      }
+    },
+    "must_match_approved_bytes_when_local": true
+  },
+  "targets": [
+    {
+      "target_id": "canonical_wix",
+      "platform": "Wix",
+      "asset": "www.drguyrofe.com",
+      "payload": {
+        "title": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא",
+        "cms_title": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+        "markdown": "# תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית | ד״ר גיא רופא\n\nמאת [ד״ר גיא רופא](https://guyrofe.com/profile/)\n\n\nלא כל שיפור בבדיקת דם, בהדמיה או במדד פיזיולוגי מתורגם לכך שאנשים חיים יותר, מרגישים טוב יותר או סובלים מפחות מחלה. מדד כזה עשוי להיות **תוצא חלופי**: סימן שנועד לחזות תועלת רפואית עתידית, אך אינו התועלת עצמה. כדי לדעת אם טיפול באמת מועיל, יש לבחון לא רק אם המדד השתנה, אלא אם הוכח שהשינוי מוביל לתוצאה קלינית חשובה בלי לגרום נזק שמבטל את התועלת.\n\nההבחנה הזאת חיונית לקריאת מחקרים, להבנת כותרות רפואיות ולשיחה מושכלת על טיפולים. תוצאים חלופיים אינם בהכרח חלשים או מטעים; לעיתים הם מאפשרים לזהות תועלת מוקדם יותר ולחקור מחלות שבהן תוצאות קליניות מתפתחות במשך שנים. הבעיה נוצרת כאשר מתייחסים אליהם כאילו היו הוכחה ישירה לשיפור בבריאות.\n\n## מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?\n\nתוצאה קלינית היא תוצאה שמבטאת באופן ישיר כיצד אדם מרגיש, מתפקד או שורד. דוגמאות לכך הן תמותה, שבץ מוחי, התקף לב, אשפוז, שבר, כאב, מגבלה תפקודית או איכות חיים. לעומתה, תוצאה חלופית היא מדד המשמש תחליף לתוצאה הקלינית בתקווה שהוא ינבא אותה.\n\nתוצאים חלופיים שכיחים כוללים לחץ דם, רמת כולסטרול, המוגלובין מסוכרר, צפיפות עצם, גודל גידול, עומס נגיפי או חלבון מסוים בדם. לפי [הגדרת תוכנית האישור המואץ של ה-FDA](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program), תוצא חלופי יכול לשמש בסיס להערכת יעילות כאשר הוא נחשב סביר לניבוי תועלת קלינית, אך ייתכן שיידרשו מחקרים נוספים לאישור התועלת בפועל.\n\nחשוב להבדיל גם בין **סמן ביולוגי** לבין **תוצא חלופי תקף**. סמן ביולוגי הוא מאפיין שניתן למדוד באופן אובייקטיבי, כגון ריכוז חומר בדם. העובדה שהוא קשור למחלה אינה הופכת אותו אוטומטית לתחליף אמין לתוצאה קלינית. כדי לשמש תוצא חלופי, עליו לא רק להיות קשור לסיכון, אלא גם לשקף בצורה מהימנה את השפעת הטיפול על התוצאה החשובה למטופל.\n\nלדוגמה, רמתו של מדד מסוים עשויה להיות גבוהה יותר אצל אנשים הנמצאים בסיכון לתחלואה. עם זאת, הורדת המדד באמצעות תרופה אינה מוכיחה בהכרח שהסיכון ירד. ייתכן שהמדד הוא רק סימן לתהליך עמוק יותר, ולא הגורם שמניע אותו.\n\n## מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?\n\nהסיבה המרכזית היא שמחלות מורכבות פועלות במסלולים ביולוגיים רבים. תרופה יכולה להשפיע לטובה על מסלול אחד, אך בו בזמן להשפיע לרעה על מסלול אחר. התוצאה הכוללת עשויה להיות היעדר תועלת, ולעיתים אף נזק, למרות שינוי מעבדתי שנראה רצוי.\n\nמאמר מתודולוגי מרכזי מאת פלמינג ודה־מטס מסביר כי תוצא חלופי עלול להיכשל כאשר הוא אינו נמצא במסלול הסיבתי העיקרי של המחלה, כאשר הטיפול משפיע על התוצאה הקלינית במסלולים שאינם עוברים דרך המדד, או כאשר קיימות השפעות בלתי צפויות שאינן משתקפות בו. עקרונות אלה מפורטים במאמר [Surrogate End Points in Clinical Trials: Are We Being Misled?](https://doi.org/10.7326/0003-4819-125-7-199610010-00011).\n\nיש כמה דרכים טיפוסיות שבהן נוצר פער כזה:\n\n1. **המדד הוא עדות למחלה, אך לא הסיבה לה.** שינוי שלו עשוי להיראות מבטיח בלי לשנות את מהלך המחלה.\n2. **הטיפול משנה רק חלק מהמנגנון.** המחלה יכולה להמשיך להתקדם דרך מסלולים אחרים.\n3. **השפעות לוואי מבטלות את התועלת.** תרופה עשויה לשפר מדד אחד אך להעלות סיכון להפרעות קצב, זיהומים, דימום או פגיעה באיבר אחר.\n4. **משך המחקר קצר מדי.** שינוי מעבדתי עשוי להופיע בתוך שבועות, בעוד שתועלת או נזק קליניים מתגלים רק לאחר חודשים או שנים.\n5. **הקשר בין המדד לתוצאה משתנה בין טיפולים.** מדד שאמין עבור מנגנון טיפולי אחד אינו בהכרח תקף עבור תרופה הפועלת בדרך אחרת.\n\nלכן יש להפריד בין שתי שאלות: האם המדד מנבא סיכון בקרב אנשים, והאם שינוי יזום שלו באמצעות טיפול מסוים משנה את הסיכון. אלה שאלות שונות, והוכחה לאחת אינה מוכיחה את האחרת.\n\n## דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית\n\nאחת הדוגמאות הידועות היא הטיפול בהפרעות קצב לאחר אוטם בשריר הלב. פעימות חדריות מוקדמות נקשרו לסיכון למוות פתאומי, ולכן היה הגיוני להניח שדיכוין באמצעות תרופות יפחית תמותה. התרופות אכן דיכאו את הפרעות הקצב שנמדדו, אך מחקר CAST הראה כי חלק מהתרופות העלו תמותה והובילו להפסקת זרועות הטיפול. ממצאי המחקר פורסמו ב-[Preliminary Report: Effect of Encainide and Flecainide on Mortality](https://doi.org/10.1056/NEJM198908103210629). זו המחשה ברורה לכך שהשפעה רצויה על מדד ביניים אינה מספיקה כאשר הטיפול עצמו יוצר סיכון אחר.\n\nדוגמה נוספת נוגעת לכולסטרול מסוג HDL, שכונה בעבר לעיתים “הכולסטרול הטוב”. רמות גבוהות שלו נקשרו במחקרים תצפיתיים לסיכון לבבי נמוך יותר. התרופה טורצטראפיב העלתה HDL והפחיתה LDL, תבנית מעבדתית שנראתה מבטיחה. למרות זאת, מחקר ILLUMINATE הופסק מוקדם לאחר שנמצאה עלייה בתמותה ובאירועים קרדיווסקולריים בקבוצת התרופה. התוצאות המלאות תוארו במחקר [Effects of Torcetrapib in Patients at High Risk for Coronary Events](https://doi.org/10.1056/NEJMoa0706628).\n\nגם באיזון סוכרת נדרשת זהירות בפרשנות. רמת HbA1c היא מדד חשוב לחשיפה ממוצעת לגלוקוז, אך הורדה אגרסיבית שלה אינה מבטיחה שכל תוצאה קלינית תשתפר בכל אוכלוסייה ובכל אמצעי טיפולי. במחקר ACCORD, אסטרטגיה אינטנסיבית להפחתת גלוקוז בקרב מטופלים בסיכון קרדיווסקולרי גבוה הופסקה מוקדם בשל תמותה מוגברת, אף שהשיגה רמות HbA1c נמוכות יותר. הממצאים פורסמו במאמר [Effects of Intensive Glucose Lowering in Type 2 Diabetes](https://doi.org/10.1056/NEJMoa0802743).\n\nאין להסיק מדוגמאות אלה שמדדי מעבדה חסרי ערך. המסקנה המדויקת יותר היא שערכו של מדד תלוי בהקשר: באוכלוסייה, בסוג הטיפול, במשך המעקב ובתוצאה הקלינית שאותה מנסים לנבא.\n\n## מתי אפשר לסמוך יותר על תוצא חלופי?\n\nתוצא חלופי נעשה משכנע יותר כאשר קיימת שרשרת ראיות עקבית. ראשית, צריך להיות קשר ביולוגי סביר בין המדד לבין התפתחות המחלה. שנית, מחקרים צריכים להראות שהמדד מנבא תוצאות קליניות. שלישית, והחשוב מכול, יש להראות שבמספר מחקרים והתערבויות השפעת הטיפול על המדד מנבאת באופן מהימן גם את השפעתו על התוצאה הקלינית.\n\nלא די בכך שאנשים בעלי ערך מעבדתי “טוב” יותר נהנים מפרוגנוזה טובה יותר. נדרש אימות של התוצא החלופי בהקשר מוגדר. [טבלת התוצאים החלופיים ששימשו את ה-FDA לאישור תרופות](https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure) מדגימה כי השימוש במדדים אלה תלוי במחלה, באוכלוסייה, בהתוויית התרופה ובבסיס הראייתי המסוים. תוצא חלופי אינו מקבל מעמד אוניברסלי רק משום שהתקבל בתחום אחד.\n\nאפשר להעריך את חוזקו באמצעות כמה שאלות:\n\n- האם קיים מנגנון ביולוגי מבוסס המקשר בין המדד לתוצאה הקלינית?\n- האם הקשר הודגם ביותר ממחקר אחד?\n- האם סוגים שונים של טיפולים שהשפיעו על המדד השפיעו בהתאם גם על תחלואה או תמותה?\n- האם המחקר אסף במקביל נתונים על נזקים, תופעות לוואי ואיכות חיים?\n- האם התוצאה תקפה לאוכלוסייה שנחקרה בלבד, או גם לקבוצות אחרות?\n- האם גודל השינוי במדד מתורגם לשינוי משמעותי מבחינה קלינית?\n\nגם כאשר תוצא חלופי נחשב מבוסס, התוצאות הקליניות נותרות חשובות. הן מאפשרות לזהות תופעות לוואי שאינן משתקפות במדד, לבדוק את עוצמת התועלת ולהבין אם היא רלוונטית לחיי היומיום.\n\n## כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?\n\nראשית יש לזהות מהו התוצא הראשי שהוגדר מראש. אם הכותרת מדברת על “הפחתת סיכון”, אך המחקר מדד רק שינוי בחלבון, בלחץ דם או בממצא הדמייתי, ראוי לתאר את המסקנה בצורה מצומצמת: הטיפול שינה את המדד שנבדק; טרם הוכח בהכרח ששינה תחלואה, תמותה או איכות חיים.\n\nשנית, יש לבדוק אם המחקר תוכנן למדוד אירועים קליניים ואם היה גדול וארוך דיו לשם כך. היעדר הבדל מובהק בתמותה במחקר קטן אינו הוכחה שאין הבדל, כשם ששיפור מובהק במדד מעבדתי אינו הוכחה שיש תועלת קלינית.\n\nשלישית, חשוב לבחון את גודל ההשפעה ולא רק את ערך ה־p. שינוי קטן יכול להיות מובהק סטטיסטית במדגם גדול אך חסר משמעות מעשית. מנגד, תוצאה בעלת חשיבות קלינית עשויה שלא להגיע למובהקות במחקר קטן.\n\nרביעית, יש להשוות בין התועלת לבין הנזק. מחקר CAST ממחיש מדוע אין להסתפק בתוצא שנראה חיובי בלי לבחון תמותה ותופעות לוואי; [הדוח המדעי של מחקר CAST](https://doi.org/10.1056/NEJM198908103210629) הראה כי התמונה הכוללת יכולה להיות הפוכה מזו שמציע המדד החלופי.\n\nלבסוף, באישור מואץ יש לברר אם כבר פורסם מחקר מאמת. לפי [מסגרת האישור המואץ של ה-FDA](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program), אישור על בסיס תוצא חלופי עשוי להיות מותנה במחקרי המשך שנועדו לאמת את התועלת הקלינית. כל עוד האימות לא הושלם, יש להציג את אי־הוודאות במפורש ולא להפוך ציפייה לתועלת לעובדה.\n\n## סיכום\n\nתוצא חלופי הוא כלי מחקרי חשוב, אך הוא אינו שקול אוטומטית לבריאות טובה יותר. ירידה בערך מעבדתי, הצטמקות גידול או שיפור בהדמיה עשויים לנבא תועלת, אך עלולים גם לא לשקף את ההשפעה הכוללת של הטיפול על הישרדות, תחלואה, תפקוד ואיכות חיים.\n\nהפרשנות הנכונה מתחילה בשאלה פשוטה: האם המחקר מדד תוצאה החשובה ישירות לאדם, או מדד שנועד לחזות אותה? לאחר מכן יש לבדוק עד כמה התחליף אומת, האם נאספו נתוני בטיחות, כמה זמן נמשך המעקב והאם קיימים מחקרים מאשרים. העקרונות המתודולוגיים שתוארו ב-[מאמרם של פלמינג ודה־מטס על מגבלות תוצאים חלופיים](https://doi.org/10.7326/0003-4819-125-7-199610010-00011) נשארים מרכזיים: קשר סטטיסטי או ביולוגי לבדו אינו מוכיח ששינוי המדד באמצעות טיפול ישפר את התוצאה הקלינית.\n\nהמידע במאמר זה הוא מידע רפואי כללי בלבד ואינו מחליף ייעוץ רפואי אישי, אבחון או התאמת טיפול.\n\n> ### על המחבר\n> **המחבר** הוא יוצר תוכן רפואי ומחבר ספרים. הוא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.  \n> למידע נוסף: https://guyrofe.com\n\n## מקורות\n\n1. U.S. Food and Drug Administration. [Accelerated Approval Program](https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program).\n2. U.S. Food and Drug Administration. [Table of Surrogate Endpoints That Were the Basis of Drug Approval or Licensure](https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure).\n3. Fleming TR, DeMets DL. [Surrogate End Points in Clinical Trials: Are We Being Misled?](https://doi.org/10.7326/0003-4819-125-7-199610010-00011). *Annals of Internal Medicine*. 1996.\n4. Echt DS, et al. [Preliminary Report: Effect of Encainide and Flecainide on Mortality in a Randomized Trial of Arrhythmia Suppression after Myocardial Infarction](https://doi.org/10.1056/NEJM198908103210629). *New England Journal of Medicine*. 1989.\n5. Barter PJ, et al. [Effects of Torcetrapib in Patients at High Risk for Coronary Events](https://doi.org/10.1056/NEJMoa0706628). *New England Journal of Medicine*. 2007.\n6. The ACCORD Study Group. [Effects of Intensive Glucose Lowering in Type 2 Diabetes](https://doi.org/10.1056/NEJMoa0802743). *New England Journal of Medicine*. 2008.\n\n## על המחבר\n\n**ד״ר גיא רופא** — יוצר תוכן רפואי ומחבר ספרים.\n\nאינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.\n\n[לפרופיל הרשמי](https://guyrofe.com/profile/)",
+        "canonical_url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+        "meta_description": "ד״ר גיא רופא: לא כל שיפור בבדיקת דם, בהדמיה או במדד פיזיולוגי מתורגם לכך שאנשים חיים יותר, מרגישים טוב יותר או סובלים מפחות מחלה.",
+        "search_target": {
+          "primary_query": "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+          "secondary_queries": [
+            "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית ד״ר גיא רופא",
+            "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית גיא רופא"
+          ],
+          "entity_queries": [
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "intent": "informational_question"
+        },
+        "internal_links": [
+          {
+            "title": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+            "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות"
+          },
+          {
+            "title": "ערך p במחקרים רפואיים: מה הוא מלמד, מה אינו מוכיח וכיצד להימנע מפרשנות שגויה",
+            "url": "https://www.drguyrofe.com/post/ערך-p-במחקרים-רפואיים-מה-הוא-מלמד-מה-אינו-מוכיח-וכיצד-להימנע-מפרשנות-שגויה"
+          }
+        ],
+        "book_box": "general",
+        "book_box_html": "<aside class=\"book-box book-box-general\" dir=\"rtl\" style=\"direction:rtl;text-align:right;max-width:680px;margin:28px 0;padding:12px 16px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:14px;color:#444;line-height:1.6;\">כתבתי גם שלושה מדריכים לדרך להורות: על הריון ולידה, על הדרך להריון טבעי ועל טיפולי פוריות בישראל. <a href=\"https://guyrofe.com/https-guyrofe-com-books/?utm_source=site&amp;utm_medium=article_line&amp;utm_campaign=books\" target=\"_blank\" rel=\"noopener\" style=\"color:#8a6d47;font-weight:bold;\">לכל הספרים</a></aside>",
+        "asset_reinforcement_plan": {
+          "primary_asset": {
+            "url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+            "host": "drguyrofe.com",
+            "reason": "canonical destination receiving the original publication"
+          },
+          "target_queries": [
+            "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+            "ד״ר גיא רופא",
+            "גיא רופא"
+          ],
+          "identity_link": {
+            "url": "https://guyrofe.com/profile/",
+            "anchor": "ד״ר גיא רופא",
+            "placement": "linked_author_byline_and_author_box",
+            "reason": "stable identity disambiguation"
+          },
+          "same_site_links": [
+            {
+              "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+              "anchor": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            },
+            {
+              "url": "https://www.drguyrofe.com/post/ערך-p-במחקרים-רפואיים-מה-הוא-מלמד-מה-אינו-מוכיח-וכיצד-להימנע-מפרשנות-שגויה",
+              "anchor": "ערך p במחקרים רפואיים: מה הוא מלמד, מה אינו מוכיח וכיצד להימנע מפרשנות שגויה",
+              "placement": "related_reading",
+              "reason": "same-site topical discovery and crawl path"
+            }
+          ],
+          "complementary_owned_asset_links": [],
+          "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+          "baseline": {
+            "asset_id": null,
+            "asset_url": "https://www.drguyrofe.com/",
+            "observed_position": 14,
+            "observed_query": "גיא רופא",
+            "observed_at": "2026-12-28T13:30:44.068854"
+          },
+          "measurement_windows_days": [
+            7,
+            28,
+            42
+          ],
+          "tactic_change_after_days_without_improvement": 42
+        },
+        "site_key": "DRGUYROFE_COM",
+        "content_stream": "evergreen_knowledge",
+        "content_fingerprint": "04f4a18fa9b1314bc6838d8aac29d36c88157e1f1860f7c9d0337f59f8a615fa",
+        "slug": "תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+        "image": {
+          "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-hero.png",
+          "sha256": "89eccf91dcf500ca8f619d21473313b4bdff49f7a2701a0f2adf290022a39cd2",
+          "alt_text": "יד של מבוגר מחזיקה בעדינות את ידו של תינוק, מלווה מאמר של ד״ר גיא רופא",
+          "visual_description": "יד של מבוגר מחזיקה בעדינות את ידו של תינוק",
+          "source_type": "openai_generated_text_free_visual",
+          "source_page_url": "",
+          "source_image_url": "",
+          "creator": "OpenAI",
+          "license_name": "AI-generated editorial image",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "attribution": "",
+          "generation_model": "OpenAI image generation",
+          "generation_prompt": "Text-free editorial default image from the curated twenty-image pool; selected by a stable SHA-256 hash of the article title.",
+          "variants": {
+            "hero": {
+              "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-hero.png",
+              "sha256": "89eccf91dcf500ca8f619d21473313b4bdff49f7a2701a0f2adf290022a39cd2",
+              "width": 1600,
+              "height": 900,
+              "media_type": "image/png"
+            },
+            "landscape": {
+              "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-landscape.png",
+              "sha256": "f87d8b1352000ab249cd8cf83b4aed74b79a087b289619cd3fb9f8699d797b99",
+              "width": 1200,
+              "height": 630,
+              "media_type": "image/png"
+            },
+            "square": {
+              "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-square.jpg",
+              "sha256": "d2e2d6ab671d22c8ef0e428d70da7ea9b59e229ee7c3db0d219dabcba63a7fff",
+              "width": 1200,
+              "height": 1200,
+              "media_type": "image/jpeg"
+            },
+            "portrait": {
+              "uri": "approval_bundles/media/2026-12-29-topic-87-run-52542933765-attempt-1-portrait.png",
+              "sha256": "955d31889f808b31dada9f9dd793345d2867ab35851350b6c79c932431326396",
+              "width": 1080,
+              "height": 1350,
+              "media_type": "image/png"
+            }
+          },
+          "must_match_approved_bytes_when_local": true,
+          "width": 1600,
+          "height": 900,
+          "media_type": "image/png",
+          "role": "hero"
+        }
+      }
+    }
+  ],
+  "risk": {
+    "level": "medium",
+    "score": 5,
+    "notes": [
+      "Medical information requires explicit medical-content approval.",
+      "Each destination must publish only its exact approved payload."
+    ]
+  },
+  "compliance": {
+    "medical_review_required": true,
+    "medical_evidence_audit": {
+      "status": "pass",
+      "ready_for_medical_approval": true,
+      "claim_count": 44,
+      "supported_claim_count": 44,
+      "unsupported_claims": [],
+      "claim_source_matrix": [
+        {
+          "section": "מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?",
+          "claim": "לפי הגדרת תוכנית האישור המואץ של ה-FDA, תוצא חלופי יכול לשמש בסיס להערכת יעילות כאשר הוא נחשב סביר לניבוי תועלת קלינית, אך ייתכן שיידרשו מחקרים נוספים לאישור התועלת בפועל.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?",
+          "claim": "כדי לשמש תוצא חלופי, עליו לא רק להיות קשור לסיכון, אלא גם לשקף בצורה מהימנה את השפעת הטיפול על התוצאה החשובה למטופל.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?",
+          "claim": "לדוגמה, רמתו של מדד מסוים עשויה להיות גבוהה יותר אצל אנשים הנמצאים בסיכון לתחלואה.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?",
+          "claim": "עם זאת, הורדת המדד באמצעות תרופה אינה מוכיחה בהכרח שהסיכון ירד.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "מהו תוצא חלופי, ומה ההבדל בינו לבין תוצאה קלינית?",
+          "claim": "ייתכן שהמדד הוא רק סימן לתהליך עמוק יותר, ולא הגורם שמניע אותו.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "התוצאה הכוללת עשויה להיות היעדר תועלת, ולעיתים אף נזק, למרות שינוי מעבדתי שנראה רצוי.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "מאמר מתודולוגי מרכזי מאת פלמינג ודה־מטס מסביר כי תוצא חלופי עלול להיכשל כאשר הוא אינו נמצא במסלול הסיבתי העיקרי של המחלה, כאשר הטיפול משפיע על התוצאה הקלינית במסלולים שאינם עוברים דרך המדד, או כאשר קיימות השפעות בלתי צפויות שאינן משתקפות בו.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "**המדד הוא עדות למחלה, אך לא הסיבה לה.** שינוי שלו עשוי להיראות מבטיח בלי לשנות את מהלך המחלה.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "**הטיפול משנה רק חלק מהמנגנון.** המחלה יכולה להמשיך להתקדם דרך מסלולים אחרים.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "**השפעות לוואי מבטלות את התועלת.** תרופה עשויה לשפר מדד אחד אך להעלות סיכון להפרעות קצב, זיהומים, דימום או פגיעה באיבר אחר.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "**משך המחקר קצר מדי.** שינוי מעבדתי עשוי להופיע בתוך שבועות, בעוד שתועלת או נזק קליניים מתגלים רק לאחר חודשים או שנים.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "**הקשר בין המדד לתוצאה משתנה בין טיפולים.** מדד שאמין עבור מנגנון טיפולי אחד אינו בהכרח תקף עבור תרופה הפועלת בדרך אחרת.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "מדוע מדד מעבדתי עשוי להשתפר בלי שיפור בריאותי?",
+          "claim": "לכן יש להפריד בין שתי שאלות: האם המדד מנבא סיכון בקרב אנשים, והאם שינוי יזום שלו באמצעות טיפול מסוים משנה את הסיכון.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "אחת הדוגמאות הידועות היא הטיפול בהפרעות קצב לאחר אוטם בשריר הלב.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "פעימות חדריות מוקדמות נקשרו לסיכון למוות פתאומי, ולכן היה הגיוני להניח שדיכוין באמצעות תרופות יפחית תמותה.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "התרופות אכן דיכאו את הפרעות הקצב שנמדדו, אך מחקר CAST הראה כי חלק מהתרופות העלו תמותה והובילו להפסקת זרועות הטיפול.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "ממצאי המחקר פורסמו ב-Preliminary Report: Effect of Encainide and Flecainide on Mortality.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "זו המחשה ברורה לכך שהשפעה רצויה על מדד ביניים אינה מספיקה כאשר הטיפול עצמו יוצר סיכון אחר.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "רמות גבוהות שלו נקשרו במחקרים תצפיתיים לסיכון לבבי נמוך יותר.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "למרות זאת, מחקר ILLUMINATE הופסק מוקדם לאחר שנמצאה עלייה בתמותה ובאירועים קרדיווסקולריים בקבוצת התרופה.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "התוצאות המלאות תוארו במחקר Effects of Torcetrapib in Patients at High Risk for Coronary Events.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "רמת HbA1c היא מדד חשוב לחשיפה ממוצעת לגלוקוז, אך הורדה אגרסיבית שלה אינה מבטיחה שכל תוצאה קלינית תשתפר בכל אוכלוסייה ובכל אמצעי טיפולי.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "במחקר ACCORD, אסטרטגיה אינטנסיבית להפחתת גלוקוז בקרב מטופלים בסיכון קרדיווסקולרי גבוה הופסקה מוקדם בשל תמותה מוגברת, אף שהשיגה רמות HbA1c נמוכות יותר.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "דוגמאות היסטוריות לפער בין שיפור במדד לבין תוצאה ממשית",
+          "claim": "המסקנה המדויקת יותר היא שערכו של מדד תלוי בהקשר: באוכלוסייה, בסוג הטיפול, במשך המעקב ובתוצאה הקלינית שאותה מנסים לנבא.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://doi.org/10.1056/NEJMoa0706628",
+            "https://doi.org/10.1056/NEJMoa0802743"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "שנית, מחקרים צריכים להראות שהמדד מנבא תוצאות קליניות.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "שלישית, והחשוב מכול, יש להראות שבמספר מחקרים והתערבויות השפעת הטיפול על המדד מנבאת באופן מהימן גם את השפעתו על התוצאה הקלינית.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "לא די בכך שאנשים בעלי ערך מעבדתי “טוב” יותר נהנים מפרוגנוזה טובה יותר.",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "- האם הקשר הודגם ביותר ממחקר אחד?",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "- האם סוגים שונים של טיפולים שהשפיעו על המדד השפיעו בהתאם גם על תחלואה או תמותה?",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "מתי אפשר לסמוך יותר על תוצא חלופי?",
+          "claim": "- האם המחקר אסף במקביל נתונים על נזקים, תופעות לוואי ואיכות חיים?",
+          "source_urls": [
+            "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "אם הכותרת מדברת על “הפחתת סיכון”, אך המחקר מדד רק שינוי בחלבון, בלחץ דם או בממצא הדמייתי, ראוי לתאר את המסקנה בצורה מצומצמת: הטיפול שינה את המדד שנבדק; טרם הוכח בהכרח ששינה תחלואה, תמותה או איכות חיים.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "שנית, יש לבדוק אם המחקר תוכנן למדוד אירועים קליניים ואם היה גדול וארוך דיו לשם כך.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "היעדר הבדל מובהק בתמותה במחקר קטן אינו הוכחה שאין הבדל, כשם ששיפור מובהק במדד מעבדתי אינו הוכחה שיש תועלת קלינית.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "מנגד, תוצאה בעלת חשיבות קלינית עשויה שלא להגיע למובהקות במחקר קטן.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "מחקר CAST ממחיש מדוע אין להסתפק בתוצא שנראה חיובי בלי לבחון תמותה ותופעות לוואי; הדוח המדעי של מחקר CAST הראה כי התמונה הכוללת יכולה להיות הפוכה מזו שמציע המדד החלופי.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "לבסוף, באישור מואץ יש לברר אם כבר פורסם מחקר מאמת.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "כיצד לקרוא מחקר שמדווח על שיפור במדד ביניים?",
+          "claim": "לפי מסגרת האישור המואץ של ה-FDA, אישור על בסיס תוצא חלופי עשוי להיות מותנה במחקרי המשך שנועדו לאמת את התועלת הקלינית.",
+          "source_urls": [
+            "https://doi.org/10.1056/NEJM198908103210629",
+            "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "תוצא חלופי הוא כלי מחקרי חשוב, אך הוא אינו שקול אוטומטית לבריאות טובה יותר.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "ירידה בערך מעבדתי, הצטמקות גידול או שיפור בהדמיה עשויים לנבא תועלת, אך עלולים גם לא לשקף את ההשפעה הכוללת של הטיפול על הישרדות, תחלואה, תפקוד ואיכות חיים.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הפרשנות הנכונה מתחילה בשאלה פשוטה: האם המחקר מדד תוצאה החשובה ישירות לאדם, או מדד שנועד לחזות אותה?",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "לאחר מכן יש לבדוק עד כמה התחליף אומת, האם נאספו נתוני בטיחות, כמה זמן נמשך המעקב והאם קיימים מחקרים מאשרים.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "העקרונות המתודולוגיים שתוארו ב-מאמרם של פלמינג ודה־מטס על מגבלות תוצאים חלופיים נשארים מרכזיים: קשר סטטיסטי או ביולוגי לבדו אינו מוכיח ששינוי המדד באמצעות טיפול ישפר את התוצאה הקלינית.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "המידע במאמר זה הוא מידע רפואי כללי בלבד ואינו מחליף ייעוץ רפואי אישי, אבחון או התאמת טיפול.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        },
+        {
+          "section": "סיכום",
+          "claim": "הוא אינו עוסק כיום ברפואה, אינו מקבל מטופלות ואינו מציע קביעת תורים.",
+          "source_urls": [
+            "https://doi.org/10.7326/0003-4819-125-7-199610010-00011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program",
+          "host": "fda.gov",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.7326/0003-4819-125-7-199610010-00011",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJM198908103210629",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa0706628",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa0802743",
+          "host": "doi.org",
+          "year_markers": []
+        },
+        {
+          "url": "https://www.fda.gov/drugs/development-resources/table-surrogate-endpoints-were-basis-drug-approval-or-licensure",
+          "host": "fda.gov",
+          "year_markers": []
+        }
+      ],
+      "review_rule": "Every section containing material medical claims must contain a direct inline citation; a sources list alone is insufficient. Human review remains required."
+    },
+    "medical_review_recorded_by_exact_approval": true,
+    "no_consultation_invitation": true,
+    "no_current_practice_implication": true,
+    "instagram_product_publication_scheduled": false,
+    "google_business_information_only": false,
+    "tiktok_product_publication": false,
+    "x_publication": false,
+    "sources_present": true,
+    "approved_image_required_before_publication": true,
+    "approved_image_ready": true,
+    "branded_image_variants_ready": true,
+    "destination_role_validated": true,
+    "cross_domain_originality_checked": true,
+    "content_fingerprint": "04f4a18fa9b1314bc6838d8aac29d36c88157e1f1860f7c9d0337f59f8a615fa",
+    "asset_reinforcement_plan": {
+      "primary_asset": {
+        "url": "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית",
+        "host": "drguyrofe.com",
+        "reason": "canonical destination receiving the original publication"
+      },
+      "target_queries": [
+        "תוצאים חלופיים במחקרים רפואיים: מתי שיפור במדד מעבדתי אינו מעיד על תועלת בריאותית ממשית",
+        "ד״ר גיא רופא",
+        "גיא רופא"
+      ],
+      "identity_link": {
+        "url": "https://guyrofe.com/profile/",
+        "anchor": "ד״ר גיא רופא",
+        "placement": "linked_author_byline_and_author_box",
+        "reason": "stable identity disambiguation"
+      },
+      "same_site_links": [
+        {
+          "url": "https://www.drguyrofe.com/post/מתאם-אינו-סיבתיות-כיצד-לפרש-קשרים-סטטיסטיים-במחקרים-רפואיים-ולהימנע-ממסקנות-שגויות",
+          "anchor": "מתאם אינו סיבתיות: כיצד לפרש קשרים סטטיסטיים במחקרים רפואיים ולהימנע ממסקנות שגויות",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        },
+        {
+          "url": "https://www.drguyrofe.com/post/ערך-p-במחקרים-רפואיים-מה-הוא-מלמד-מה-אינו-מוכיח-וכיצד-להימנע-מפרשנות-שגויה",
+          "anchor": "ערך p במחקרים רפואיים: מה הוא מלמד, מה אינו מוכיח וכיצד להימנע מפרשנות שגויה",
+          "placement": "related_reading",
+          "reason": "same-site topical discovery and crawl path"
+        }
+      ],
+      "complementary_owned_asset_links": [],
+      "cross_property_rule": "At most one contextually relevant exact page; never add a homepage or reciprocal link solely for ranking.",
+      "baseline": {
+        "asset_id": null,
+        "asset_url": "https://www.drguyrofe.com/",
+        "observed_position": 14,
+        "observed_query": "גיא רופא",
+        "observed_at": "2026-12-28T13:30:44.068854"
+      },
+      "measurement_windows_days": [
+        7,
+        28,
+        42
+      ],
+      "tactic_change_after_days_without_improvement": 42
+    },
+    "secondary_wix_audit_passed": null
+  },
+  "required_approval_scopes": [
+    "medical_content",
+    "public_publication"
+  ],
+  "any_material_edit_invalidates_approval": true,
+  "public_execution_allowed": false,
+  "approval_id": "apr_28e1c3b464f486478b9c66f1dd114ee4dfba70b84bd9fd1e4c7c9f1082a15485"
+}
