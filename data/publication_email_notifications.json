@@ -2227,6 +2227,17 @@
       "urls": [
         "https://www.drguyrofe.com/post/תוצאים-חלופיים-במחקרים-רפואיים-מתי-שיפור-במדד-מעבדתי-אינו-מעיד-על-תועלת-בריאותית-ממשית"
       ]
+    },
+    "expired:apr_699c1e224d19c5df8d22f0973e9a25388b22f35b39f97cec5bf833d7f24e7cb6:2026-09-22T13:30:35Z": {
+      "recorded_at": "2026-12-30T02:57:15.561521+00:00",
+      "approval_id": "apr_699c1e224d19c5df8d22f0973e9a25388b22f35b39f97cec5bf833d7f24e7cb6",
+      "state": "superseded_published",
+      "draft_path": "content_drafts/2026-09-22-topic-03-run-35719116311-attempt-1.md",
+      "published_approval_id": "apr_699c1e224d19c5df8d22f0973e9a25388b22f35b39f97cec5bf833d7f24e7cb6",
+      "campaign_result": "content_drafts/campaigns/2026-09-22-topic-03-run-35719116311-attempt-1.json",
+      "urls": [
+        "https://www.drguyrofe.com/post/מיומות-ברחם-אפשרויות-בירור-וטיפול-באופן-כללי"
+      ]
     }
   }
 }
