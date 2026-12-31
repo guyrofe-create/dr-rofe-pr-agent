@@ -1,18 +1,18 @@
 {
   "version": 2,
   "provider_status": "active_public_brand_serp_discovery",
-  "checked_at": "2026-12-28T13:31:00.501392",
+  "checked_at": "2026-12-31T12:33:58.159011",
   "previous": [],
   "current": [],
   "mentions": [
     {
-      "title": "הגניקולוג גיא רופא, הנאשם בעבירות מין במטופלת, תובע פעילה ...",
-      "source_url": "https://www.kan.org.il/content/kan-news/local/1112749/",
+      "title": "ההסתבכות החדשה של גיא רופא, הגניקולוג שנאשם בעבירות מין",
+      "source_url": "https://www.kan.org.il/content/kan-news/local/975391/",
       "source_host": "kan.org.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:53.032758",
-      "owned_links_found": []
+      "discovered_at": "2026-12-31T12:33:51.708490",
+      "owned_link_check": "unavailable"
     },
     {
       "title": "ד\"ר גיא רופא, שהואשם בביצוע עבירות מין במטופלת ורישיונו הותלה ...",
@@ -20,7 +20,7 @@
       "source_host": "facebook.com",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:53.454650",
+      "discovered_at": "2026-12-31T12:33:51.954587",
       "owned_links_found": []
     },
     {
@@ -29,7 +29,7 @@
       "source_host": "gov.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:53.973214",
+      "discovered_at": "2026-12-31T12:33:52.375314",
       "owned_links_found": []
     },
     {
@@ -38,7 +38,7 @@
       "source_host": "guyrofe.com",
       "registered_asset": true,
       "independent_source": false,
-      "discovered_at": "2026-12-28T13:30:54.737350"
+      "discovered_at": "2026-12-31T12:33:53.176838"
     },
     {
       "title": "ד\"ר גיא רופא",
@@ -46,7 +46,7 @@
       "source_host": "bgu.ac.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:54.737367",
+      "discovered_at": "2026-12-31T12:33:53.176852",
       "owned_links_found": []
     },
     {
@@ -55,7 +55,7 @@
       "source_host": "ynet.co.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:55.111227",
+      "discovered_at": "2026-12-31T12:33:53.686513",
       "owned_links_found": []
     },
     {
@@ -64,8 +64,17 @@
       "source_host": "facebook.com",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:56.329392",
+      "discovered_at": "2026-12-31T12:33:54.935531",
       "owned_links_found": []
+    },
+    {
+      "title": "הגניקולוג גיא רופא, הנאשם בעבירות מין במטופלת, תובע פעילה ...",
+      "source_url": "https://www.kan.org.il/content/kan-news/local/1112749/",
+      "source_host": "kan.org.il",
+      "registered_asset": false,
+      "independent_source": true,
+      "discovered_at": "2026-12-31T12:33:55.348974",
+      "owned_link_check": "unavailable"
     },
     {
       "title": "התוכנית הבין-אוניברסיטאית ללימודי אפריקה | ד\"ר גיא רופא",
@@ -73,16 +82,7 @@
       "source_host": "africanstudies.co.il",
       "registered_asset": false,
       "independent_source": true,
-      "discovered_at": "2026-12-28T13:30:57.176842",
-      "owned_links_found": []
-    },
-    {
-      "title": "ההסתבכות החדשה של גיא רופא, הגניקולוג שנאשם בעבירות מין",
-      "source_url": "https://www.kan.org.il/content/kan-news/local/975391/",
-      "source_host": "kan.org.il",
-      "registered_asset": false,
-      "independent_source": true,
-      "discovered_at": "2026-12-28T13:31:00.146292",
+      "discovered_at": "2026-12-31T12:33:55.380166",
       "owned_links_found": []
     }
   ],
